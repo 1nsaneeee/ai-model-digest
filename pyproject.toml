@@ -1,0 +1,14 @@
+[project]
+name = "ai-model-digest"
+version = "0.1.0"
+description = "Daily AI model lifecycle digest subscription service for personal agents"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+dependencies = ["httpx", "PyYAML"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

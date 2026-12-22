@@ -1,0 +1,41 @@
+timezone: "Asia/Shanghai"
+subject_prefix: "[ModelDigest]"
+send_when_empty: false
+
+sources:
+  - id: openrouter
+    type: openrouter_models
+    name: "OpenRouter Models"
+    enabled: true
+    url: "https://openrouter.ai/api/v1/models"
+    output_modalities: ["text"]
+
+  - id: models_dev
+    type: models_dev
+    name: "Models.dev (OpenCode Ecosystem)"
+    enabled: true
+    url: "https://models.dev/api.json"
+    providers: ["opencode", "openai", "anthropic", "google", "deepseek"]
+
+  - id: opencode_releases
+    type: github_releases
+    name: "OpenCode GitHub Releases"
+    enabled: true
+    repo: "anomalyco/opencode"
+    max_items: 10
+
+  - id: openai_release_notes
+    type: rss_feed
+    name: "OpenAI Official Release Notes"
+    enabled: true
+    url: "https://openai.com/products/release-notes/rss.xml"
+    provider: "openai"
+    max_items: 15
+
+  - id: opencode_x_optional
+    type: rss_feed
+    name: "OpenCode Official X (via RSS Bridge)"
+    enabled: false
+    url: "https://rsshub.example.com/twitter/user/opencode"
+    provider: "opencode"
+    max_items: 10
