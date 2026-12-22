@@ -1,0 +1,4884 @@
+{
+  "models": {
+    "aion-labs/aion-labs/aion-2.0": {
+      "context_length": 131072,
+      "input_price_per_million": 0.8,
+      "model_id": "aion-labs/aion-2.0",
+      "name": "AionLabs: Aion-2.0",
+      "output_price_per_million": 1.6,
+      "provider": "aion-labs",
+      "source_url": "https://openrouter.ai/aion-labs/aion-2.0",
+      "status": "active"
+    },
+    "aion-labs/aion-labs/aion-3.0": {
+      "context_length": 131072,
+      "input_price_per_million": 3.0,
+      "model_id": "aion-labs/aion-3.0",
+      "name": "AionLabs: Aion-3.0",
+      "output_price_per_million": 6.0,
+      "provider": "aion-labs",
+      "source_url": "https://openrouter.ai/aion-labs/aion-3.0",
+      "status": "active"
+    },
+    "aion-labs/aion-labs/aion-3.0-mini": {
+      "context_length": 131072,
+      "input_price_per_million": 0.7,
+      "model_id": "aion-labs/aion-3.0-mini",
+      "name": "AionLabs: Aion-3.0-Mini",
+      "output_price_per_million": 1.4,
+      "provider": "aion-labs",
+      "source_url": "https://openrouter.ai/aion-labs/aion-3.0-mini",
+      "status": "active"
+    },
+    "aion-labs/aion-labs/aion-3.5": {
+      "context_length": 262144,
+      "input_price_per_million": 3.0,
+      "model_id": "aion-labs/aion-3.5",
+      "name": "AionLabs: Aion 3.5",
+      "output_price_per_million": 6.0,
+      "provider": "aion-labs",
+      "source_url": "https://openrouter.ai/aion-labs/aion-3.5",
+      "status": "active"
+    },
+    "aion-labs/aion-labs/aion-3.5-mini": {
+      "context_length": 262144,
+      "input_price_per_million": 0.7,
+      "model_id": "aion-labs/aion-3.5-mini",
+      "name": "AionLabs: Aion 3.5 Mini",
+      "output_price_per_million": 1.4,
+      "provider": "aion-labs",
+      "source_url": "https://openrouter.ai/aion-labs/aion-3.5-mini",
+      "status": "active"
+    },
+    "aion-labs/aion-labs/aion-rp-llama-3.1-8b": {
+      "context_length": 32768,
+      "input_price_per_million": 0.8,
+      "model_id": "aion-labs/aion-rp-llama-3.1-8b",
+      "name": "AionLabs: Aion-RP 1.0 (8B)",
+      "output_price_per_million": 1.6,
+      "provider": "aion-labs",
+      "source_url": "https://openrouter.ai/aion-labs/aion-rp-llama-3.1-8b",
+      "status": "active"
+    },
+    "amazon/amazon/ergo-1.0": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.0,
+      "model_id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "output_price_per_million": 3.0,
+      "provider": "amazon",
+      "source_url": "https://openrouter.ai/amazon/ergo-1.0",
+      "status": "active"
+    },
+    "amazon/amazon/ergo-1.0:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.4,
+      "model_id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "output_price_per_million": 1.25,
+      "provider": "amazon",
+      "source_url": "https://openrouter.ai/amazon/ergo-1.0:batch",
+      "status": "active"
+    },
+    "amazon/amazon/ergo-1.0:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.85,
+      "model_id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "output_price_per_million": 2.65,
+      "provider": "amazon",
+      "source_url": "https://openrouter.ai/amazon/ergo-1.0:tee",
+      "status": "active"
+    },
+    "amazon/amazon/nova-2-lite-v1": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.33,
+      "model_id": "amazon/nova-2-lite-v1",
+      "name": "Amazon: Nova 2 Lite",
+      "output_price_per_million": 2.75,
+      "provider": "amazon",
+      "source_url": "https://openrouter.ai/amazon/nova-2-lite-v1",
+      "status": "active"
+    },
+    "amazon/amazon/nova-lite-v1": {
+      "context_length": 300000,
+      "input_price_per_million": 0.06,
+      "model_id": "amazon/nova-lite-v1",
+      "name": "Amazon: Nova Lite 1.0",
+      "output_price_per_million": 0.24,
+      "provider": "amazon",
+      "source_url": "https://openrouter.ai/amazon/nova-lite-v1",
+      "status": "active"
+    },
+    "amazon/amazon/nova-micro-v1": {
+      "context_length": 128000,
+      "input_price_per_million": 0.035,
+      "model_id": "amazon/nova-micro-v1",
+      "name": "Amazon: Nova Micro 1.0",
+      "output_price_per_million": 0.14,
+      "provider": "amazon",
+      "source_url": "https://openrouter.ai/amazon/nova-micro-v1",
+      "status": "active"
+    },
+    "amazon/amazon/nova-pro-v1": {
+      "context_length": 300000,
+      "input_price_per_million": 0.8,
+      "model_id": "amazon/nova-pro-v1",
+      "name": "Amazon: Nova Pro 1.0",
+      "output_price_per_million": 3.2,
+      "provider": "amazon",
+      "source_url": "https://openrouter.ai/amazon/nova-pro-v1",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-fable-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 10.0,
+      "model_id": "anthropic/claude-fable-5",
+      "name": "Anthropic: Claude Fable 5",
+      "output_price_per_million": 50.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-fable-5.1": {
+      "context_length": 1000000,
+      "input_price_per_million": 10.0,
+      "model_id": "anthropic/claude-fable-5.1",
+      "name": "Anthropic: Claude Fable 5.1",
+      "output_price_per_million": 50.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5.1",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-fable-5.1:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 5.0,
+      "model_id": "anthropic/claude-fable-5.1:batch",
+      "name": "Anthropic: Claude Fable 5.1 (batch)",
+      "output_price_per_million": 25.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5.1:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-fable-5.2": {
+      "context_length": 1000000,
+      "input_price_per_million": 8.0,
+      "model_id": "anthropic/claude-fable-5.2",
+      "name": "Anthropic: Claude Fable 5.2",
+      "output_price_per_million": 40.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5.2",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-fable-5.2:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 4.0,
+      "model_id": "anthropic/claude-fable-5.2:batch",
+      "name": "Anthropic: Claude Fable 5.2 (batch)",
+      "output_price_per_million": 20.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5.2:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-fable-5:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 5.0,
+      "model_id": "anthropic/claude-fable-5:batch",
+      "name": "Anthropic: Claude Fable 5 (batch)",
+      "output_price_per_million": 25.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-haiku-4.5": {
+      "context_length": 200000,
+      "input_price_per_million": 1.0,
+      "model_id": "anthropic/claude-haiku-4.5",
+      "name": "Anthropic: Claude Haiku 4.5",
+      "output_price_per_million": 5.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-haiku-4.5",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-haiku-4.5:batch": {
+      "context_length": 200000,
+      "input_price_per_million": 0.5,
+      "model_id": "anthropic/claude-haiku-4.5:batch",
+      "name": "Anthropic: Claude Haiku 4.5 (batch)",
+      "output_price_per_million": 2.5,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-haiku-4.5:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-haiku-5.5": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.1,
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Anthropic: Claude Haiku 5.5",
+      "output_price_per_million": 0.5,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-haiku-5.5",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-haiku-5.5:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.05,
+      "model_id": "anthropic/claude-haiku-5.5:batch",
+      "name": "Anthropic: Claude Haiku 5.5 (batch)",
+      "output_price_per_million": 0.25,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-haiku-5.5:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-mythos-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 10.0,
+      "model_id": "anthropic/claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "output_price_per_million": 50.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-mythos-5",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-mythos-5.1": {
+      "context_length": 1000000,
+      "input_price_per_million": 10.0,
+      "model_id": "anthropic/claude-mythos-5.1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "output_price_per_million": 50.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-mythos-5.1",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-mythos-5.2": {
+      "context_length": 1000000,
+      "input_price_per_million": 8.0,
+      "model_id": "anthropic/claude-mythos-5.2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "output_price_per_million": 40.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-mythos-5.2",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-4.1": {
+      "context_length": 200000,
+      "input_price_per_million": 15.0,
+      "model_id": "anthropic/claude-opus-4.1",
+      "name": "Anthropic: Claude Opus 4.1",
+      "output_price_per_million": 75.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.1",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-4.1:batch": {
+      "context_length": 200000,
+      "input_price_per_million": 7.5,
+      "model_id": "anthropic/claude-opus-4.1:batch",
+      "name": "Anthropic: Claude Opus 4.1 (batch)",
+      "output_price_per_million": 37.5,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.1:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-4.5": {
+      "context_length": 200000,
+      "input_price_per_million": 5.0,
+      "model_id": "anthropic/claude-opus-4.5",
+      "name": "Anthropic: Claude Opus 4.5",
+      "output_price_per_million": 25.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.5",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-4.5:batch": {
+      "context_length": 200000,
+      "input_price_per_million": 2.5,
+      "model_id": "anthropic/claude-opus-4.5:batch",
+      "name": "Anthropic: Claude Opus 4.5 (batch)",
+      "output_price_per_million": 12.5,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.5:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-4.6": {
+      "context_length": 1000000,
+      "input_price_per_million": 5.0,
+      "model_id": "anthropic/claude-opus-4.6",
+      "name": "Anthropic: Claude Opus 4.6",
+      "output_price_per_million": 25.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.6",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-4.6:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.5,
+      "model_id": "anthropic/claude-opus-4.6:batch",
+      "name": "Anthropic: Claude Opus 4.6 (batch)",
+      "output_price_per_million": 12.5,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.6:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-4.7": {
+      "context_length": 1000000,
+      "input_price_per_million": 5.0,
+      "model_id": "anthropic/claude-opus-4.7",
+      "name": "Anthropic: Claude Opus 4.7",
+      "output_price_per_million": 25.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.7",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-4.7:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.5,
+      "model_id": "anthropic/claude-opus-4.7:batch",
+      "name": "Anthropic: Claude Opus 4.7 (batch)",
+      "output_price_per_million": 12.5,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.7:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-4.8": {
+      "context_length": 1000000,
+      "input_price_per_million": 5.0,
+      "model_id": "anthropic/claude-opus-4.8",
+      "name": "Anthropic: Claude Opus 4.8",
+      "output_price_per_million": 25.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.8",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-4.8:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.5,
+      "model_id": "anthropic/claude-opus-4.8:batch",
+      "name": "Anthropic: Claude Opus 4.8 (batch)",
+      "output_price_per_million": 12.5,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.8:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 5.0,
+      "model_id": "anthropic/claude-opus-5",
+      "name": "Anthropic: Claude Opus 5",
+      "output_price_per_million": 25.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-5",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-5.5": {
+      "context_length": 1000000,
+      "input_price_per_million": 4.0,
+      "model_id": "anthropic/claude-opus-5.5",
+      "name": "Anthropic: Claude Opus 5.5",
+      "output_price_per_million": 20.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-5.5",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-5.5:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.0,
+      "model_id": "anthropic/claude-opus-5.5:batch",
+      "name": "Anthropic: Claude Opus 5.5 (batch)",
+      "output_price_per_million": 10.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-5.5:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-5.6": {
+      "context_length": 1000000,
+      "input_price_per_million": 4.0,
+      "model_id": "anthropic/claude-opus-5.6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "output_price_per_million": 20.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-opus-5:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.5,
+      "model_id": "anthropic/claude-opus-5:batch",
+      "name": "Anthropic: Claude Opus 5 (batch)",
+      "output_price_per_million": 12.5,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-5:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-sonnet-4.5": {
+      "context_length": 1000000,
+      "input_price_per_million": 3.0,
+      "model_id": "anthropic/claude-sonnet-4.5",
+      "name": "Anthropic: Claude Sonnet 4.5",
+      "output_price_per_million": 15.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-4.5",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-sonnet-4.6": {
+      "context_length": 1000000,
+      "input_price_per_million": 3.0,
+      "model_id": "anthropic/claude-sonnet-4.6",
+      "name": "Anthropic: Claude Sonnet 4.6",
+      "output_price_per_million": 15.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-4.6",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-sonnet-4.6:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.5,
+      "model_id": "anthropic/claude-sonnet-4.6:batch",
+      "name": "Anthropic: Claude Sonnet 4.6 (batch)",
+      "output_price_per_million": 7.5,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-4.6:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-sonnet-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.0,
+      "model_id": "anthropic/claude-sonnet-5",
+      "name": "Anthropic: Claude Sonnet 5",
+      "output_price_per_million": 10.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-sonnet-5.5": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.0,
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "name": "Anthropic: Claude Sonnet 5.5",
+      "output_price_per_million": 10.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-sonnet-5.5:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.0,
+      "model_id": "anthropic/claude-sonnet-5.5:batch",
+      "name": "Anthropic: Claude Sonnet 5.5 (batch)",
+      "output_price_per_million": 5.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.5:batch",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-sonnet-5.6": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.0,
+      "model_id": "anthropic/claude-sonnet-5.6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "output_price_per_million": 10.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-sonnet-5:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.0,
+      "model_id": "anthropic/claude-sonnet-5:batch",
+      "name": "Anthropic: Claude Sonnet 5 (batch)",
+      "output_price_per_million": 5.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5:batch",
+      "status": "active"
+    },
+    "baidu/baidu/ernie-5.5-flash-preview": {
+      "context_length": 1024000,
+      "input_price_per_million": 0.28,
+      "model_id": "baidu/ernie-5.5-flash-preview",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
+      "output_price_per_million": 1.13,
+      "provider": "baidu",
+      "source_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
+      "status": "active"
+    },
+    "baidu/baidu/ernie-light-dt-1.0-intl": {
+      "context_length": 1024000,
+      "input_price_per_million": 1.13,
+      "model_id": "baidu/ernie-light-dt-1.0-intl",
+      "name": "Baidu: ERNIE-Light-DT-1.0",
+      "output_price_per_million": 3.94,
+      "provider": "baidu",
+      "source_url": "https://openrouter.ai/baidu/ernie-light-dt-1.0-intl",
+      "status": "active"
+    },
+    "bytedance-seed/bytedance-seed/seed-2-1-turbo": {
+      "context_length": 262144,
+      "input_price_per_million": 0.5,
+      "model_id": "bytedance-seed/seed-2-1-turbo",
+      "name": "ByteDance Seed: Seed 2.1 Turbo",
+      "output_price_per_million": 2.5,
+      "provider": "bytedance-seed",
+      "source_url": "https://openrouter.ai/bytedance-seed/seed-2-1-turbo",
+      "status": "active"
+    },
+    "bytedance-seed/bytedance-seed/seed-2.0-lite": {
+      "context_length": 262144,
+      "input_price_per_million": 0.25,
+      "model_id": "bytedance-seed/seed-2.0-lite",
+      "name": "ByteDance Seed: Seed-2.0-Lite",
+      "output_price_per_million": 2.0,
+      "provider": "bytedance-seed",
+      "source_url": "https://openrouter.ai/bytedance-seed/seed-2.0-lite",
+      "status": "active"
+    },
+    "bytedance-seed/bytedance-seed/seed-2.0-mini": {
+      "context_length": 262144,
+      "input_price_per_million": 0.1,
+      "model_id": "bytedance-seed/seed-2.0-mini",
+      "name": "ByteDance Seed: Seed-2.0-Mini",
+      "output_price_per_million": 0.4,
+      "provider": "bytedance-seed",
+      "source_url": "https://openrouter.ai/bytedance-seed/seed-2.0-mini",
+      "status": "active"
+    },
+    "bytedance/bytedance/ui-tars-1.5-7b": {
+      "context_length": 128000,
+      "input_price_per_million": 0.1,
+      "model_id": "bytedance/ui-tars-1.5-7b",
+      "name": "ByteDance: UI-TARS 7B ",
+      "output_price_per_million": 0.2,
+      "provider": "bytedance",
+      "source_url": "https://openrouter.ai/bytedance/ui-tars-1.5-7b",
+      "status": "active"
+    },
+    "cognitivecomputations/cognitivecomputations/dolphin-mistral-24b-venice-edition": {
+      "context_length": 128000,
+      "input_price_per_million": 0.1,
+      "model_id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "name": "Venice: Uncensored",
+      "output_price_per_million": 0.45,
+      "provider": "cognitivecomputations",
+      "source_url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "status": "active"
+    },
+    "cohere/cohere/command-a": {
+      "context_length": 256000,
+      "input_price_per_million": 2.5,
+      "model_id": "cohere/command-a",
+      "name": "Cohere: Command A",
+      "output_price_per_million": 10.0,
+      "provider": "cohere",
+      "source_url": "https://openrouter.ai/cohere/command-a",
+      "status": "active"
+    },
+    "cohere/cohere/command-a-plus": {
+      "context_length": 192000,
+      "input_price_per_million": 0.3,
+      "model_id": "cohere/command-a-plus",
+      "name": "Cohere: Command A+",
+      "output_price_per_million": 1.5,
+      "provider": "cohere",
+      "source_url": "https://openrouter.ai/cohere/command-a-plus",
+      "status": "active"
+    },
+    "cohere/cohere/command-r-08-2024": {
+      "context_length": 128000,
+      "input_price_per_million": 0.15,
+      "model_id": "cohere/command-r-08-2024",
+      "name": "Cohere: Command R (08-2024)",
+      "output_price_per_million": 0.6,
+      "provider": "cohere",
+      "source_url": "https://openrouter.ai/cohere/command-r-08-2024",
+      "status": "active"
+    },
+    "cohere/cohere/command-r-plus-08-2024": {
+      "context_length": 128000,
+      "input_price_per_million": 2.5,
+      "model_id": "cohere/command-r-plus-08-2024",
+      "name": "Cohere: Command R+ (08-2024)",
+      "output_price_per_million": 10.0,
+      "provider": "cohere",
+      "source_url": "https://openrouter.ai/cohere/command-r-plus-08-2024",
+      "status": "active"
+    },
+    "cohere/cohere/command-r7b-12-2024": {
+      "context_length": 128000,
+      "input_price_per_million": 0.0375,
+      "model_id": "cohere/command-r7b-12-2024",
+      "name": "Cohere: Command R7B (12-2024)",
+      "output_price_per_million": 0.15,
+      "provider": "cohere",
+      "source_url": "https://openrouter.ai/cohere/command-r7b-12-2024",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-chat": {
+      "context_length": 163840,
+      "input_price_per_million": 0.2574,
+      "model_id": "deepseek/deepseek-chat",
+      "name": "DeepSeek: DeepSeek V3",
+      "output_price_per_million": 1.0287,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-chat",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-chat-v3-0324": {
+      "context_length": 163840,
+      "input_price_per_million": 0.25,
+      "model_id": "deepseek/deepseek-chat-v3-0324",
+      "name": "DeepSeek: DeepSeek V3 0324",
+      "output_price_per_million": 1.0,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-chat-v3-0324",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-chat-v3.1": {
+      "context_length": 163840,
+      "input_price_per_million": 0.25,
+      "model_id": "deepseek/deepseek-chat-v3.1",
+      "name": "DeepSeek: DeepSeek V3.1",
+      "output_price_per_million": 0.95,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-chat-v3.1",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-r1-0528": {
+      "context_length": 163840,
+      "input_price_per_million": 0.5,
+      "model_id": "deepseek/deepseek-r1-0528",
+      "name": "DeepSeek: R1 0528",
+      "output_price_per_million": 2.15,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-r1-0528",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v3.1-terminus": {
+      "context_length": 163840,
+      "input_price_per_million": 0.27,
+      "model_id": "deepseek/deepseek-v3.1-terminus",
+      "name": "DeepSeek: DeepSeek V3.1 Terminus",
+      "output_price_per_million": 1.0,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v3.1-terminus",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v3.2": {
+      "context_length": 163840,
+      "input_price_per_million": 0.26,
+      "model_id": "deepseek/deepseek-v3.2",
+      "name": "DeepSeek: DeepSeek V3.2",
+      "output_price_per_million": 0.38,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v3.2",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v3.2-exp": {
+      "context_length": 163840,
+      "input_price_per_million": 0.27,
+      "model_id": "deepseek/deepseek-v3.2-exp",
+      "name": "DeepSeek: DeepSeek V3.2 Exp",
+      "output_price_per_million": 0.41,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v3.2-exp",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.09,
+      "model_id": "deepseek/deepseek-v4-flash",
+      "name": "DeepSeek: DeepSeek V4 Flash 0423",
+      "output_price_per_million": 0.18,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4-flash-0731": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.06,
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "output_price_per_million": 0.18,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4-flash-0731:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.048,
+      "model_id": "deepseek/deepseek-v4-flash-0731:batch",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
+      "output_price_per_million": 0.144,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731:batch",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4-flash-vision-exp": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.2156,
+      "model_id": "deepseek/deepseek-v4-flash-vision-exp",
+      "name": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+      "output_price_per_million": 0.6468,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4-pro": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.888188,
+      "model_id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "output_price_per_million": 1.5082,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4-pro-0813": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.32,
+      "model_id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "output_price_per_million": 3.96,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4.1-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.13,
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "output_price_per_million": 0.59,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4.1-flash-1017": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.098,
+      "model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "output_price_per_million": 0.294,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4.1-flash-1017:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.035,
+      "model_id": "deepseek/deepseek-v4.1-flash-1017:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
+      "output_price_per_million": 0.149,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:batch",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4.1-flash-1017:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.3,
+      "model_id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "output_price_per_million": 1.2,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4.1-flash-1214": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.034,
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "output_price_per_million": 0.46,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4.1-flash-1214:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.045,
+      "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "output_price_per_million": 0.171,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4.1-flash-1214:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.55,
+      "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "output_price_per_million": 1.4,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
+      "status": "active"
+    },
+    "deepseek/deepseek/deepseek-v4.1-flash:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.05,
+      "model_id": "deepseek/deepseek-v4.1-flash:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash (batch)",
+      "output_price_per_million": 0.15,
+      "provider": "deepseek",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash:batch",
+      "status": "active"
+    },
+    "elorian/elorian/glimpse": {
+      "context_length": 262144,
+      "input_price_per_million": 0.6,
+      "model_id": "elorian/glimpse",
+      "name": "Elorian: Glimpse",
+      "output_price_per_million": 3.0,
+      "provider": "elorian",
+      "source_url": "https://openrouter.ai/elorian/glimpse",
+      "status": "active"
+    },
+    "fireworks/fireworks/ember-1": {
+      "context_length": 1048576,
+      "input_price_per_million": 3.0,
+      "model_id": "fireworks/ember-1",
+      "name": "Fireworks: Ember-1",
+      "output_price_per_million": 15.0,
+      "provider": "fireworks",
+      "source_url": "https://openrouter.ai/fireworks/ember-1",
+      "status": "active"
+    },
+    "google/google/gemini-2.5-flash-image": {
+      "context_length": 32768,
+      "input_price_per_million": 0.3,
+      "model_id": "google/gemini-2.5-flash-image",
+      "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
+      "output_price_per_million": 2.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-2.5-flash-image",
+      "status": "active"
+    },
+    "google/google/gemini-2.5-flash-lite": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.1,
+      "model_id": "google/gemini-2.5-flash-lite",
+      "name": "Google: Gemini 2.5 Flash Lite",
+      "output_price_per_million": 0.4,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-2.5-flash-lite",
+      "status": "active"
+    },
+    "google/google/gemini-2.5-pro-preview": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.25,
+      "model_id": "google/gemini-2.5-pro-preview",
+      "name": "Google: Gemini 2.5 Pro Preview 06-05",
+      "output_price_per_million": 10.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-2.5-pro-preview",
+      "status": "active"
+    },
+    "google/google/gemini-3-flash-preview": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.5,
+      "model_id": "google/gemini-3-flash-preview",
+      "name": "Google: Gemini 3 Flash Preview",
+      "output_price_per_million": 3.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3-flash-preview",
+      "status": "active"
+    },
+    "google/google/gemini-3-flash-preview:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.25,
+      "model_id": "google/gemini-3-flash-preview:batch",
+      "name": "Google: Gemini 3 Flash Preview (batch)",
+      "output_price_per_million": 1.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3-flash-preview:batch",
+      "status": "active"
+    },
+    "google/google/gemini-3-pro-image": {
+      "context_length": 131072,
+      "input_price_per_million": 2.0,
+      "model_id": "google/gemini-3-pro-image",
+      "name": "Google: Nano Banana Pro (Gemini 3 Pro Image)",
+      "output_price_per_million": 12.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3-pro-image",
+      "status": "active"
+    },
+    "google/google/gemini-3-pro-image-preview": {
+      "context_length": 65536,
+      "input_price_per_million": 2.0,
+      "model_id": "google/gemini-3-pro-image-preview",
+      "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
+      "output_price_per_million": 12.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3-pro-image-preview",
+      "status": "active"
+    },
+    "google/google/gemini-3.1-flash-image": {
+      "context_length": 131072,
+      "input_price_per_million": 0.5,
+      "model_id": "google/gemini-3.1-flash-image",
+      "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
+      "output_price_per_million": 3.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-image",
+      "status": "active"
+    },
+    "google/google/gemini-3.1-flash-image-preview": {
+      "context_length": 65536,
+      "input_price_per_million": 0.5,
+      "model_id": "google/gemini-3.1-flash-image-preview",
+      "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+      "output_price_per_million": 3.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-image-preview",
+      "status": "active"
+    },
+    "google/google/gemini-3.1-flash-lite": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.25,
+      "model_id": "google/gemini-3.1-flash-lite",
+      "name": "Google: Gemini 3.1 Flash Lite",
+      "output_price_per_million": 1.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite",
+      "status": "active"
+    },
+    "google/google/gemini-3.1-flash-lite-image": {
+      "context_length": 65536,
+      "input_price_per_million": 0.25,
+      "model_id": "google/gemini-3.1-flash-lite-image",
+      "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+      "output_price_per_million": 1.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-image",
+      "status": "active"
+    },
+    "google/google/gemini-3.1-flash-lite-image:batch": {
+      "context_length": 65536,
+      "input_price_per_million": 0.125,
+      "model_id": "google/gemini-3.1-flash-lite-image:batch",
+      "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+      "output_price_per_million": 0.75,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-image:batch",
+      "status": "active"
+    },
+    "google/google/gemini-3.1-flash-lite-preview": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.25,
+      "model_id": "google/gemini-3.1-flash-lite-preview",
+      "name": "Google: Gemini 3.1 Flash Lite Preview",
+      "output_price_per_million": 1.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-preview",
+      "status": "active"
+    },
+    "google/google/gemini-3.1-flash-lite:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.125,
+      "model_id": "google/gemini-3.1-flash-lite:batch",
+      "name": "Google: Gemini 3.1 Flash Lite (batch)",
+      "output_price_per_million": 0.75,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite:batch",
+      "status": "active"
+    },
+    "google/google/gemini-3.1-pro-preview": {
+      "context_length": 1048576,
+      "input_price_per_million": 2.0,
+      "model_id": "google/gemini-3.1-pro-preview",
+      "name": "Google: Gemini 3.1 Pro Preview",
+      "output_price_per_million": 12.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-pro-preview",
+      "status": "active"
+    },
+    "google/google/gemini-3.1-pro-preview-customtools": {
+      "context_length": 1048576,
+      "input_price_per_million": 2.0,
+      "model_id": "google/gemini-3.1-pro-preview-customtools",
+      "name": "Google: Gemini 3.1 Pro Preview Custom Tools",
+      "output_price_per_million": 12.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-pro-preview-customtools",
+      "status": "active"
+    },
+    "google/google/gemini-3.1-pro-preview:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.0,
+      "model_id": "google/gemini-3.1-pro-preview:batch",
+      "name": "Google: Gemini 3.1 Pro Preview (batch)",
+      "output_price_per_million": 6.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-pro-preview:batch",
+      "status": "active"
+    },
+    "google/google/gemini-3.5-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "google/gemini-3.5-flash",
+      "name": "Google: Gemini 3.5 Flash",
+      "output_price_per_million": 9.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.5-flash",
+      "status": "active"
+    },
+    "google/google/gemini-3.5-flash-lite": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.3,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Google: Gemini 3.5 Flash Lite",
+      "output_price_per_million": 2.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.5-flash-lite",
+      "status": "active"
+    },
+    "google/google/gemini-3.5-flash-lite:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.15,
+      "model_id": "google/gemini-3.5-flash-lite:batch",
+      "name": "Google: Gemini 3.5 Flash Lite (batch)",
+      "output_price_per_million": 1.25,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.5-flash-lite:batch",
+      "status": "active"
+    },
+    "google/google/gemini-3.5-flash:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.75,
+      "model_id": "google/gemini-3.5-flash:batch",
+      "name": "Google: Gemini 3.5 Flash (batch)",
+      "output_price_per_million": 4.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.5-flash:batch",
+      "status": "active"
+    },
+    "google/google/gemini-3.6-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.75,
+      "model_id": "google/gemini-3.6-flash",
+      "name": "Google: Gemini 3.6 Flash",
+      "output_price_per_million": 3.75,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.6-flash",
+      "status": "active"
+    },
+    "google/google/gemini-3.6-flash:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.375,
+      "model_id": "google/gemini-3.6-flash:batch",
+      "name": "Google: Gemini 3.6 Flash (batch)",
+      "output_price_per_million": 1.875,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.6-flash:batch",
+      "status": "active"
+    },
+    "google/google/gemini-3.7-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.75,
+      "model_id": "google/gemini-3.7-flash",
+      "name": "Google: Gemini 3.7 Flash",
+      "output_price_per_million": 3.75,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.7-flash",
+      "status": "active"
+    },
+    "google/google/gemini-3.7-flash:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.375,
+      "model_id": "google/gemini-3.7-flash:batch",
+      "name": "Google: Gemini 3.7 Flash (batch)",
+      "output_price_per_million": 1.875,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.7-flash:batch",
+      "status": "active"
+    },
+    "google/google/gemini-3.8-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.825,
+      "model_id": "google/gemini-3.8-flash",
+      "name": "Google: Gemini 3.8 Flash",
+      "output_price_per_million": 4.125,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.8-flash",
+      "status": "active"
+    },
+    "google/google/gemini-3.8-flash:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.375,
+      "model_id": "google/gemini-3.8-flash:batch",
+      "name": "Google: Gemini 3.8 Flash (batch)",
+      "output_price_per_million": 1.875,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-3.8-flash:batch",
+      "status": "active"
+    },
+    "google/google/gemini-4-argon": {
+      "context_length": 1048576,
+      "input_price_per_million": 4.0,
+      "model_id": "google/gemini-4-argon",
+      "name": "Google: Gemini 4 Argon",
+      "output_price_per_million": 20.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-4-argon",
+      "status": "active"
+    },
+    "google/google/gemini-4-argon:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 2.0,
+      "model_id": "google/gemini-4-argon:batch",
+      "name": "Google: Gemini 4 Argon (batch)",
+      "output_price_per_million": 10.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-4-argon:batch",
+      "status": "active"
+    },
+    "google/google/gemini-4-carbon": {
+      "context_length": 1048576,
+      "input_price_per_million": 4.0,
+      "model_id": "google/gemini-4-carbon",
+      "name": "Google: Gemini 4 Carbon",
+      "output_price_per_million": 20.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-4-carbon",
+      "status": "active"
+    },
+    "google/google/gemini-4-carbon:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 2.0,
+      "model_id": "google/gemini-4-carbon:batch",
+      "name": "Google: Gemini 4 Carbon (batch)",
+      "output_price_per_million": 10.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-4-carbon:batch",
+      "status": "active"
+    },
+    "google/google/gemini-4-hydrogen": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "google/gemini-4-hydrogen",
+      "name": "Google: Gemini 4 Hydrogen",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-4-hydrogen",
+      "status": "active"
+    },
+    "google/google/gemini-4-hydrogen:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.75,
+      "model_id": "google/gemini-4-hydrogen:batch",
+      "name": "Google: Gemini 4 Hydrogen (batch)",
+      "output_price_per_million": 3.75,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-4-hydrogen:batch",
+      "status": "active"
+    },
+    "google/google/gemini-4-neon": {
+      "context_length": 1048576,
+      "input_price_per_million": 3.0,
+      "model_id": "google/gemini-4-neon",
+      "name": "Google: Gemini 4 Neon",
+      "output_price_per_million": 15.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-4-neon",
+      "status": "active"
+    },
+    "google/google/gemini-4-neon:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "google/gemini-4-neon:batch",
+      "name": "Google: Gemini 4 Neon (batch)",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-4-neon:batch",
+      "status": "active"
+    },
+    "google/google/gemini-helium": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "google/gemini-helium",
+      "name": "Google: Gemini Helium",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-helium",
+      "status": "active"
+    },
+    "google/google/gemini-helium:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.75,
+      "model_id": "google/gemini-helium:batch",
+      "name": "Google: Gemini Helium (batch)",
+      "output_price_per_million": 3.75,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-helium:batch",
+      "status": "active"
+    },
+    "google/google/gemini-nano-banana-2.1": {
+      "context_length": 65536,
+      "input_price_per_million": 1.5,
+      "model_id": "google/gemini-nano-banana-2.1",
+      "name": "Google: Nano Banana 2.1",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-nano-banana-2.1",
+      "status": "active"
+    },
+    "google/google/gemini-nano-banana-2.1:batch": {
+      "context_length": 65536,
+      "input_price_per_million": 0.75,
+      "model_id": "google/gemini-nano-banana-2.1:batch",
+      "name": "Google: Nano Banana 2.1 (batch)",
+      "output_price_per_million": 3.75,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-nano-banana-2.1:batch",
+      "status": "active"
+    },
+    "google/google/gemini-nano-banana-3": {
+      "context_length": 131072,
+      "input_price_per_million": 1.5,
+      "model_id": "google/gemini-nano-banana-3",
+      "name": "Google: Nano Banana 3",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-nano-banana-3",
+      "status": "active"
+    },
+    "google/google/gemini-omni-1.1-flash": {
+      "context_length": 131072,
+      "input_price_per_million": 1.5,
+      "model_id": "google/gemini-omni-1.1-flash",
+      "name": "Google: Gemini Omni 1.1 Flash",
+      "output_price_per_million": 9.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-omni-1.1-flash",
+      "status": "active"
+    },
+    "google/google/gemini-omni-1.2-flash": {
+      "context_length": 131072,
+      "input_price_per_million": 1.5,
+      "model_id": "google/gemini-omni-1.2-flash",
+      "name": "Google: Gemini Omni 1.2 Flash",
+      "output_price_per_million": 9.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-omni-1.2-flash",
+      "status": "active"
+    },
+    "google/google/gemma-2-27b-it": {
+      "context_length": 8192,
+      "input_price_per_million": 0.65,
+      "model_id": "google/gemma-2-27b-it",
+      "name": "Google: Gemma 2 27B",
+      "output_price_per_million": 0.65,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemma-2-27b-it",
+      "status": "active"
+    },
+    "google/google/gemma-3-12b-it": {
+      "context_length": 131072,
+      "input_price_per_million": 0.05,
+      "model_id": "google/gemma-3-12b-it",
+      "name": "Google: Gemma 3 12B",
+      "output_price_per_million": 0.15,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemma-3-12b-it",
+      "status": "active"
+    },
+    "google/google/gemma-3-27b-it": {
+      "context_length": 131072,
+      "input_price_per_million": 0.08,
+      "model_id": "google/gemma-3-27b-it",
+      "name": "Google: Gemma 3 27B",
+      "output_price_per_million": 0.16,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemma-3-27b-it",
+      "status": "active"
+    },
+    "google/google/gemma-3-4b-it": {
+      "context_length": 131072,
+      "input_price_per_million": 0.04,
+      "model_id": "google/gemma-3-4b-it",
+      "name": "Google: Gemma 3 4B",
+      "output_price_per_million": 0.05,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemma-3-4b-it",
+      "status": "active"
+    },
+    "google/google/gemma-4-26b-a4b-it": {
+      "context_length": 262144,
+      "input_price_per_million": 0.075,
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "output_price_per_million": 0.225,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+      "status": "active"
+    },
+    "google/google/gemma-4-26b-a4b-it:free": {
+      "context_length": 262144,
+      "input_price_per_million": 0.0,
+      "model_id": "google/gemma-4-26b-a4b-it:free",
+      "name": "Google: Gemma 4 26B A4B  (free)",
+      "output_price_per_million": 0.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+      "status": "active"
+    },
+    "google/google/gemma-4-26b-a4b-it:tee": {
+      "context_length": 262144,
+      "input_price_per_million": 0.032,
+      "model_id": "google/gemma-4-26b-a4b-it:tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "output_price_per_million": 0.117,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:tee",
+      "status": "active"
+    },
+    "google/google/gemma-4-31b-it": {
+      "context_length": 262144,
+      "input_price_per_million": 0.2,
+      "model_id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "output_price_per_million": 0.4,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "status": "active"
+    },
+    "google/google/gemma-4-31b-it:free": {
+      "context_length": 262144,
+      "input_price_per_million": 0.0,
+      "model_id": "google/gemma-4-31b-it:free",
+      "name": "Google: Gemma 4 31B (free)",
+      "output_price_per_million": 0.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+      "status": "active"
+    },
+    "google/google/gemma-4-31b-it:tee": {
+      "context_length": 262144,
+      "input_price_per_million": 0.096,
+      "model_id": "google/gemma-4-31b-it:tee",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "output_price_per_million": 0.296,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemma-4-31b-it:tee",
+      "status": "active"
+    },
+    "google/google/lyria-3-clip-preview": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.0,
+      "model_id": "google/lyria-3-clip-preview",
+      "name": "Google: Lyria 3 Clip Preview",
+      "output_price_per_million": 0.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/lyria-3-clip-preview",
+      "status": "active"
+    },
+    "google/google/lyria-3-pro-preview": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.0,
+      "model_id": "google/lyria-3-pro-preview",
+      "name": "Google: Lyria 3 Pro Preview",
+      "output_price_per_million": 0.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/lyria-3-pro-preview",
+      "status": "active"
+    },
+    "google/google/lyria-4": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.0,
+      "model_id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "output_price_per_million": 0.0,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/lyria-4",
+      "status": "active"
+    },
+    "gryphe/gryphe/mythomax-l2-13b": {
+      "context_length": 4096,
+      "input_price_per_million": 0.08,
+      "model_id": "gryphe/mythomax-l2-13b",
+      "name": "MythoMax 13B",
+      "output_price_per_million": 0.11,
+      "provider": "gryphe",
+      "source_url": "https://openrouter.ai/gryphe/mythomax-l2-13b",
+      "status": "active"
+    },
+    "ibm-granite/ibm-granite/granite-4.2-8b": {
+      "context_length": 131072,
+      "input_price_per_million": 0.06,
+      "model_id": "ibm-granite/granite-4.2-8b",
+      "name": "IBM: Granite 4.2 8B",
+      "output_price_per_million": 0.15,
+      "provider": "ibm-granite",
+      "source_url": "https://openrouter.ai/ibm-granite/granite-4.2-8b",
+      "status": "active"
+    },
+    "inclusionai/inclusionai/ling-3.0-flash": {
+      "context_length": 262144,
+      "input_price_per_million": 0.021,
+      "model_id": "inclusionai/ling-3.0-flash",
+      "name": "inclusionAI: Ling 3.0 Flash",
+      "output_price_per_million": 0.063,
+      "provider": "inclusionai",
+      "source_url": "https://openrouter.ai/inclusionai/ling-3.0-flash",
+      "status": "active"
+    },
+    "inclusionai/inclusionai/ling-3.1-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.075,
+      "model_id": "inclusionai/ling-3.1-flash",
+      "name": "inclusionAI: Ling 3.1 Flash",
+      "output_price_per_million": 0.225,
+      "provider": "inclusionai",
+      "source_url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
+      "status": "active"
+    },
+    "inclusionai/inclusionai/ling-3.2-air": {
+      "context_length": 262144,
+      "input_price_per_million": 0.5,
+      "model_id": "inclusionai/ling-3.2-air",
+      "name": "inclusionAI: Ling 3.2 Air",
+      "output_price_per_million": 1.0,
+      "provider": "inclusionai",
+      "source_url": "https://openrouter.ai/inclusionai/ling-3.2-air",
+      "status": "active"
+    },
+    "inclusionai/inclusionai/ling-3.2-flash": {
+      "context_length": 262144,
+      "input_price_per_million": 0.3,
+      "model_id": "inclusionai/ling-3.2-flash",
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "output_price_per_million": 0.9,
+      "provider": "inclusionai",
+      "source_url": "https://openrouter.ai/inclusionai/ling-3.2-flash",
+      "status": "active"
+    },
+    "inclusionai/inclusionai/lingsante-3.1-air-vl": {
+      "context_length": 131072,
+      "input_price_per_million": 0.12,
+      "model_id": "inclusionai/lingsante-3.1-air-vl",
+      "name": "inclusionAI: LingSante 3.1 Air VL",
+      "output_price_per_million": 0.36,
+      "provider": "inclusionai",
+      "source_url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
+      "status": "active"
+    },
+    "inference-net/inference-net/schematron-v2-small": {
+      "context_length": 128000,
+      "input_price_per_million": 0.05,
+      "model_id": "inference-net/schematron-v2-small",
+      "name": "Inference.net: Schematron V2 Small",
+      "output_price_per_million": 0.23,
+      "provider": "inference-net",
+      "source_url": "https://openrouter.ai/inference-net/schematron-v2-small",
+      "status": "active"
+    },
+    "inference-net/inference-net/schematron-v2-turbo": {
+      "context_length": 128000,
+      "input_price_per_million": 0.03,
+      "model_id": "inference-net/schematron-v2-turbo",
+      "name": "Inference.net: Schematron V2 Turbo",
+      "output_price_per_million": 0.15,
+      "provider": "inference-net",
+      "source_url": "https://openrouter.ai/inference-net/schematron-v2-turbo",
+      "status": "active"
+    },
+    "juice/juice/juice-1": {
+      "context_length": 32000,
+      "input_price_per_million": 3.2,
+      "model_id": "juice/juice-1",
+      "name": "MagicPath: Juice 1",
+      "output_price_per_million": 17.6,
+      "provider": "juice",
+      "source_url": "https://openrouter.ai/juice/juice-1",
+      "status": "active"
+    },
+    "kt/kt/midm-k-3.0-pro": {
+      "context_length": 261795,
+      "input_price_per_million": 0.2,
+      "model_id": "kt/midm-k-3.0-pro",
+      "name": "KT: Mi:dm K 3.0 Pro",
+      "output_price_per_million": 0.8,
+      "provider": "kt",
+      "source_url": "https://openrouter.ai/kt/midm-k-3.0-pro",
+      "status": "active"
+    },
+    "liquid/liquid/lfm-2.5-24b-a2b": {
+      "context_length": 128000,
+      "input_price_per_million": 0.05,
+      "model_id": "liquid/lfm-2.5-24b-a2b",
+      "name": "LiquidAI: LFM2.5-24B-A2B",
+      "output_price_per_million": 0.7,
+      "provider": "liquid",
+      "source_url": "https://openrouter.ai/liquid/lfm-2.5-24b-a2b",
+      "status": "active"
+    },
+    "liquid/liquid/lfm-3-1.7b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.08,
+      "model_id": "liquid/lfm-3-1.7b",
+      "name": "LiquidAI: LFM3-1.7B",
+      "output_price_per_million": 0.2,
+      "provider": "liquid",
+      "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b",
+      "status": "active"
+    },
+    "liquid/liquid/lfm-3-1.7b:free": {
+      "context_length": 262144,
+      "input_price_per_million": 0.0,
+      "model_id": "liquid/lfm-3-1.7b:free",
+      "name": "LiquidAI: LFM3-1.7B (free)",
+      "output_price_per_million": 0.0,
+      "provider": "liquid",
+      "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+      "status": "active"
+    },
+    "meta-llama/meta-llama/llama-3.1-70b-instruct": {
+      "context_length": 131072,
+      "input_price_per_million": 0.72,
+      "model_id": "meta-llama/llama-3.1-70b-instruct",
+      "name": "Meta: Llama 3.1 70B Instruct",
+      "output_price_per_million": 0.72,
+      "provider": "meta-llama",
+      "source_url": "https://openrouter.ai/meta-llama/llama-3.1-70b-instruct",
+      "status": "active"
+    },
+    "meta-llama/meta-llama/llama-3.1-8b-instruct": {
+      "context_length": 131072,
+      "input_price_per_million": 0.05,
+      "model_id": "meta-llama/llama-3.1-8b-instruct",
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "output_price_per_million": 0.08,
+      "provider": "meta-llama",
+      "source_url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
+      "status": "active"
+    },
+    "meta-llama/meta-llama/llama-3.2-3b-instruct": {
+      "context_length": 131072,
+      "input_price_per_million": 0.05,
+      "model_id": "meta-llama/llama-3.2-3b-instruct",
+      "name": "Meta: Llama 3.2 3B Instruct",
+      "output_price_per_million": 0.33,
+      "provider": "meta-llama",
+      "source_url": "https://openrouter.ai/meta-llama/llama-3.2-3b-instruct",
+      "status": "active"
+    },
+    "meta-llama/meta-llama/llama-3.3-70b-instruct": {
+      "context_length": 131072,
+      "input_price_per_million": 0.59,
+      "model_id": "meta-llama/llama-3.3-70b-instruct",
+      "name": "Meta: Llama 3.3 70B Instruct",
+      "output_price_per_million": 0.79,
+      "provider": "meta-llama",
+      "source_url": "https://openrouter.ai/meta-llama/llama-3.3-70b-instruct",
+      "status": "active"
+    },
+    "meta-llama/meta-llama/llama-4-maverick": {
+      "context_length": 524288,
+      "input_price_per_million": 0.35,
+      "model_id": "meta-llama/llama-4-maverick",
+      "name": "Meta: Llama 4 Maverick",
+      "output_price_per_million": 1.0,
+      "provider": "meta-llama",
+      "source_url": "https://openrouter.ai/meta-llama/llama-4-maverick",
+      "status": "active"
+    },
+    "meta-llama/meta-llama/llama-4-scout": {
+      "context_length": 1310720,
+      "input_price_per_million": 0.1,
+      "model_id": "meta-llama/llama-4-scout",
+      "name": "Meta: Llama 4 Scout",
+      "output_price_per_million": 0.3,
+      "provider": "meta-llama",
+      "source_url": "https://openrouter.ai/meta-llama/llama-4-scout",
+      "status": "active"
+    },
+    "meta-llama/meta-llama/llama-guard-4-12b": {
+      "context_length": 163840,
+      "input_price_per_million": 0.18,
+      "model_id": "meta-llama/llama-guard-4-12b",
+      "name": "Meta: Llama Guard 4 12B",
+      "output_price_per_million": 0.18,
+      "provider": "meta-llama",
+      "source_url": "https://openrouter.ai/meta-llama/llama-guard-4-12b",
+      "status": "active"
+    },
+    "meta/meta/muse-ember": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.1,
+      "model_id": "meta/muse-ember",
+      "name": "Meta: Muse Ember",
+      "output_price_per_million": 0.5,
+      "provider": "meta",
+      "source_url": "https://openrouter.ai/meta/muse-ember",
+      "status": "active"
+    },
+    "meta/meta/muse-ember-1.1": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.07,
+      "model_id": "meta/muse-ember-1.1",
+      "name": "Meta: Muse Ember 1.1",
+      "output_price_per_million": 0.35,
+      "provider": "meta",
+      "source_url": "https://openrouter.ai/meta/muse-ember-1.1",
+      "status": "active"
+    },
+    "meta/meta/muse-glimmer-1.5": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.3,
+      "model_id": "meta/muse-glimmer-1.5",
+      "name": "Meta: Muse Glimmer 1.5",
+      "output_price_per_million": 1.2,
+      "provider": "meta",
+      "source_url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+      "status": "active"
+    },
+    "meta/meta/muse-glimmer-30b": {
+      "context_length": 131072,
+      "input_price_per_million": 0.3,
+      "model_id": "meta/muse-glimmer-30b",
+      "name": "Meta: Muse Glimmer 30B",
+      "output_price_per_million": 1.2,
+      "provider": "meta",
+      "source_url": "https://openrouter.ai/meta/muse-glimmer-30b",
+      "status": "active"
+    },
+    "meta/meta/muse-glimmer-30b:batch": {
+      "context_length": 131072,
+      "input_price_per_million": 0.24,
+      "model_id": "meta/muse-glimmer-30b:batch",
+      "name": "Meta: Muse Glimmer 30B (batch)",
+      "output_price_per_million": 0.96,
+      "provider": "meta",
+      "source_url": "https://openrouter.ai/meta/muse-glimmer-30b:batch",
+      "status": "active"
+    },
+    "meta/meta/muse-spark-1.1": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.25,
+      "model_id": "meta/muse-spark-1.1",
+      "name": "Meta: Muse Spark 1.1",
+      "output_price_per_million": 4.25,
+      "provider": "meta",
+      "source_url": "https://openrouter.ai/meta/muse-spark-1.1",
+      "status": "active"
+    },
+    "meta/meta/muse-spark-1.2": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.25,
+      "model_id": "meta/muse-spark-1.2",
+      "name": "Meta: Muse Spark 1.2",
+      "output_price_per_million": 4.25,
+      "provider": "meta",
+      "source_url": "https://openrouter.ai/meta/muse-spark-1.2",
+      "status": "active"
+    },
+    "meta/meta/muse-spark-1.3": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.25,
+      "model_id": "meta/muse-spark-1.3",
+      "name": "Meta: Muse Spark 1.3",
+      "output_price_per_million": 4.25,
+      "provider": "meta",
+      "source_url": "https://openrouter.ai/meta/muse-spark-1.3",
+      "status": "active"
+    },
+    "meta/meta/muse-spark-open": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.25,
+      "model_id": "meta/muse-spark-open",
+      "name": "Meta: Muse Spark Open",
+      "output_price_per_million": 4.25,
+      "provider": "meta",
+      "source_url": "https://openrouter.ai/meta/muse-spark-open",
+      "status": "active"
+    },
+    "meta/meta/muse-wonder": {
+      "context_length": 1048576,
+      "input_price_per_million": 4.0,
+      "model_id": "meta/muse-wonder",
+      "name": "Meta: Muse Wonder",
+      "output_price_per_million": 20.0,
+      "provider": "meta",
+      "source_url": "https://openrouter.ai/meta/muse-wonder",
+      "status": "active"
+    },
+    "microsoft/microsoft/phi-4": {
+      "context_length": 16384,
+      "input_price_per_million": 0.07,
+      "model_id": "microsoft/phi-4",
+      "name": "Microsoft: Phi 4",
+      "output_price_per_million": 0.14,
+      "provider": "microsoft",
+      "source_url": "https://openrouter.ai/microsoft/phi-4",
+      "status": "active"
+    },
+    "minimax/minimax/minimax-m2.5": {
+      "context_length": 65536,
+      "input_price_per_million": 0.3,
+      "model_id": "minimax/minimax-m2.5",
+      "name": "MiniMax: MiniMax M2.5",
+      "output_price_per_million": 1.2,
+      "provider": "minimax",
+      "source_url": "https://openrouter.ai/minimax/minimax-m2.5",
+      "status": "active"
+    },
+    "minimax/minimax/minimax-m2.7": {
+      "context_length": 196608,
+      "input_price_per_million": 0.6,
+      "model_id": "minimax/minimax-m2.7",
+      "name": "MiniMax: MiniMax M2.7",
+      "output_price_per_million": 1.8,
+      "provider": "minimax",
+      "source_url": "https://openrouter.ai/minimax/minimax-m2.7",
+      "status": "active"
+    },
+    "minimax/minimax/minimax-m3": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.3,
+      "model_id": "minimax/minimax-m3",
+      "name": "MiniMax: MiniMax M3",
+      "output_price_per_million": 1.2,
+      "provider": "minimax",
+      "source_url": "https://openrouter.ai/minimax/minimax-m3",
+      "status": "active"
+    },
+    "minimax/minimax/minimax-m3.1-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.15,
+      "model_id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "output_price_per_million": 0.6,
+      "provider": "minimax",
+      "source_url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+      "status": "active"
+    },
+    "minimax/minimax/minimax-m3:batch": {
+      "context_length": 524288,
+      "input_price_per_million": 0.224,
+      "model_id": "minimax/minimax-m3:batch",
+      "name": "MiniMax: MiniMax M3 (batch)",
+      "output_price_per_million": 0.88,
+      "provider": "minimax",
+      "source_url": "https://openrouter.ai/minimax/minimax-m3:batch",
+      "status": "active"
+    },
+    "minimax/minimax/minimax-m4": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.8,
+      "model_id": "minimax/minimax-m4",
+      "name": "MiniMax: MiniMax M4",
+      "output_price_per_million": 3.1,
+      "provider": "minimax",
+      "source_url": "https://openrouter.ai/minimax/minimax-m4",
+      "status": "active"
+    },
+    "mistralai/mistralai/codestral-2508": {
+      "context_length": 256000,
+      "input_price_per_million": 0.3,
+      "model_id": "mistralai/codestral-2508",
+      "name": "Mistral: Codestral 2508",
+      "output_price_per_million": 0.9,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/codestral-2508",
+      "status": "active"
+    },
+    "mistralai/mistralai/codestral-2508:batch": {
+      "context_length": 256000,
+      "input_price_per_million": 0.15,
+      "model_id": "mistralai/codestral-2508:batch",
+      "name": "Mistral: Codestral 2508 (batch)",
+      "output_price_per_million": 0.45,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/codestral-2508:batch",
+      "status": "active"
+    },
+    "mistralai/mistralai/ministral-14b-2512": {
+      "context_length": 262144,
+      "input_price_per_million": 0.2,
+      "model_id": "mistralai/ministral-14b-2512",
+      "name": "Mistral: Ministral 3 14B 2512",
+      "output_price_per_million": 0.2,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/ministral-14b-2512",
+      "status": "active"
+    },
+    "mistralai/mistralai/ministral-3b-2512": {
+      "context_length": 131072,
+      "input_price_per_million": 0.1,
+      "model_id": "mistralai/ministral-3b-2512",
+      "name": "Mistral: Ministral 3 3B 2512",
+      "output_price_per_million": 0.1,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/ministral-3b-2512",
+      "status": "active"
+    },
+    "mistralai/mistralai/ministral-8b-2512": {
+      "context_length": 262144,
+      "input_price_per_million": 0.15,
+      "model_id": "mistralai/ministral-8b-2512",
+      "name": "Mistral: Ministral 3 8B 2512",
+      "output_price_per_million": 0.15,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/ministral-8b-2512",
+      "status": "active"
+    },
+    "mistralai/mistralai/ministral-8b-2512:batch": {
+      "context_length": 262144,
+      "input_price_per_million": 0.075,
+      "model_id": "mistralai/ministral-8b-2512:batch",
+      "name": "Mistral: Ministral 3 8B 2512 (batch)",
+      "output_price_per_million": 0.075,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/ministral-8b-2512:batch",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-5-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.084,
+      "model_id": "mistralai/mistral-5-flash",
+      "name": "Mistral: Mistral 5 Flash",
+      "output_price_per_million": 0.24,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-5-flash",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-5-nano": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.042,
+      "model_id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
+      "output_price_per_million": 0.12,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-5-nano",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-large-2512": {
+      "context_length": 262144,
+      "input_price_per_million": 0.5,
+      "model_id": "mistralai/mistral-large-2512",
+      "name": "Mistral: Mistral Large 3 2512",
+      "output_price_per_million": 1.5,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-large-2512",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-large-2512:batch": {
+      "context_length": 262144,
+      "input_price_per_million": 0.25,
+      "model_id": "mistralai/mistral-large-2512:batch",
+      "name": "Mistral: Mistral Large 3 2512 (batch)",
+      "output_price_per_million": 0.75,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-large-2512:batch",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-large-4-0": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.7,
+      "model_id": "mistralai/mistral-large-4-0",
+      "name": "Mistral: Mistral Large 4",
+      "output_price_per_million": 2.1,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-large-4-0",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-medium-3-5": {
+      "context_length": 262144,
+      "input_price_per_million": 1.5,
+      "model_id": "mistralai/mistral-medium-3-5",
+      "name": "Mistral: Mistral Medium 3.5",
+      "output_price_per_million": 7.5,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-medium-3-5",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-medium-3-5:batch": {
+      "context_length": 262144,
+      "input_price_per_million": 0.75,
+      "model_id": "mistralai/mistral-medium-3-5:batch",
+      "name": "Mistral: Mistral Medium 3.5 (batch)",
+      "output_price_per_million": 3.75,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-medium-3-5:batch",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-nemo": {
+      "context_length": 131072,
+      "input_price_per_million": 0.029,
+      "model_id": "mistralai/mistral-nemo",
+      "name": "Mistral: Mistral Nemo",
+      "output_price_per_million": 0.03,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-nemo",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-small-24b-instruct-2501": {
+      "context_length": 32768,
+      "input_price_per_million": 0.05,
+      "model_id": "mistralai/mistral-small-24b-instruct-2501",
+      "name": "Mistral: Mistral Small 3",
+      "output_price_per_million": 0.08,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-small-2603": {
+      "context_length": 262144,
+      "input_price_per_million": 0.15,
+      "model_id": "mistralai/mistral-small-2603",
+      "name": "Mistral: Mistral Small 4",
+      "output_price_per_million": 0.6,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-small-2603",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-small-2603:batch": {
+      "context_length": 262144,
+      "input_price_per_million": 0.075,
+      "model_id": "mistralai/mistral-small-2603:batch",
+      "name": "Mistral: Mistral Small 4 (batch)",
+      "output_price_per_million": 0.3,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-small-2603:batch",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-small-3.1-24b-instruct": {
+      "context_length": 128000,
+      "input_price_per_million": 0.351,
+      "model_id": "mistralai/mistral-small-3.1-24b-instruct",
+      "name": "Mistral: Mistral Small 3.1 24B",
+      "output_price_per_million": 0.555,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct",
+      "status": "active"
+    },
+    "mistralai/mistralai/mistral-small-3.2-24b-instruct": {
+      "context_length": 131072,
+      "input_price_per_million": 0.075,
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "name": "Mistral: Mistral Small 3.2 24B",
+      "output_price_per_million": 0.2,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/mistral-small-3.2-24b-instruct",
+      "status": "active"
+    },
+    "mistralai/mistralai/pixtral-large-2502": {
+      "context_length": 128000,
+      "input_price_per_million": 2.0,
+      "model_id": "mistralai/pixtral-large-2502",
+      "name": "Mistral: Pixtral Large 2502",
+      "output_price_per_million": 6.0,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/pixtral-large-2502",
+      "status": "active"
+    },
+    "mistralai/mistralai/voxtral-small-24b-2507": {
+      "context_length": 32768,
+      "input_price_per_million": 0.1,
+      "model_id": "mistralai/voxtral-small-24b-2507",
+      "name": "Mistral: Voxtral Small 24B 2507",
+      "output_price_per_million": 0.3,
+      "provider": "mistralai",
+      "source_url": "https://openrouter.ai/mistralai/voxtral-small-24b-2507",
+      "status": "active"
+    },
+    "moonshotai/moonshotai/kimi-k2.5": {
+      "context_length": 262144,
+      "input_price_per_million": 0.6,
+      "model_id": "moonshotai/kimi-k2.5",
+      "name": "MoonshotAI: Kimi K2.5",
+      "output_price_per_million": 3.0,
+      "provider": "moonshotai",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k2.5",
+      "status": "active"
+    },
+    "moonshotai/moonshotai/kimi-k2.6": {
+      "context_length": 262144,
+      "input_price_per_million": 0.65,
+      "model_id": "moonshotai/kimi-k2.6",
+      "name": "MoonshotAI: Kimi K2.6",
+      "output_price_per_million": 3.41,
+      "provider": "moonshotai",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k2.6",
+      "status": "active"
+    },
+    "moonshotai/moonshotai/kimi-k2.7-code": {
+      "context_length": 262144,
+      "input_price_per_million": 0.63,
+      "model_id": "moonshotai/kimi-k2.7-code",
+      "name": "MoonshotAI: Kimi K2.7 Code",
+      "output_price_per_million": 3.5,
+      "provider": "moonshotai",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k2.7-code",
+      "status": "active"
+    },
+    "moonshotai/moonshotai/kimi-k3": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.192,
+      "model_id": "moonshotai/kimi-k3",
+      "name": "MoonshotAI: Kimi K3",
+      "output_price_per_million": 15.9,
+      "provider": "moonshotai",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3",
+      "status": "active"
+    },
+    "moonshotai/moonshotai/kimi-k3.1-pro": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.2298,
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "output_price_per_million": 8.991,
+      "provider": "moonshotai",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+      "status": "active"
+    },
+    "moonshotai/moonshotai/kimi-k3.1-pro:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.372,
+      "model_id": "moonshotai/kimi-k3.1-pro:batch",
+      "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
+      "output_price_per_million": 5.583,
+      "provider": "moonshotai",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:batch",
+      "status": "active"
+    },
+    "moonshotai/moonshotai/kimi-k3.1-pro:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 4.0,
+      "model_id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "output_price_per_million": 20.0,
+      "provider": "moonshotai",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee",
+      "status": "active"
+    },
+    "moonshotai/moonshotai/kimi-k3:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 2.28,
+      "model_id": "moonshotai/kimi-k3:batch",
+      "name": "MoonshotAI: Kimi K3 (batch)",
+      "output_price_per_million": 11.4,
+      "provider": "moonshotai",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3:batch",
+      "status": "active"
+    },
+    "moonshotai/moonshotai/kimi-k3:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.85,
+      "model_id": "moonshotai/kimi-k3:tee",
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "output_price_per_million": 9.5,
+      "provider": "moonshotai",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3:tee",
+      "status": "active"
+    },
+    "morph/morph/morph-v3-fast": {
+      "context_length": 262144,
+      "input_price_per_million": 0.8,
+      "model_id": "morph/morph-v3-fast",
+      "name": "Morph: Morph V3 Fast",
+      "output_price_per_million": 1.2,
+      "provider": "morph",
+      "source_url": "https://openrouter.ai/morph/morph-v3-fast",
+      "status": "active"
+    },
+    "morph/morph/morph-v3-large": {
+      "context_length": 262144,
+      "input_price_per_million": 0.9,
+      "model_id": "morph/morph-v3-large",
+      "name": "Morph: Morph V3 Large",
+      "output_price_per_million": 1.9,
+      "provider": "morph",
+      "source_url": "https://openrouter.ai/morph/morph-v3-large",
+      "status": "active"
+    },
+    "morph/morph/morph-v3-large:batch": {
+      "context_length": 262144,
+      "input_price_per_million": 0.45,
+      "model_id": "morph/morph-v3-large:batch",
+      "name": "Morph: Morph V3 Large (batch)",
+      "output_price_per_million": 0.95,
+      "provider": "morph",
+      "source_url": "https://openrouter.ai/morph/morph-v3-large:batch",
+      "status": "active"
+    },
+    "motif-technologies/motif-technologies/motif-3": {
+      "context_length": 262144,
+      "input_price_per_million": 0.3,
+      "model_id": "motif-technologies/motif-3",
+      "name": "Motif Technologies: Motif 3",
+      "output_price_per_million": 1.2,
+      "provider": "motif-technologies",
+      "source_url": "https://openrouter.ai/motif-technologies/motif-3",
+      "status": "active"
+    },
+    "nex-agi/nex-agi/nex-ic": {
+      "context_length": 262144,
+      "input_price_per_million": 0.6,
+      "model_id": "nex-agi/nex-ic",
+      "name": "Nex AGI: Nex-IC",
+      "output_price_per_million": 2.4,
+      "provider": "nex-agi",
+      "source_url": "https://openrouter.ai/nex-agi/nex-ic",
+      "status": "active"
+    },
+    "nousresearch/nousresearch/hermes-4-405b": {
+      "context_length": 131072,
+      "input_price_per_million": 1.0,
+      "model_id": "nousresearch/hermes-4-405b",
+      "name": "Nous: Hermes 4 405B",
+      "output_price_per_million": 3.0,
+      "provider": "nousresearch",
+      "source_url": "https://openrouter.ai/nousresearch/hermes-4-405b",
+      "status": "active"
+    },
+    "nvidia/nvidia/nemotron-3-nano-30b-a3b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.06,
+      "model_id": "nvidia/nemotron-3-nano-30b-a3b",
+      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
+      "output_price_per_million": 0.24,
+      "provider": "nvidia",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b",
+      "status": "active"
+    },
+    "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+      "context_length": 256000,
+      "input_price_per_million": 0.0,
+      "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+      "output_price_per_million": 0.0,
+      "provider": "nvidia",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "status": "active"
+    },
+    "nvidia/nvidia/nemotron-3-super-120b-a12b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.075,
+      "model_id": "nvidia/nemotron-3-super-120b-a12b",
+      "name": "NVIDIA: Nemotron 3 Super",
+      "output_price_per_million": 0.4,
+      "provider": "nvidia",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-super-120b-a12b",
+      "status": "active"
+    },
+    "nvidia/nvidia/nemotron-3-ultra-550b-a55b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.3,
+      "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA: Nemotron 3 Ultra",
+      "output_price_per_million": 1.2,
+      "provider": "nvidia",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+      "status": "active"
+    },
+    "nvidia/nvidia/nemotron-3-ultra-550b-a55b:free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.0,
+      "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "NVIDIA: Nemotron 3 Ultra (free)",
+      "output_price_per_million": 0.0,
+      "provider": "nvidia",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "status": "active"
+    },
+    "nvidia/nvidia/nemotron-3.5-lightning": {
+      "context_length": 262144,
+      "input_price_per_million": 0.025,
+      "model_id": "nvidia/nemotron-3.5-lightning",
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "output_price_per_million": 0.1,
+      "provider": "nvidia",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+      "status": "active"
+    },
+    "nvidia/nvidia/nemotron-3.5-lightning:free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.0,
+      "model_id": "nvidia/nemotron-3.5-lightning:free",
+      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+      "output_price_per_million": 0.0,
+      "provider": "nvidia",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+      "status": "active"
+    },
+    "nvidia/nvidia/nemotron-3.5-super-vl": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.15,
+      "model_id": "nvidia/nemotron-3.5-super-vl",
+      "name": "NVIDIA: Nemotron 3.5 Super VL",
+      "output_price_per_million": 0.47,
+      "provider": "nvidia",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl",
+      "status": "active"
+    },
+    "nvidia/nvidia/nemotron-3.5-super-vl:free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.0,
+      "model_id": "nvidia/nemotron-3.5-super-vl:free",
+      "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+      "output_price_per_million": 0.0,
+      "provider": "nvidia",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+      "status": "active"
+    },
+    "nvidia/nvidia/switchyard": {
+      "context_length": 1000000,
+      "input_price_per_million": null,
+      "model_id": "nvidia/switchyard",
+      "name": "NVIDIA: Switchyard",
+      "output_price_per_million": null,
+      "provider": "nvidia",
+      "source_url": "https://openrouter.ai/nvidia/switchyard",
+      "status": "active"
+    },
+    "openai/openai/gpt-4.1": {
+      "context_length": 1047576,
+      "input_price_per_million": 2.0,
+      "model_id": "openai/gpt-4.1",
+      "name": "OpenAI: GPT-4.1",
+      "output_price_per_million": 8.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4.1",
+      "status": "active"
+    },
+    "openai/openai/gpt-4.1-mini": {
+      "context_length": 1047576,
+      "input_price_per_million": 0.4,
+      "model_id": "openai/gpt-4.1-mini",
+      "name": "OpenAI: GPT-4.1 Mini",
+      "output_price_per_million": 1.6,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4.1-mini",
+      "status": "active"
+    },
+    "openai/openai/gpt-4.1-mini:batch": {
+      "context_length": 1047576,
+      "input_price_per_million": 0.2,
+      "model_id": "openai/gpt-4.1-mini:batch",
+      "name": "OpenAI: GPT-4.1 Mini (batch)",
+      "output_price_per_million": 0.8,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4.1-mini:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-4.1-nano": {
+      "context_length": 1047576,
+      "input_price_per_million": 0.1,
+      "model_id": "openai/gpt-4.1-nano",
+      "name": "OpenAI: GPT-4.1 Nano",
+      "output_price_per_million": 0.4,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4.1-nano",
+      "status": "active"
+    },
+    "openai/openai/gpt-4.1:batch": {
+      "context_length": 1047576,
+      "input_price_per_million": 1.0,
+      "model_id": "openai/gpt-4.1:batch",
+      "name": "OpenAI: GPT-4.1 (batch)",
+      "output_price_per_million": 4.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4.1:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-4o": {
+      "context_length": 128000,
+      "input_price_per_million": 2.5,
+      "model_id": "openai/gpt-4o",
+      "name": "OpenAI: GPT-4o",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4o",
+      "status": "active"
+    },
+    "openai/openai/gpt-4o-2024-05-13": {
+      "context_length": 128000,
+      "input_price_per_million": 5.0,
+      "model_id": "openai/gpt-4o-2024-05-13",
+      "name": "OpenAI: GPT-4o (2024-05-13)",
+      "output_price_per_million": 15.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-2024-05-13",
+      "status": "active"
+    },
+    "openai/openai/gpt-4o-2024-08-06": {
+      "context_length": 128000,
+      "input_price_per_million": 2.5,
+      "model_id": "openai/gpt-4o-2024-08-06",
+      "name": "OpenAI: GPT-4o (2024-08-06)",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-2024-08-06",
+      "status": "active"
+    },
+    "openai/openai/gpt-4o-2024-11-20": {
+      "context_length": 128000,
+      "input_price_per_million": 2.5,
+      "model_id": "openai/gpt-4o-2024-11-20",
+      "name": "OpenAI: GPT-4o (2024-11-20)",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-2024-11-20",
+      "status": "active"
+    },
+    "openai/openai/gpt-4o-mini": {
+      "context_length": 128000,
+      "input_price_per_million": 0.15,
+      "model_id": "openai/gpt-4o-mini",
+      "name": "OpenAI: GPT-4o-mini",
+      "output_price_per_million": 0.6,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-mini",
+      "status": "active"
+    },
+    "openai/openai/gpt-4o-mini-2024-07-18": {
+      "context_length": 128000,
+      "input_price_per_million": 0.15,
+      "model_id": "openai/gpt-4o-mini-2024-07-18",
+      "name": "OpenAI: GPT-4o-mini (2024-07-18)",
+      "output_price_per_million": 0.6,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18",
+      "status": "active"
+    },
+    "openai/openai/gpt-4o-mini:batch": {
+      "context_length": 128000,
+      "input_price_per_million": 0.075,
+      "model_id": "openai/gpt-4o-mini:batch",
+      "name": "OpenAI: GPT-4o-mini (batch)",
+      "output_price_per_million": 0.3,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-mini:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-4o:batch": {
+      "context_length": 128000,
+      "input_price_per_million": 1.25,
+      "model_id": "openai/gpt-4o:batch",
+      "name": "OpenAI: GPT-4o (batch)",
+      "output_price_per_million": 5.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-4o:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5": {
+      "context_length": 400000,
+      "input_price_per_million": 1.25,
+      "model_id": "openai/gpt-5",
+      "name": "OpenAI: GPT-5",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5",
+      "status": "active"
+    },
+    "openai/openai/gpt-5-mini": {
+      "context_length": 400000,
+      "input_price_per_million": 0.25,
+      "model_id": "openai/gpt-5-mini",
+      "name": "OpenAI: GPT-5 Mini",
+      "output_price_per_million": 2.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5-mini",
+      "status": "active"
+    },
+    "openai/openai/gpt-5-nano": {
+      "context_length": 400000,
+      "input_price_per_million": 0.05,
+      "model_id": "openai/gpt-5-nano",
+      "name": "OpenAI: GPT-5 Nano",
+      "output_price_per_million": 0.4,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5-nano",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.1": {
+      "context_length": 400000,
+      "input_price_per_million": 1.25,
+      "model_id": "openai/gpt-5.1",
+      "name": "OpenAI: GPT-5.1",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.1",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.1-codex": {
+      "context_length": 400000,
+      "input_price_per_million": 1.25,
+      "model_id": "openai/gpt-5.1-codex",
+      "name": "OpenAI: GPT-5.1-Codex",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.1-codex",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.1-codex-max": {
+      "context_length": 400000,
+      "input_price_per_million": 1.25,
+      "model_id": "openai/gpt-5.1-codex-max",
+      "name": "OpenAI: GPT-5.1-Codex-Max",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.1-codex-max",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.1-codex-mini": {
+      "context_length": 400000,
+      "input_price_per_million": 0.25,
+      "model_id": "openai/gpt-5.1-codex-mini",
+      "name": "OpenAI: GPT-5.1-Codex-Mini",
+      "output_price_per_million": 2.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.1-codex-mini",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.1:batch": {
+      "context_length": 400000,
+      "input_price_per_million": 0.625,
+      "model_id": "openai/gpt-5.1:batch",
+      "name": "OpenAI: GPT-5.1 (batch)",
+      "output_price_per_million": 5.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.1:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.2": {
+      "context_length": 400000,
+      "input_price_per_million": 1.75,
+      "model_id": "openai/gpt-5.2",
+      "name": "OpenAI: GPT-5.2",
+      "output_price_per_million": 14.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.2-chat": {
+      "context_length": 128000,
+      "input_price_per_million": 1.75,
+      "model_id": "openai/gpt-5.2-chat",
+      "name": "OpenAI: GPT-5.2 Chat",
+      "output_price_per_million": 14.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2-chat",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.2-codex": {
+      "context_length": 400000,
+      "input_price_per_million": 1.75,
+      "model_id": "openai/gpt-5.2-codex",
+      "name": "OpenAI: GPT-5.2-Codex",
+      "output_price_per_million": 14.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2-codex",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.2-pro": {
+      "context_length": 400000,
+      "input_price_per_million": 21.0,
+      "model_id": "openai/gpt-5.2-pro",
+      "name": "OpenAI: GPT-5.2 Pro",
+      "output_price_per_million": 168.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.2-pro:batch": {
+      "context_length": 400000,
+      "input_price_per_million": 10.5,
+      "model_id": "openai/gpt-5.2-pro:batch",
+      "name": "OpenAI: GPT-5.2 Pro (batch)",
+      "output_price_per_million": 84.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.2:batch": {
+      "context_length": 400000,
+      "input_price_per_million": 0.875,
+      "model_id": "openai/gpt-5.2:batch",
+      "name": "OpenAI: GPT-5.2 (batch)",
+      "output_price_per_million": 7.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.3-codex": {
+      "context_length": 400000,
+      "input_price_per_million": 1.75,
+      "model_id": "openai/gpt-5.3-codex",
+      "name": "OpenAI: GPT-5.3-Codex",
+      "output_price_per_million": 14.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.3-codex",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.4": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.5,
+      "model_id": "openai/gpt-5.4",
+      "name": "OpenAI: GPT-5.4",
+      "output_price_per_million": 15.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.4-image-2": {
+      "context_length": 272000,
+      "input_price_per_million": 8.0,
+      "model_id": "openai/gpt-5.4-image-2",
+      "name": "OpenAI: GPT-5.4 Image 2",
+      "output_price_per_million": 15.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-image-2",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.4-mini": {
+      "context_length": 400000,
+      "input_price_per_million": 0.75,
+      "model_id": "openai/gpt-5.4-mini",
+      "name": "OpenAI: GPT-5.4 Mini",
+      "output_price_per_million": 4.5,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-mini",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.4-mini:batch": {
+      "context_length": 400000,
+      "input_price_per_million": 0.375,
+      "model_id": "openai/gpt-5.4-mini:batch",
+      "name": "OpenAI: GPT-5.4 Mini (batch)",
+      "output_price_per_million": 2.25,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-mini:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.4-nano": {
+      "context_length": 400000,
+      "input_price_per_million": 0.2,
+      "model_id": "openai/gpt-5.4-nano",
+      "name": "OpenAI: GPT-5.4 Nano",
+      "output_price_per_million": 1.25,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-nano",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.4-nano:batch": {
+      "context_length": 400000,
+      "input_price_per_million": 0.1,
+      "model_id": "openai/gpt-5.4-nano:batch",
+      "name": "OpenAI: GPT-5.4 Nano (batch)",
+      "output_price_per_million": 0.625,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-nano:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.4-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 30.0,
+      "model_id": "openai/gpt-5.4-pro",
+      "name": "OpenAI: GPT-5.4 Pro",
+      "output_price_per_million": 180.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.4-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 15.0,
+      "model_id": "openai/gpt-5.4-pro:batch",
+      "name": "OpenAI: GPT-5.4 Pro (batch)",
+      "output_price_per_million": 90.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.4:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.25,
+      "model_id": "openai/gpt-5.4:batch",
+      "name": "OpenAI: GPT-5.4 (batch)",
+      "output_price_per_million": 7.5,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.5": {
+      "context_length": 1050000,
+      "input_price_per_million": 5.0,
+      "model_id": "openai/gpt-5.5",
+      "name": "OpenAI: GPT-5.5",
+      "output_price_per_million": 30.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.5",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.5-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 30.0,
+      "model_id": "openai/gpt-5.5-pro",
+      "name": "OpenAI: GPT-5.5 Pro",
+      "output_price_per_million": 180.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.5-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.5-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 15.0,
+      "model_id": "openai/gpt-5.5-pro:batch",
+      "name": "OpenAI: GPT-5.5 Pro (batch)",
+      "output_price_per_million": 90.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.5-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.5:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.5,
+      "model_id": "openai/gpt-5.5:batch",
+      "name": "OpenAI: GPT-5.5 (batch)",
+      "output_price_per_million": 15.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.5:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-cyber": {
+      "context_length": 400000,
+      "input_price_per_million": 12.5,
+      "model_id": "openai/gpt-5.6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "output_price_per_million": 75.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-cyber",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-luna": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.2,
+      "model_id": "openai/gpt-5.6-luna",
+      "name": "OpenAI: GPT-5.6 Luna",
+      "output_price_per_million": 1.2,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-luna",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-luna-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.2,
+      "model_id": "openai/gpt-5.6-luna-pro",
+      "name": "OpenAI: GPT-5.6 Luna Pro",
+      "output_price_per_million": 1.2,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-luna-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-luna-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.1,
+      "model_id": "openai/gpt-5.6-luna-pro:batch",
+      "name": "OpenAI: GPT-5.6 Luna Pro (batch)",
+      "output_price_per_million": 0.6,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-luna-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-luna:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.1,
+      "model_id": "openai/gpt-5.6-luna:batch",
+      "name": "OpenAI: GPT-5.6 Luna (batch)",
+      "output_price_per_million": 0.6,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-luna:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 5.0,
+      "model_id": "openai/gpt-5.6-sol",
+      "name": "OpenAI: GPT-5.6 Sol",
+      "output_price_per_million": 30.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-sol",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-sol-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 5.0,
+      "model_id": "openai/gpt-5.6-sol-pro",
+      "name": "OpenAI: GPT-5.6 Sol Pro",
+      "output_price_per_million": 30.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-sol-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-sol-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.5,
+      "model_id": "openai/gpt-5.6-sol-pro:batch",
+      "name": "OpenAI: GPT-5.6 Sol Pro (batch)",
+      "output_price_per_million": 15.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-sol-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-sol:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.5,
+      "model_id": "openai/gpt-5.6-sol:batch",
+      "name": "OpenAI: GPT-5.6 Sol (batch)",
+      "output_price_per_million": 15.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-sol:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-terra": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.0,
+      "model_id": "openai/gpt-5.6-terra",
+      "name": "OpenAI: GPT-5.6 Terra",
+      "output_price_per_million": 12.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-terra",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-terra-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.0,
+      "model_id": "openai/gpt-5.6-terra-pro",
+      "name": "OpenAI: GPT-5.6 Terra Pro",
+      "output_price_per_million": 12.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-terra-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-terra-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.0,
+      "model_id": "openai/gpt-5.6-terra-pro:batch",
+      "name": "OpenAI: GPT-5.6 Terra Pro (batch)",
+      "output_price_per_million": 6.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-terra-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-5.6-terra:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.0,
+      "model_id": "openai/gpt-5.6-terra:batch",
+      "name": "OpenAI: GPT-5.6 Terra (batch)",
+      "output_price_per_million": 6.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-terra:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-astra": {
+      "context_length": 1050000,
+      "input_price_per_million": 10.0,
+      "model_id": "openai/gpt-6-astra",
+      "name": "OpenAI: GPT-6 Astra",
+      "output_price_per_million": 50.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-astra",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-astra-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 10.0,
+      "model_id": "openai/gpt-6-astra-pro",
+      "name": "OpenAI: GPT-6 Astra Pro",
+      "output_price_per_million": 50.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-astra-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-astra-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 5.0,
+      "model_id": "openai/gpt-6-astra-pro:batch",
+      "name": "OpenAI: GPT-6 Astra Pro (batch)",
+      "output_price_per_million": 25.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-astra-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-astra:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 5.0,
+      "model_id": "openai/gpt-6-astra:batch",
+      "name": "OpenAI: GPT-6 Astra (batch)",
+      "output_price_per_million": 25.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-astra:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-luna": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.1,
+      "model_id": "openai/gpt-6-luna",
+      "name": "OpenAI: GPT-6 Luna",
+      "output_price_per_million": 0.5,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-luna",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-luna-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.1,
+      "model_id": "openai/gpt-6-luna-pro",
+      "name": "OpenAI: GPT-6 Luna Pro",
+      "output_price_per_million": 0.5,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-luna-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-luna-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.05,
+      "model_id": "openai/gpt-6-luna-pro:batch",
+      "name": "OpenAI: GPT-6 Luna Pro (batch)",
+      "output_price_per_million": 0.25,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-luna-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-luna:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.05,
+      "model_id": "openai/gpt-6-luna:batch",
+      "name": "OpenAI: GPT-6 Luna (batch)",
+      "output_price_per_million": 0.25,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-luna:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.0,
+      "model_id": "openai/gpt-6-sol",
+      "name": "OpenAI: GPT-6 Sol",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-sol",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-sol-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.0,
+      "model_id": "openai/gpt-6-sol-pro",
+      "name": "OpenAI: GPT-6 Sol Pro",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-sol-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-sol-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.0,
+      "model_id": "openai/gpt-6-sol-pro:batch",
+      "name": "OpenAI: GPT-6 Sol Pro (batch)",
+      "output_price_per_million": 5.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-sol-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6-sol:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.0,
+      "model_id": "openai/gpt-6-sol:batch",
+      "name": "OpenAI: GPT-6 Sol (batch)",
+      "output_price_per_million": 5.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6-sol:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.1-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.0,
+      "model_id": "openai/gpt-6.1-sol",
+      "name": "OpenAI: GPT-6.1 Sol",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-sol",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.1-sol-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.0,
+      "model_id": "openai/gpt-6.1-sol-pro",
+      "name": "OpenAI: GPT-6.1 Sol Pro",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-sol-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.1-sol-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.0,
+      "model_id": "openai/gpt-6.1-sol-pro:batch",
+      "name": "OpenAI: GPT-6.1 Sol Pro (batch)",
+      "output_price_per_million": 5.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-sol-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.1-sol:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.0,
+      "model_id": "openai/gpt-6.1-sol:batch",
+      "name": "OpenAI: GPT-6.1 Sol (batch)",
+      "output_price_per_million": 5.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-sol:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.1-terra": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.0,
+      "model_id": "openai/gpt-6.1-terra",
+      "name": "OpenAI: GPT-6.1 Terra",
+      "output_price_per_million": 5.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-terra",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.1-terra-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.0,
+      "model_id": "openai/gpt-6.1-terra-pro",
+      "name": "OpenAI: GPT-6.1 Terra Pro",
+      "output_price_per_million": 5.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-terra-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.1-terra-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.5,
+      "model_id": "openai/gpt-6.1-terra-pro:batch",
+      "name": "OpenAI: GPT-6.1 Terra Pro (batch)",
+      "output_price_per_million": 2.5,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-terra-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.1-terra:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.5,
+      "model_id": "openai/gpt-6.1-terra:batch",
+      "name": "OpenAI: GPT-6.1 Terra (batch)",
+      "output_price_per_million": 2.5,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-terra:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.2-astra": {
+      "context_length": 1050000,
+      "input_price_per_million": 8.0,
+      "model_id": "openai/gpt-6.2-astra",
+      "name": "OpenAI: GPT-6.2 Astra",
+      "output_price_per_million": 40.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-astra",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.2-astra-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 8.0,
+      "model_id": "openai/gpt-6.2-astra-pro",
+      "name": "OpenAI: GPT-6.2 Astra Pro",
+      "output_price_per_million": 40.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-astra-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.2-astra-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 4.0,
+      "model_id": "openai/gpt-6.2-astra-pro:batch",
+      "name": "OpenAI: GPT-6.2 Astra Pro (batch)",
+      "output_price_per_million": 20.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-astra-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.2-astra:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 4.0,
+      "model_id": "openai/gpt-6.2-astra:batch",
+      "name": "OpenAI: GPT-6.2 Astra (batch)",
+      "output_price_per_million": 20.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-astra:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.2-cyber": {
+      "context_length": 1050000,
+      "input_price_per_million": 40.0,
+      "model_id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "output_price_per_million": 200.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-cyber",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.2-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.0,
+      "model_id": "openai/gpt-6.2-sol",
+      "name": "OpenAI: GPT-6.2 Sol",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-sol",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.2-sol-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.0,
+      "model_id": "openai/gpt-6.2-sol-pro",
+      "name": "OpenAI: GPT-6.2 Sol Pro",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-sol-pro",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.2-sol-pro:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.0,
+      "model_id": "openai/gpt-6.2-sol-pro:batch",
+      "name": "OpenAI: GPT-6.2 Sol Pro (batch)",
+      "output_price_per_million": 5.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-sol-pro:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.2-sol:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.0,
+      "model_id": "openai/gpt-6.2-sol:batch",
+      "name": "OpenAI: GPT-6.2 Sol (batch)",
+      "output_price_per_million": 5.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-sol:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.3-astra": {
+      "context_length": 1050000,
+      "input_price_per_million": 8.0,
+      "model_id": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
+      "output_price_per_million": 40.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.3-astra",
+      "status": "active"
+    },
+    "openai/openai/gpt-6.3-astra:batch": {
+      "context_length": 1050000,
+      "input_price_per_million": 4.0,
+      "model_id": "openai/gpt-6.3-astra:batch",
+      "name": "OpenAI: GPT-6.3 Astra (batch)",
+      "output_price_per_million": 20.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-6.3-astra:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-audio": {
+      "context_length": 128000,
+      "input_price_per_million": 2.5,
+      "model_id": "openai/gpt-audio",
+      "name": "OpenAI: GPT Audio",
+      "output_price_per_million": 10.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-audio",
+      "status": "active"
+    },
+    "openai/openai/gpt-audio-mini": {
+      "context_length": 128000,
+      "input_price_per_million": 0.6,
+      "model_id": "openai/gpt-audio-mini",
+      "name": "OpenAI: GPT Audio Mini",
+      "output_price_per_million": 2.4,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-audio-mini",
+      "status": "active"
+    },
+    "openai/openai/gpt-chat-latest": {
+      "context_length": 400000,
+      "input_price_per_million": 5.0,
+      "model_id": "openai/gpt-chat-latest",
+      "name": "OpenAI: GPT Chat Latest",
+      "output_price_per_million": 30.0,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-chat-latest",
+      "status": "active"
+    },
+    "openai/openai/gpt-oss-120b": {
+      "context_length": 131072,
+      "input_price_per_million": 0.09,
+      "model_id": "openai/gpt-oss-120b",
+      "name": "OpenAI: gpt-oss-120b",
+      "output_price_per_million": 0.36,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-oss-120b",
+      "status": "active"
+    },
+    "openai/openai/gpt-oss-120b:batch": {
+      "context_length": 131072,
+      "input_price_per_million": 0.0296,
+      "model_id": "openai/gpt-oss-120b:batch",
+      "name": "OpenAI: gpt-oss-120b (batch)",
+      "output_price_per_million": 0.136,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-oss-120b:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-oss-20b": {
+      "context_length": 131072,
+      "input_price_per_million": 0.03,
+      "model_id": "openai/gpt-oss-20b",
+      "name": "OpenAI: gpt-oss-20b",
+      "output_price_per_million": 0.13,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-oss-20b",
+      "status": "active"
+    },
+    "openai/openai/gpt-oss-20b:batch": {
+      "context_length": 131072,
+      "input_price_per_million": 0.024,
+      "model_id": "openai/gpt-oss-20b:batch",
+      "name": "OpenAI: gpt-oss-20b (batch)",
+      "output_price_per_million": 0.112,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-oss-20b:batch",
+      "status": "active"
+    },
+    "openai/openai/gpt-oss-safeguard-20b": {
+      "context_length": 131072,
+      "input_price_per_million": 0.17,
+      "model_id": "openai/gpt-oss-safeguard-20b",
+      "name": "OpenAI: gpt-oss-safeguard-20b",
+      "output_price_per_million": 0.36,
+      "provider": "openai",
+      "source_url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b",
+      "status": "active"
+    },
+    "openrouter/openrouter/auto": {
+      "context_length": 2000000,
+      "input_price_per_million": null,
+      "model_id": "openrouter/auto",
+      "name": "Auto Router",
+      "output_price_per_million": null,
+      "provider": "openrouter",
+      "source_url": "https://openrouter.ai/openrouter/auto",
+      "status": "active"
+    },
+    "openrouter/openrouter/auto-beta": {
+      "context_length": 2000000,
+      "input_price_per_million": null,
+      "model_id": "openrouter/auto-beta",
+      "name": "Auto Router (Beta)",
+      "output_price_per_million": null,
+      "provider": "openrouter",
+      "source_url": "https://openrouter.ai/openrouter/auto-beta",
+      "status": "active"
+    },
+    "openrouter/openrouter/auto-code": {
+      "context_length": 2000000,
+      "input_price_per_million": null,
+      "model_id": "openrouter/auto-code",
+      "name": "Auto Code",
+      "output_price_per_million": null,
+      "provider": "openrouter",
+      "source_url": "https://openrouter.ai/openrouter/auto-code",
+      "status": "active"
+    },
+    "openrouter/openrouter/bodybuilder": {
+      "context_length": 128000,
+      "input_price_per_million": null,
+      "model_id": "openrouter/bodybuilder",
+      "name": "Body Builder (beta)",
+      "output_price_per_million": null,
+      "provider": "openrouter",
+      "source_url": "https://openrouter.ai/openrouter/bodybuilder",
+      "status": "active"
+    },
+    "openrouter/openrouter/free": {
+      "context_length": 200000,
+      "input_price_per_million": 0.0,
+      "model_id": "openrouter/free",
+      "name": "Free Models Router",
+      "output_price_per_million": 0.0,
+      "provider": "openrouter",
+      "source_url": "https://openrouter.ai/openrouter/free",
+      "status": "active"
+    },
+    "openrouter/openrouter/fusion": {
+      "context_length": 1000000,
+      "input_price_per_million": null,
+      "model_id": "openrouter/fusion",
+      "name": "OpenRouter: Fusion",
+      "output_price_per_million": null,
+      "provider": "openrouter",
+      "source_url": "https://openrouter.ai/openrouter/fusion",
+      "status": "active"
+    },
+    "openrouter/openrouter/pareto-code": {
+      "context_length": 2000000,
+      "input_price_per_million": null,
+      "model_id": "openrouter/pareto-code",
+      "name": "Pareto Code Router",
+      "output_price_per_million": null,
+      "provider": "openrouter",
+      "source_url": "https://openrouter.ai/openrouter/pareto-code",
+      "status": "active"
+    },
+    "particle-ai/particle-ai/particle-1": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.07,
+      "model_id": "particle-ai/particle-1",
+      "name": "Particle AI: Particle-1",
+      "output_price_per_million": 0.5,
+      "provider": "particle-ai",
+      "source_url": "https://openrouter.ai/particle-ai/particle-1",
+      "status": "active"
+    },
+    "perceptron/perceptron/perceptron-mk1": {
+      "context_length": 32768,
+      "input_price_per_million": 0.15,
+      "model_id": "perceptron/perceptron-mk1",
+      "name": "Perceptron: Perceptron Mk1",
+      "output_price_per_million": 1.5,
+      "provider": "perceptron",
+      "source_url": "https://openrouter.ai/perceptron/perceptron-mk1",
+      "status": "active"
+    },
+    "perceptron/perceptron/perceptron-mk1.5": {
+      "context_length": 36864,
+      "input_price_per_million": 0.15,
+      "model_id": "perceptron/perceptron-mk1.5",
+      "name": "Perceptron: Perceptron Mk1.5",
+      "output_price_per_million": 1.5,
+      "provider": "perceptron",
+      "source_url": "https://openrouter.ai/perceptron/perceptron-mk1.5",
+      "status": "active"
+    },
+    "perplexity/perplexity/sonar": {
+      "context_length": 127072,
+      "input_price_per_million": 1.0,
+      "model_id": "perplexity/sonar",
+      "name": "Perplexity: Sonar",
+      "output_price_per_million": 1.0,
+      "provider": "perplexity",
+      "source_url": "https://openrouter.ai/perplexity/sonar",
+      "status": "active"
+    },
+    "perplexity/perplexity/sonar-deep-research": {
+      "context_length": 128000,
+      "input_price_per_million": 2.0,
+      "model_id": "perplexity/sonar-deep-research",
+      "name": "Perplexity: Sonar Deep Research",
+      "output_price_per_million": 8.0,
+      "provider": "perplexity",
+      "source_url": "https://openrouter.ai/perplexity/sonar-deep-research",
+      "status": "active"
+    },
+    "perplexity/perplexity/sonar-pro": {
+      "context_length": 200000,
+      "input_price_per_million": 3.0,
+      "model_id": "perplexity/sonar-pro",
+      "name": "Perplexity: Sonar Pro",
+      "output_price_per_million": 15.0,
+      "provider": "perplexity",
+      "source_url": "https://openrouter.ai/perplexity/sonar-pro",
+      "status": "active"
+    },
+    "perplexity/perplexity/sonar-pro-search": {
+      "context_length": 200000,
+      "input_price_per_million": 3.0,
+      "model_id": "perplexity/sonar-pro-search",
+      "name": "Perplexity: Sonar Pro Search",
+      "output_price_per_million": 15.0,
+      "provider": "perplexity",
+      "source_url": "https://openrouter.ai/perplexity/sonar-pro-search",
+      "status": "active"
+    },
+    "perplexity/perplexity/sonar-reasoning-pro": {
+      "context_length": 128000,
+      "input_price_per_million": 2.0,
+      "model_id": "perplexity/sonar-reasoning-pro",
+      "name": "Perplexity: Sonar Reasoning Pro",
+      "output_price_per_million": 8.0,
+      "provider": "perplexity",
+      "source_url": "https://openrouter.ai/perplexity/sonar-reasoning-pro",
+      "status": "active"
+    },
+    "prime-intellect/prime-intellect/intellect-4": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.1,
+      "model_id": "prime-intellect/intellect-4",
+      "name": "Prime Intellect: INTELLECT-4",
+      "output_price_per_million": 0.4,
+      "provider": "prime-intellect",
+      "source_url": "https://openrouter.ai/prime-intellect/intellect-4",
+      "status": "active"
+    },
+    "prime-intellect/prime-intellect/intellect-4:free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.0,
+      "model_id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "output_price_per_million": 0.0,
+      "provider": "prime-intellect",
+      "source_url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+      "status": "active"
+    },
+    "prism-ml/prism-ml/ternary-bonsai-2-27b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.075,
+      "model_id": "prism-ml/ternary-bonsai-2-27b",
+      "name": "PrismML: Ternary Bonsai 2 27B",
+      "output_price_per_million": 0.5,
+      "provider": "prism-ml",
+      "source_url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-27b",
+      "status": "active"
+    },
+    "prism-ml/prism-ml/ternary-bonsai-2-9b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.08,
+      "model_id": "prism-ml/ternary-bonsai-2-9b",
+      "name": "PrismML: Ternary Bonsai 2 9B",
+      "output_price_per_million": 0.13,
+      "provider": "prism-ml",
+      "source_url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-9b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen-2.5-72b-instruct": {
+      "context_length": 32768,
+      "input_price_per_million": 0.36,
+      "model_id": "qwen/qwen-2.5-72b-instruct",
+      "name": "Qwen2.5 72B Instruct",
+      "output_price_per_million": 0.4,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen-2.5-72b-instruct",
+      "status": "active"
+    },
+    "qwen/qwen/qwen-2.5-coder-32b-instruct": {
+      "context_length": 32768,
+      "input_price_per_million": 0.66,
+      "model_id": "qwen/qwen-2.5-coder-32b-instruct",
+      "name": "Qwen2.5 Coder 32B Instruct",
+      "output_price_per_million": 1.0,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen-2.5-coder-32b-instruct",
+      "status": "active"
+    },
+    "qwen/qwen/qwen-plus": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.26,
+      "model_id": "qwen/qwen-plus",
+      "name": "Qwen: Qwen-Plus",
+      "output_price_per_million": 0.78,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen-plus",
+      "status": "active"
+    },
+    "qwen/qwen/qwen2.5-vl-72b-instruct": {
+      "context_length": 128000,
+      "input_price_per_million": 0.8,
+      "model_id": "qwen/qwen2.5-vl-72b-instruct",
+      "name": "Qwen: Qwen2.5 VL 72B Instruct",
+      "output_price_per_million": 1.0,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen2.5-vl-72b-instruct",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-14b": {
+      "context_length": 40960,
+      "input_price_per_million": 0.12,
+      "model_id": "qwen/qwen3-14b",
+      "name": "Qwen: Qwen3 14B",
+      "output_price_per_million": 0.24,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-14b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-235b-a22b-2507": {
+      "context_length": 262144,
+      "input_price_per_million": 0.14,
+      "model_id": "qwen/qwen3-235b-a22b-2507",
+      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+      "output_price_per_million": 0.8,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-30b-a3b": {
+      "context_length": 40960,
+      "input_price_per_million": 0.12,
+      "model_id": "qwen/qwen3-30b-a3b",
+      "name": "Qwen: Qwen3 30B A3B",
+      "output_price_per_million": 0.5,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-30b-a3b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-30b-a3b-instruct-2507": {
+      "context_length": 262144,
+      "input_price_per_million": 0.1,
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+      "output_price_per_million": 0.3,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-32b": {
+      "context_length": 131072,
+      "input_price_per_million": 0.08,
+      "model_id": "qwen/qwen3-32b",
+      "name": "Qwen: Qwen3 32B",
+      "output_price_per_million": 0.28,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-32b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-coder": {
+      "context_length": 262144,
+      "input_price_per_million": 0.3,
+      "model_id": "qwen/qwen3-coder",
+      "name": "Qwen: Qwen3 Coder 480B A35B",
+      "output_price_per_million": 1.0,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-coder",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-coder-30b-a3b-instruct": {
+      "context_length": 262144,
+      "input_price_per_million": 0.15,
+      "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+      "output_price_per_million": 0.6,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-coder-flash": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.195,
+      "model_id": "qwen/qwen3-coder-flash",
+      "name": "Qwen: Qwen3 Coder Flash",
+      "output_price_per_million": 0.975,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-coder-flash",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-coder-next": {
+      "context_length": 262144,
+      "input_price_per_million": 0.12,
+      "model_id": "qwen/qwen3-coder-next",
+      "name": "Qwen: Qwen3 Coder Next",
+      "output_price_per_million": 0.8,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-coder-next",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-next-80b-a3b-instruct": {
+      "context_length": 262144,
+      "input_price_per_million": 0.1,
+      "model_id": "qwen/qwen3-next-80b-a3b-instruct",
+      "name": "Qwen: Qwen3 Next 80B A3B Instruct",
+      "output_price_per_million": 1.1,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-vl-235b-a22b-instruct": {
+      "context_length": 262144,
+      "input_price_per_million": 0.21,
+      "model_id": "qwen/qwen3-vl-235b-a22b-instruct",
+      "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+      "output_price_per_million": 1.9,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-vl-30b-a3b-instruct": {
+      "context_length": 262144,
+      "input_price_per_million": 0.15,
+      "model_id": "qwen/qwen3-vl-30b-a3b-instruct",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct",
+      "output_price_per_million": 0.6,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3-vl-8b-instruct": {
+      "context_length": 262144,
+      "input_price_per_million": 0.25,
+      "model_id": "qwen/qwen3-vl-8b-instruct",
+      "name": "Qwen: Qwen3 VL 8B Instruct",
+      "output_price_per_million": 0.75,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3-vl-8b-instruct",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.5-122b-a10b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.26,
+      "model_id": "qwen/qwen3.5-122b-a10b",
+      "name": "Qwen: Qwen3.5-122B-A10B",
+      "output_price_per_million": 2.08,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-122b-a10b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.5-27b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.26,
+      "model_id": "qwen/qwen3.5-27b",
+      "name": "Qwen: Qwen3.5-27B",
+      "output_price_per_million": 2.6,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-27b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.5-27b:tee": {
+      "context_length": 262144,
+      "input_price_per_million": 0.225,
+      "model_id": "qwen/qwen3.5-27b:tee",
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "output_price_per_million": 1.88,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-27b:tee",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.5-35b-a3b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.065,
+      "model_id": "qwen/qwen3.5-35b-a3b",
+      "name": "Qwen: Qwen3.5-35B-A3B",
+      "output_price_per_million": 0.75,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.5-397b-a17b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.45,
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "name": "Qwen: Qwen3.5 397B A17B",
+      "output_price_per_million": 3.0,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-397b-a17b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.5-9b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.085,
+      "model_id": "qwen/qwen3.5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "output_price_per_million": 0.125,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-9b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.5-flash-02-23": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.065,
+      "model_id": "qwen/qwen3.5-flash-02-23",
+      "name": "Qwen: Qwen3.5-Flash",
+      "output_price_per_million": 0.26,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-flash-02-23",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.5-plus-02-15": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.26,
+      "model_id": "qwen/qwen3.5-plus-02-15",
+      "name": "Qwen: Qwen3.5 Plus 2026-02-15",
+      "output_price_per_million": 1.56,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-plus-02-15",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.5-plus-20260420": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.3,
+      "model_id": "qwen/qwen3.5-plus-20260420",
+      "name": "Qwen: Qwen3.5 Plus 2026-04-20",
+      "output_price_per_million": 1.8,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-plus-20260420",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.6-27b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.45,
+      "model_id": "qwen/qwen3.6-27b",
+      "name": "Qwen: Qwen3.6 27B",
+      "output_price_per_million": 3.2,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.6-27b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.6-27b:tee": {
+      "context_length": 262144,
+      "input_price_per_million": 0.31,
+      "model_id": "qwen/qwen3.6-27b:tee",
+      "name": "Qwen: Qwen3.6 27B (TEE)",
+      "output_price_per_million": 3.04,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.6-27b:tee",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.6-35b-a3b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.12,
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "output_price_per_million": 0.9,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.6-flash": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.1875,
+      "model_id": "qwen/qwen3.6-flash",
+      "name": "Qwen: Qwen3.6 Flash",
+      "output_price_per_million": 1.125,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.6-flash",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.6-plus": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.325,
+      "model_id": "qwen/qwen3.6-plus",
+      "name": "Qwen: Qwen3.6 Plus",
+      "output_price_per_million": 1.95,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.6-plus",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.7-flash": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.03,
+      "model_id": "qwen/qwen3.7-flash",
+      "name": "Qwen: Qwen3.7 Flash",
+      "output_price_per_million": 0.13,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.7-flash",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.7-max": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.475,
+      "model_id": "qwen/qwen3.7-max",
+      "name": "Qwen: Qwen3.7 Max",
+      "output_price_per_million": 4.425,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.7-max",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.7-plus": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.32,
+      "model_id": "qwen/qwen3.7-plus",
+      "name": "Qwen: Qwen3.7 Plus",
+      "output_price_per_million": 1.28,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.7-plus",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.7-plus:batch": {
+      "context_length": 262144,
+      "input_price_per_million": 0.23,
+      "model_id": "qwen/qwen3.7-plus:batch",
+      "name": "Qwen: Qwen3.7 Plus (batch)",
+      "output_price_per_million": 0.92,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.7-plus:batch",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.8-2.4t-a95b": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.0,
+      "model_id": "qwen/qwen3.8-2.4t-a95b",
+      "name": "Qwen: Qwen3.8 2.4T A95B",
+      "output_price_per_million": 6.0,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-2.4t-a95b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.8-27b": {
+      "context_length": 1024000,
+      "input_price_per_million": 0.06,
+      "model_id": "qwen/qwen3.8-27b",
+      "name": "Qwen: Qwen3.8 27B",
+      "output_price_per_million": 1.96,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-27b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.8-27b:batch": {
+      "context_length": 262144,
+      "input_price_per_million": 0.16,
+      "model_id": "qwen/qwen3.8-27b:batch",
+      "name": "Qwen: Qwen3.8 27B (batch)",
+      "output_price_per_million": 2.0,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-27b:batch",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.8-27b:tee": {
+      "context_length": 262144,
+      "input_price_per_million": 0.04,
+      "model_id": "qwen/qwen3.8-27b:tee",
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "output_price_per_million": 1.25,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.8-flash": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.15,
+      "model_id": "qwen/qwen3.8-flash",
+      "name": "Qwen: Qwen3.8 Flash",
+      "output_price_per_million": 0.47,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-flash",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.8-max-0902": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.0,
+      "model_id": "qwen/qwen3.8-max-0902",
+      "name": "Qwen: Qwen3.8 Max (0902)",
+      "output_price_per_million": 6.0,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-max-0902",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.8-max-0902:batch": {
+      "context_length": 262144,
+      "input_price_per_million": 1.15,
+      "model_id": "qwen/qwen3.8-max-0902:batch",
+      "name": "Qwen: Qwen3.8 Max (0902) (batch)",
+      "output_price_per_million": 3.45,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-max-0902:batch",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.8-max-prime": {
+      "context_length": 1000000,
+      "input_price_per_million": 4.0,
+      "model_id": "qwen/qwen3.8-max-prime",
+      "name": "Qwen: Qwen3.8 Max Prime",
+      "output_price_per_million": 12.0,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-max-prime",
+      "status": "active"
+    },
+    "qwen/qwen/qwen3.8-omni-flash": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.15,
+      "model_id": "qwen/qwen3.8-omni-flash",
+      "name": "Qwen: Qwen3.8 Omni Flash",
+      "output_price_per_million": 0.47,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-omni-flash",
+      "status": "active"
+    },
+    "qwen/qwen/qwen4-35b-a3b": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.02,
+      "model_id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "output_price_per_million": 0.15,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+      "status": "active"
+    },
+    "qwen/qwen/qwen4-35b-a3b:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.03,
+      "model_id": "qwen/qwen4-35b-a3b:batch",
+      "name": "Qwen: Qwen4 35B A3B (batch)",
+      "output_price_per_million": 0.18,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen4-35b-a3b:batch",
+      "status": "active"
+    },
+    "qwen/qwen/qwen4-35b-a3b:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.029,
+      "model_id": "qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "output_price_per_million": 0.175,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
+      "status": "active"
+    },
+    "qwen/qwen/qwen4-max": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.425,
+      "model_id": "qwen/qwen4-max",
+      "name": "Qwen: Qwen4 Max",
+      "output_price_per_million": 4.275,
+      "provider": "qwen",
+      "source_url": "https://openrouter.ai/qwen/qwen4-max",
+      "status": "active"
+    },
+    "radixark/radixark/daisyrose-27b": {
+      "context_length": 262144,
+      "input_price_per_million": 0.2,
+      "model_id": "radixark/daisyrose-27b",
+      "name": "RadixArk: DaisyRose 27B",
+      "output_price_per_million": 2.5,
+      "provider": "radixark",
+      "source_url": "https://openrouter.ai/radixark/daisyrose-27b",
+      "status": "active"
+    },
+    "recursive/recursive/flint-v1.1:free": {
+      "context_length": 262144,
+      "input_price_per_million": 0.0,
+      "model_id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "output_price_per_million": 0.0,
+      "provider": "recursive",
+      "source_url": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "status": "active"
+    },
+    "reflection/reflection/beam-1.0-501b-a23b": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.125,
+      "model_id": "reflection/beam-1.0-501b-a23b",
+      "name": "Reflection: Beam 1.0 501B A23B",
+      "output_price_per_million": 0.4,
+      "provider": "reflection",
+      "source_url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
+      "status": "active"
+    },
+    "rekaai/rekaai/reka-edge": {
+      "context_length": 16384,
+      "input_price_per_million": 0.1,
+      "model_id": "rekaai/reka-edge",
+      "name": "Reka Edge",
+      "output_price_per_million": 0.1,
+      "provider": "rekaai",
+      "source_url": "https://openrouter.ai/rekaai/reka-edge",
+      "status": "active"
+    },
+    "rekaai/rekaai/reka-flash-3": {
+      "context_length": 65536,
+      "input_price_per_million": 0.1,
+      "model_id": "rekaai/reka-flash-3",
+      "name": "Reka Flash 3",
+      "output_price_per_million": 0.2,
+      "provider": "rekaai",
+      "source_url": "https://openrouter.ai/rekaai/reka-flash-3",
+      "status": "active"
+    },
+    "relace/relace/relace-apply-3": {
+      "context_length": 256000,
+      "input_price_per_million": 0.85,
+      "model_id": "relace/relace-apply-3",
+      "name": "Relace: Relace Apply 3",
+      "output_price_per_million": 1.25,
+      "provider": "relace",
+      "source_url": "https://openrouter.ai/relace/relace-apply-3",
+      "status": "active"
+    },
+    "relace/relace/relace-search": {
+      "context_length": 256000,
+      "input_price_per_million": 1.0,
+      "model_id": "relace/relace-search",
+      "name": "Relace: Relace Search",
+      "output_price_per_million": 3.0,
+      "provider": "relace",
+      "source_url": "https://openrouter.ai/relace/relace-search",
+      "status": "active"
+    },
+    "ricursiveai/ricursiveai/ripple-65b-preview": {
+      "context_length": 131072,
+      "input_price_per_million": 0.2,
+      "model_id": "ricursiveai/ripple-65b-preview",
+      "name": "Ricursive: Ripple 65B Preview",
+      "output_price_per_million": 0.6,
+      "provider": "ricursiveai",
+      "source_url": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
+      "status": "active"
+    },
+    "sakana/sakana/fugu-max": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.0,
+      "model_id": "sakana/fugu-max",
+      "name": "Sakana: Fugu Max",
+      "output_price_per_million": 6.0,
+      "provider": "sakana",
+      "source_url": "https://openrouter.ai/sakana/fugu-max",
+      "status": "active"
+    },
+    "sakana/sakana/fugu-ultra": {
+      "context_length": 1000000,
+      "input_price_per_million": 5.0,
+      "model_id": "sakana/fugu-ultra",
+      "name": "Sakana: Fugu Ultra",
+      "output_price_per_million": 30.0,
+      "provider": "sakana",
+      "source_url": "https://openrouter.ai/sakana/fugu-ultra",
+      "status": "active"
+    },
+    "sakana/sakana/fugu-ultra-v2": {
+      "context_length": 1000000,
+      "input_price_per_million": 5.0,
+      "model_id": "sakana/fugu-ultra-v2",
+      "name": "Sakana: Fugu Ultra v2",
+      "output_price_per_million": 30.0,
+      "provider": "sakana",
+      "source_url": "https://openrouter.ai/sakana/fugu-ultra-v2",
+      "status": "active"
+    },
+    "sakana/sakana/sakana-namazu": {
+      "context_length": 262144,
+      "input_price_per_million": 1.9,
+      "model_id": "sakana/sakana-namazu",
+      "name": "Sakana: Sakana Namazu",
+      "output_price_per_million": 6.0,
+      "provider": "sakana",
+      "source_url": "https://openrouter.ai/sakana/sakana-namazu",
+      "status": "active"
+    },
+    "sao10k/sao10k/l3-lunaris-8b": {
+      "context_length": 8192,
+      "input_price_per_million": 0.04,
+      "model_id": "sao10k/l3-lunaris-8b",
+      "name": "Sao10K: Llama 3 8B Lunaris",
+      "output_price_per_million": 0.05,
+      "provider": "sao10k",
+      "source_url": "https://openrouter.ai/sao10k/l3-lunaris-8b",
+      "status": "active"
+    },
+    "scaledown/scaledown/extract": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.04,
+      "model_id": "scaledown/extract",
+      "name": "ScaleDown: Extract",
+      "output_price_per_million": 0.0,
+      "provider": "scaledown",
+      "source_url": "https://openrouter.ai/scaledown/extract",
+      "status": "active"
+    },
+    "scaledown/scaledown/summarize": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.04,
+      "model_id": "scaledown/summarize",
+      "name": "ScaleDown: Summarize",
+      "output_price_per_million": 0.0,
+      "provider": "scaledown",
+      "source_url": "https://openrouter.ai/scaledown/summarize",
+      "status": "active"
+    },
+    "scaledown/scaledown/toolcall-fast:free": {
+      "context_length": 100000,
+      "input_price_per_million": 0.0,
+      "model_id": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "output_price_per_million": 0.0,
+      "provider": "scaledown",
+      "source_url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+      "status": "active"
+    },
+    "scaledown/scaledown/toolcall:free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.0,
+      "model_id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "output_price_per_million": 0.0,
+      "provider": "scaledown",
+      "source_url": "https://openrouter.ai/scaledown/toolcall:free",
+      "status": "active"
+    },
+    "stepfun/stepfun/step-3.7-flash": {
+      "context_length": 256000,
+      "input_price_per_million": 0.2,
+      "model_id": "stepfun/step-3.7-flash",
+      "name": "StepFun: Step 3.7 Flash",
+      "output_price_per_million": 1.15,
+      "provider": "stepfun",
+      "source_url": "https://openrouter.ai/stepfun/step-3.7-flash",
+      "status": "active"
+    },
+    "stepfun/stepfun/step-5": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.0,
+      "model_id": "stepfun/step-5",
+      "name": "StepFun: Step 5",
+      "output_price_per_million": 2.7,
+      "provider": "stepfun",
+      "source_url": "https://openrouter.ai/stepfun/step-5",
+      "status": "active"
+    },
+    "subquadratic/subquadratic/subq-savant-1.5": {
+      "context_length": 4194304,
+      "input_price_per_million": 0.05,
+      "model_id": "subquadratic/subq-savant-1.5",
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "output_price_per_million": 0.25,
+      "provider": "subquadratic",
+      "source_url": "https://openrouter.ai/subquadratic/subq-savant-1.5",
+      "status": "active"
+    },
+    "tencent/tencent/hy-mt2-1.8b": {
+      "context_length": 8192,
+      "input_price_per_million": 0.044,
+      "model_id": "tencent/hy-mt2-1.8b",
+      "name": "Tencent: Hy-MT2-1.8B",
+      "output_price_per_million": 0.177,
+      "provider": "tencent",
+      "source_url": "https://openrouter.ai/tencent/hy-mt2-1.8b",
+      "status": "active"
+    },
+    "tencent/tencent/hy-mt2-30b-a3b": {
+      "context_length": 8192,
+      "input_price_per_million": 0.074,
+      "model_id": "tencent/hy-mt2-30b-a3b",
+      "name": "Tencent: Hy-MT2-30B-A3B",
+      "output_price_per_million": 0.295,
+      "provider": "tencent",
+      "source_url": "https://openrouter.ai/tencent/hy-mt2-30b-a3b",
+      "status": "active"
+    },
+    "tencent/tencent/hy-mt2-7b": {
+      "context_length": 8192,
+      "input_price_per_million": 0.074,
+      "model_id": "tencent/hy-mt2-7b",
+      "name": "Tencent: Hy-MT2-7B",
+      "output_price_per_million": 0.295,
+      "provider": "tencent",
+      "source_url": "https://openrouter.ai/tencent/hy-mt2-7b",
+      "status": "active"
+    },
+    "tencent/tencent/hy4": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.417,
+      "model_id": "tencent/hy4",
+      "name": "Tencent: Hy4",
+      "output_price_per_million": 1.2505,
+      "provider": "tencent",
+      "source_url": "https://openrouter.ai/tencent/hy4",
+      "status": "active"
+    },
+    "tencent/tencent/hy4-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.07,
+      "model_id": "tencent/hy4-flash",
+      "name": "Tencent: Hy4 flash",
+      "output_price_per_million": 0.281,
+      "provider": "tencent",
+      "source_url": "https://openrouter.ai/tencent/hy4-flash",
+      "status": "active"
+    },
+    "thedrummer/thedrummer/cydonia-24b-v4.1": {
+      "context_length": 131072,
+      "input_price_per_million": 0.3,
+      "model_id": "thedrummer/cydonia-24b-v4.1",
+      "name": "TheDrummer: Cydonia 24B V4.1",
+      "output_price_per_million": 0.5,
+      "provider": "thedrummer",
+      "source_url": "https://openrouter.ai/thedrummer/cydonia-24b-v4.1",
+      "status": "active"
+    },
+    "thedrummer/thedrummer/skyfall-36b-v2": {
+      "context_length": 32768,
+      "input_price_per_million": 0.55,
+      "model_id": "thedrummer/skyfall-36b-v2",
+      "name": "TheDrummer: Skyfall 36B V2",
+      "output_price_per_million": 0.8,
+      "provider": "thedrummer",
+      "source_url": "https://openrouter.ai/thedrummer/skyfall-36b-v2",
+      "status": "active"
+    },
+    "thedrummer/thedrummer/unslopnemo-12b": {
+      "context_length": 1024000,
+      "input_price_per_million": 0.4,
+      "model_id": "thedrummer/unslopnemo-12b",
+      "name": "TheDrummer: UnslopNemo 12B",
+      "output_price_per_million": 0.4,
+      "provider": "thedrummer",
+      "source_url": "https://openrouter.ai/thedrummer/unslopnemo-12b",
+      "status": "active"
+    },
+    "thinkingmachines/thinkingmachines/inkling": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.2,
+      "model_id": "thinkingmachines/inkling",
+      "name": "Thinking Machines: Inkling",
+      "output_price_per_million": 5.0,
+      "provider": "thinkingmachines",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling",
+      "status": "active"
+    },
+    "thinkingmachines/thinkingmachines/inkling-2-mini": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.02475,
+      "model_id": "thinkingmachines/inkling-2-mini",
+      "name": "Thinking Machines: Inkling 2 Mini",
+      "output_price_per_million": 0.099,
+      "provider": "thinkingmachines",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+      "status": "active"
+    },
+    "thinkingmachines/thinkingmachines/inkling-2-mini:tee": {
+      "context_length": 262144,
+      "input_price_per_million": 0.06,
+      "model_id": "thinkingmachines/inkling-2-mini:tee",
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "output_price_per_million": 0.24,
+      "provider": "thinkingmachines",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
+      "status": "active"
+    },
+    "thinkingmachines/thinkingmachines/inkling-2-small": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.15,
+      "model_id": "thinkingmachines/inkling-2-small",
+      "name": "Thinking Machines: Inkling 2 Small",
+      "output_price_per_million": 0.5,
+      "provider": "thinkingmachines",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
+      "status": "active"
+    },
+    "thinkingmachines/thinkingmachines/inkling-2-small:tee": {
+      "context_length": 524288,
+      "input_price_per_million": 0.3,
+      "model_id": "thinkingmachines/inkling-2-small:tee",
+      "name": "Thinking Machines: Inkling 2 Small (TEE)",
+      "output_price_per_million": 1.0,
+      "provider": "thinkingmachines",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-small:tee",
+      "status": "active"
+    },
+    "thinkingmachines/thinkingmachines/inkling-small": {
+      "context_length": 524288,
+      "input_price_per_million": 0.45,
+      "model_id": "thinkingmachines/inkling-small",
+      "name": "Thinking Machines: Inkling Small",
+      "output_price_per_million": 1.2,
+      "provider": "thinkingmachines",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling-small",
+      "status": "active"
+    },
+    "thinkingmachines/thinkingmachines/inkling-small:batch": {
+      "context_length": 524288,
+      "input_price_per_million": 0.36,
+      "model_id": "thinkingmachines/inkling-small:batch",
+      "name": "Thinking Machines: Inkling Small (batch)",
+      "output_price_per_million": 0.96,
+      "provider": "thinkingmachines",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling-small:batch",
+      "status": "active"
+    },
+    "tngtech/tngtech/deepseek-r1t2-chimera": {
+      "context_length": 131072,
+      "input_price_per_million": 1.0,
+      "model_id": "tngtech/deepseek-r1t2-chimera",
+      "name": "TNG: DeepSeek R1T2 Chimera",
+      "output_price_per_million": 2.625,
+      "provider": "tngtech",
+      "source_url": "https://openrouter.ai/tngtech/deepseek-r1t2-chimera",
+      "status": "active"
+    },
+    "typesafe/typesafe/jev-router": {
+      "context_length": 1000000,
+      "input_price_per_million": null,
+      "model_id": "typesafe/jev-router",
+      "name": "TypeSafe: Jev Router",
+      "output_price_per_million": null,
+      "provider": "typesafe",
+      "source_url": "https://openrouter.ai/typesafe/jev-router",
+      "status": "active"
+    },
+    "upstage/upstage/solar-mini-4-5": {
+      "context_length": 524288,
+      "input_price_per_million": 0.03,
+      "model_id": "upstage/solar-mini-4-5",
+      "name": "Upstage: Solar Mini 4.5",
+      "output_price_per_million": 0.12,
+      "provider": "upstage",
+      "source_url": "https://openrouter.ai/upstage/solar-mini-4-5",
+      "status": "active"
+    },
+    "upstage/upstage/solar-pro-4-contributor": {
+      "context_length": 524288,
+      "input_price_per_million": 0.09,
+      "model_id": "upstage/solar-pro-4-contributor",
+      "name": "Upstage: Solar Pro 4 Contributor",
+      "output_price_per_million": 0.36,
+      "provider": "upstage",
+      "source_url": "https://openrouter.ai/upstage/solar-pro-4-contributor",
+      "status": "active"
+    },
+    "upstage/upstage/solar-pro4": {
+      "context_length": 524288,
+      "input_price_per_million": 0.15,
+      "model_id": "upstage/solar-pro4",
+      "name": "Upstage: Solar Pro 4",
+      "output_price_per_million": 0.6,
+      "provider": "upstage",
+      "source_url": "https://openrouter.ai/upstage/solar-pro4",
+      "status": "active"
+    },
+    "writer/writer/palmyra-x5": {
+      "context_length": 1040000,
+      "input_price_per_million": 0.6,
+      "model_id": "writer/palmyra-x5",
+      "name": "Writer: Palmyra X5",
+      "output_price_per_million": 6.0,
+      "provider": "writer",
+      "source_url": "https://openrouter.ai/writer/palmyra-x5",
+      "status": "active"
+    },
+    "x-ai/x-ai/grok-4.20": {
+      "context_length": 2000000,
+      "input_price_per_million": 1.25,
+      "model_id": "x-ai/grok-4.20",
+      "name": "SpaceXSI: Grok 4.20",
+      "output_price_per_million": 2.5,
+      "provider": "x-ai",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.20",
+      "status": "active"
+    },
+    "x-ai/x-ai/grok-4.20-multi-agent": {
+      "context_length": 2000000,
+      "input_price_per_million": 1.25,
+      "model_id": "x-ai/grok-4.20-multi-agent",
+      "name": "SpaceXSI: Grok 4.20 Multi-Agent",
+      "output_price_per_million": 2.5,
+      "provider": "x-ai",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.20-multi-agent",
+      "status": "active"
+    },
+    "x-ai/x-ai/grok-4.3": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.25,
+      "model_id": "x-ai/grok-4.3",
+      "name": "SpaceXSI: Grok 4.3",
+      "output_price_per_million": 2.5,
+      "provider": "x-ai",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.3",
+      "status": "active"
+    },
+    "x-ai/x-ai/grok-4.3:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.0,
+      "model_id": "x-ai/grok-4.3:batch",
+      "name": "SpaceXSI: Grok 4.3 (batch)",
+      "output_price_per_million": 2.0,
+      "provider": "x-ai",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.3:batch",
+      "status": "active"
+    },
+    "x-ai/x-ai/grok-4.5": {
+      "context_length": 500000,
+      "input_price_per_million": 2.0,
+      "model_id": "x-ai/grok-4.5",
+      "name": "SpaceXSI: Grok 4.5",
+      "output_price_per_million": 6.0,
+      "provider": "x-ai",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.5",
+      "status": "active"
+    },
+    "x-ai/x-ai/grok-4.6": {
+      "context_length": 500000,
+      "input_price_per_million": 2.0,
+      "model_id": "x-ai/grok-4.6",
+      "name": "SpaceXSI: Grok 4.6",
+      "output_price_per_million": 6.0,
+      "provider": "x-ai",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.6",
+      "status": "active"
+    },
+    "x-ai/x-ai/grok-4.6:batch": {
+      "context_length": 500000,
+      "input_price_per_million": 1.6,
+      "model_id": "x-ai/grok-4.6:batch",
+      "name": "SpaceXSI: Grok 4.6 (batch)",
+      "output_price_per_million": 4.8,
+      "provider": "x-ai",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.6:batch",
+      "status": "active"
+    },
+    "x-ai/x-ai/grok-4.7": {
+      "context_length": 500000,
+      "input_price_per_million": 2.0,
+      "model_id": "x-ai/grok-4.7",
+      "name": "SpaceXSI: Grok 4.7",
+      "output_price_per_million": 6.0,
+      "provider": "x-ai",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.7",
+      "status": "active"
+    },
+    "x-ai/x-ai/grok-4.7:batch": {
+      "context_length": 500000,
+      "input_price_per_million": 1.6,
+      "model_id": "x-ai/grok-4.7:batch",
+      "name": "SpaceXSI: Grok 4.7 (batch)",
+      "output_price_per_million": 4.8,
+      "provider": "x-ai",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.7:batch",
+      "status": "active"
+    },
+    "xiaomi/xiaomi/mimo-v2.6-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.14,
+      "model_id": "xiaomi/mimo-v2.6-flash",
+      "name": "Xiaomi: MiMo-V2.6-Flash",
+      "output_price_per_million": 0.28,
+      "provider": "xiaomi",
+      "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash",
+      "status": "active"
+    },
+    "xiaomi/xiaomi/mimo-v2.6-flash-mopd": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.5,
+      "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "output_price_per_million": 1.0,
+      "provider": "xiaomi",
+      "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
+      "status": "active"
+    },
+    "xiaomi/xiaomi/mimo-v2.6-pro": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.435,
+      "model_id": "xiaomi/mimo-v2.6-pro",
+      "name": "Xiaomi: MiMo-V2.6-Pro",
+      "output_price_per_million": 0.87,
+      "provider": "xiaomi",
+      "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-pro",
+      "status": "active"
+    },
+    "xiaomi/xiaomi/mimo-v2.6-pro-ultraspeed": {
+      "context_length": 1048576,
+      "input_price_per_million": 4.35,
+      "model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
+      "output_price_per_million": 8.7,
+      "provider": "xiaomi",
+      "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-pro-ultraspeed",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-4.5-air": {
+      "context_length": 131072,
+      "input_price_per_million": 0.2,
+      "model_id": "z-ai/glm-4.5-air",
+      "name": "Z.ai: GLM 4.5 Air",
+      "output_price_per_million": 1.1,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.5-air",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-4.6": {
+      "context_length": 202752,
+      "input_price_per_million": 0.5,
+      "model_id": "z-ai/glm-4.6",
+      "name": "Z.ai: GLM 4.6",
+      "output_price_per_million": 2.0,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.6",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-4.6v": {
+      "context_length": 131072,
+      "input_price_per_million": 0.3,
+      "model_id": "z-ai/glm-4.6v",
+      "name": "Z.ai: GLM 4.6V",
+      "output_price_per_million": 0.9,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.6v",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-4.7": {
+      "context_length": 202752,
+      "input_price_per_million": 0.4,
+      "model_id": "z-ai/glm-4.7",
+      "name": "Z.ai: GLM 4.7",
+      "output_price_per_million": 1.75,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.7",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-4.7-flash": {
+      "context_length": 131072,
+      "input_price_per_million": 0.0605,
+      "model_id": "z-ai/glm-4.7-flash",
+      "name": "Z.ai: GLM 4.7 Flash",
+      "output_price_per_million": 0.4,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.7-flash",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5": {
+      "context_length": 204800,
+      "input_price_per_million": 0.6,
+      "model_id": "z-ai/glm-5",
+      "name": "Z.ai: GLM 5",
+      "output_price_per_million": 1.92,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.1": {
+      "context_length": 204800,
+      "input_price_per_million": 0.966,
+      "model_id": "z-ai/glm-5.1",
+      "name": "Z.ai: GLM 5.1",
+      "output_price_per_million": 3.036,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.1",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.1:tee": {
+      "context_length": 202752,
+      "input_price_per_million": 1.25,
+      "model_id": "z-ai/glm-5.1:tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "output_price_per_million": 4.0,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.1:tee",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.2": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.62,
+      "model_id": "z-ai/glm-5.2",
+      "name": "Z.ai: GLM 5.2",
+      "output_price_per_million": 2.42,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.2",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.3": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.0774,
+      "model_id": "z-ai/glm-5.3",
+      "name": "Z.ai: GLM 5.3",
+      "output_price_per_million": 1.554,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.3-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.11,
+      "model_id": "z-ai/glm-5.3-flash",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "output_price_per_million": 0.6,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.3-flash:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.023,
+      "model_id": "z-ai/glm-5.3-flash:batch",
+      "name": "Z.ai: GLM 5.3 Flash (batch)",
+      "output_price_per_million": 0.068,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash:batch",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.3-flash:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.08,
+      "model_id": "z-ai/glm-5.3-flash:tee",
+      "name": "Z.ai: GLM 5.3 Flash (TEE)",
+      "output_price_per_million": 0.5,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash:tee",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.3-flashx": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.37,
+      "model_id": "z-ai/glm-5.3-flashx",
+      "name": "Z.ai: GLM 5.3 FlashX",
+      "output_price_per_million": 1.25,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-flashx",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.3-flashx-legal": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.37,
+      "model_id": "z-ai/glm-5.3-flashx-legal",
+      "name": "Z.ai: GLM 5.3 FlashX Legal",
+      "output_price_per_million": 1.25,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.3-prime": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.68,
+      "model_id": "z-ai/glm-5.3-prime",
+      "name": "Z.ai: GLM 5.3 Prime",
+      "output_price_per_million": 5.28,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-prime",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.3:batch": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.28,
+      "model_id": "z-ai/glm-5.3:batch",
+      "name": "Z.ai: GLM 5.3 (batch)",
+      "output_price_per_million": 1.249,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3:batch",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.3:free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.0,
+      "model_id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "output_price_per_million": 0.0,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3:free",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.3:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.8,
+      "model_id": "z-ai/glm-5.3:tee",
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "output_price_per_million": 5.75,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3:tee",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5.4": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.4,
+      "model_id": "z-ai/glm-5.4",
+      "name": "Z.ai: GLM 5.4",
+      "output_price_per_million": 4.4,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.4",
+      "status": "active"
+    },
+    "z-ai/z-ai/glm-5v-turbo": {
+      "context_length": 202752,
+      "input_price_per_million": 1.2,
+      "model_id": "z-ai/glm-5v-turbo",
+      "name": "Z.ai: GLM 5V Turbo",
+      "output_price_per_million": 4.0,
+      "provider": "z-ai",
+      "source_url": "https://openrouter.ai/z-ai/glm-5v-turbo",
+      "status": "active"
+    },
+    "~anthropic/~anthropic/claude-fable-latest": {
+      "context_length": 1000000,
+      "input_price_per_million": 8.0,
+      "model_id": "~anthropic/claude-fable-latest",
+      "name": "Anthropic: Claude Fable Latest",
+      "output_price_per_million": 40.0,
+      "provider": "~anthropic",
+      "source_url": "https://openrouter.ai/~anthropic/claude-fable-latest",
+      "status": "active"
+    },
+    "~anthropic/~anthropic/claude-haiku-latest": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.1,
+      "model_id": "~anthropic/claude-haiku-latest",
+      "name": "Anthropic: Claude Haiku Latest",
+      "output_price_per_million": 0.5,
+      "provider": "~anthropic",
+      "source_url": "https://openrouter.ai/~anthropic/claude-haiku-latest",
+      "status": "active"
+    },
+    "~anthropic/~anthropic/claude-opus-latest": {
+      "context_length": 1000000,
+      "input_price_per_million": 4.0,
+      "model_id": "~anthropic/claude-opus-latest",
+      "name": "Anthropic: Claude Opus Latest",
+      "output_price_per_million": 20.0,
+      "provider": "~anthropic",
+      "source_url": "https://openrouter.ai/~anthropic/claude-opus-latest",
+      "status": "active"
+    },
+    "~anthropic/~anthropic/claude-sonnet-latest": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.0,
+      "model_id": "~anthropic/claude-sonnet-latest",
+      "name": "Anthropic: Claude Sonnet Latest",
+      "output_price_per_million": 10.0,
+      "provider": "~anthropic",
+      "source_url": "https://openrouter.ai/~anthropic/claude-sonnet-latest",
+      "status": "active"
+    },
+    "~deepseek/~deepseek/deepseek-flash-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.034,
+      "model_id": "~deepseek/deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "output_price_per_million": 0.46,
+      "provider": "~deepseek",
+      "source_url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+      "status": "active"
+    },
+    "~deepseek/~deepseek/deepseek-flash-latest:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.55,
+      "model_id": "~deepseek/deepseek-flash-latest:tee",
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "output_price_per_million": 1.4,
+      "provider": "~deepseek",
+      "source_url": "https://openrouter.ai/~deepseek/deepseek-flash-latest:tee",
+      "status": "active"
+    },
+    "~deepseek/~deepseek/deepseek-pro-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.32,
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "output_price_per_million": 3.96,
+      "provider": "~deepseek",
+      "source_url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
+      "status": "active"
+    },
+    "~deepseek/~deepseek/deepseek-v4-flash-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.06,
+      "model_id": "~deepseek/deepseek-v4-flash-latest",
+      "name": "DeepSeek: DeepSeek V4 Flash Latest",
+      "output_price_per_million": 0.18,
+      "provider": "~deepseek",
+      "source_url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest",
+      "status": "active"
+    },
+    "~google/~google/gemini-carbon-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 4.0,
+      "model_id": "~google/gemini-carbon-latest",
+      "name": "Google: Gemini Carbon Latest",
+      "output_price_per_million": 20.0,
+      "provider": "~google",
+      "source_url": "https://openrouter.ai/~google/gemini-carbon-latest",
+      "status": "active"
+    },
+    "~google/~google/gemini-flash-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "~google/gemini-flash-latest",
+      "name": "Google: Gemini Flash Latest",
+      "output_price_per_million": 7.5,
+      "provider": "~google",
+      "source_url": "https://openrouter.ai/~google/gemini-flash-latest",
+      "status": "active"
+    },
+    "~google/~google/gemini-helium-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "~google/gemini-helium-latest",
+      "name": "Google: Gemini Helium Latest",
+      "output_price_per_million": 7.5,
+      "provider": "~google",
+      "source_url": "https://openrouter.ai/~google/gemini-helium-latest",
+      "status": "active"
+    },
+    "~google/~google/gemini-neon-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 3.0,
+      "model_id": "~google/gemini-neon-latest",
+      "name": "Google: Gemini Neon Latest",
+      "output_price_per_million": 15.0,
+      "provider": "~google",
+      "source_url": "https://openrouter.ai/~google/gemini-neon-latest",
+      "status": "active"
+    },
+    "~google/~google/gemini-pro-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 4.0,
+      "model_id": "~google/gemini-pro-latest",
+      "name": "Google: Gemini Pro Latest",
+      "output_price_per_million": 20.0,
+      "provider": "~google",
+      "source_url": "https://openrouter.ai/~google/gemini-pro-latest",
+      "status": "active"
+    },
+    "~moonshotai/~moonshotai/kimi-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.192,
+      "model_id": "~moonshotai/kimi-latest",
+      "name": "MoonshotAI: Kimi Latest",
+      "output_price_per_million": 15.9,
+      "provider": "~moonshotai",
+      "source_url": "https://openrouter.ai/~moonshotai/kimi-latest",
+      "status": "active"
+    },
+    "~moonshotai/~moonshotai/kimi-latest:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.85,
+      "model_id": "~moonshotai/kimi-latest:tee",
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "output_price_per_million": 9.5,
+      "provider": "~moonshotai",
+      "source_url": "https://openrouter.ai/~moonshotai/kimi-latest:tee",
+      "status": "active"
+    },
+    "~moonshotai/~moonshotai/kimi-pro-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.2298,
+      "model_id": "~moonshotai/kimi-pro-latest",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "output_price_per_million": 8.991,
+      "provider": "~moonshotai",
+      "source_url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+      "status": "active"
+    },
+    "~moonshotai/~moonshotai/kimi-pro-latest:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 4.0,
+      "model_id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "output_price_per_million": 20.0,
+      "provider": "~moonshotai",
+      "source_url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee",
+      "status": "active"
+    },
+    "~openai/~openai/gpt-astra-latest": {
+      "context_length": 1050000,
+      "input_price_per_million": 8.0,
+      "model_id": "~openai/gpt-astra-latest",
+      "name": "OpenAI: GPT Astra Latest",
+      "output_price_per_million": 40.0,
+      "provider": "~openai",
+      "source_url": "https://openrouter.ai/~openai/gpt-astra-latest",
+      "status": "active"
+    },
+    "~openai/~openai/gpt-luna-latest": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.1,
+      "model_id": "~openai/gpt-luna-latest",
+      "name": "OpenAI: GPT Luna Latest",
+      "output_price_per_million": 0.5,
+      "provider": "~openai",
+      "source_url": "https://openrouter.ai/~openai/gpt-luna-latest",
+      "status": "active"
+    },
+    "~openai/~openai/gpt-mini-latest": {
+      "context_length": 400000,
+      "input_price_per_million": 0.75,
+      "model_id": "~openai/gpt-mini-latest",
+      "name": "OpenAI: GPT Mini Latest",
+      "output_price_per_million": 4.5,
+      "provider": "~openai",
+      "source_url": "https://openrouter.ai/~openai/gpt-mini-latest",
+      "status": "active"
+    },
+    "~openai/~openai/gpt-sol-latest": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.0,
+      "model_id": "~openai/gpt-sol-latest",
+      "name": "OpenAI: GPT Sol Latest",
+      "output_price_per_million": 10.0,
+      "provider": "~openai",
+      "source_url": "https://openrouter.ai/~openai/gpt-sol-latest",
+      "status": "active"
+    },
+    "~openai/~openai/gpt-terra-latest": {
+      "context_length": 1050000,
+      "input_price_per_million": 1.0,
+      "model_id": "~openai/gpt-terra-latest",
+      "name": "OpenAI: GPT Terra Latest",
+      "output_price_per_million": 5.0,
+      "provider": "~openai",
+      "source_url": "https://openrouter.ai/~openai/gpt-terra-latest",
+      "status": "active"
+    },
+    "~recursive/~recursive/flint-latest:free": {
+      "context_length": 262144,
+      "input_price_per_million": 0.0,
+      "model_id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "output_price_per_million": 0.0,
+      "provider": "~recursive",
+      "source_url": "https://openrouter.ai/~recursive/flint-latest:free",
+      "status": "active"
+    },
+    "~unbiased/~unbiased/pareto-latest": {
+      "context_length": 262144,
+      "input_price_per_million": null,
+      "model_id": "~unbiased/pareto-latest",
+      "name": "Pareto Latest",
+      "output_price_per_million": null,
+      "provider": "~unbiased",
+      "source_url": "https://openrouter.ai/~unbiased/pareto-latest",
+      "status": "active"
+    },
+    "~x-ai/~x-ai/grok-latest": {
+      "context_length": 500000,
+      "input_price_per_million": 2.0,
+      "model_id": "~x-ai/grok-latest",
+      "name": "xAI: Grok Latest",
+      "output_price_per_million": 6.0,
+      "provider": "~x-ai",
+      "source_url": "https://openrouter.ai/~x-ai/grok-latest",
+      "status": "active"
+    },
+    "~z-ai/~z-ai/glm-flash-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.11,
+      "model_id": "~z-ai/glm-flash-latest",
+      "name": "Z.ai: GLM Flash Latest",
+      "output_price_per_million": 0.6,
+      "provider": "~z-ai",
+      "source_url": "https://openrouter.ai/~z-ai/glm-flash-latest",
+      "status": "active"
+    },
+    "~z-ai/~z-ai/glm-flash-latest:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.08,
+      "model_id": "~z-ai/glm-flash-latest:tee",
+      "name": "Z.ai: GLM Flash Latest (TEE)",
+      "output_price_per_million": 0.5,
+      "provider": "~z-ai",
+      "source_url": "https://openrouter.ai/~z-ai/glm-flash-latest:tee",
+      "status": "active"
+    },
+    "~z-ai/~z-ai/glm-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.4,
+      "model_id": "~z-ai/glm-latest",
+      "name": "Z.ai: GLM Latest",
+      "output_price_per_million": 4.4,
+      "provider": "~z-ai",
+      "source_url": "https://openrouter.ai/~z-ai/glm-latest",
+      "status": "active"
+    },
+    "~z-ai/~z-ai/glm-latest:free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.0,
+      "model_id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "output_price_per_million": 0.0,
+      "provider": "~z-ai",
+      "source_url": "https://openrouter.ai/~z-ai/glm-latest:free",
+      "status": "active"
+    },
+    "~z-ai/~z-ai/glm-latest:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.8,
+      "model_id": "~z-ai/glm-latest:tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "output_price_per_million": 5.75,
+      "provider": "~z-ai",
+      "source_url": "https://openrouter.ai/~z-ai/glm-latest:tee",
+      "status": "active"
+    }
+  }
+}

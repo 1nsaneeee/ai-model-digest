@@ -1,0 +1,2644 @@
+{
+  "models": {
+    "anthropic/claude-fable-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 10,
+      "model_id": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "output_price_per_million": 50,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-fable-5-1": {
+      "context_length": 1000000,
+      "input_price_per_million": 10,
+      "model_id": "claude-fable-5-1",
+      "name": "Claude Fable 5.1",
+      "output_price_per_million": 50,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-fable-5-2": {
+      "context_length": 1000000,
+      "input_price_per_million": 8,
+      "model_id": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "output_price_per_million": 40,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-haiku-4-5": {
+      "context_length": 200000,
+      "input_price_per_million": 1,
+      "model_id": "claude-haiku-4-5",
+      "name": "Claude Haiku 4.5 (latest)",
+      "output_price_per_million": 5,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-haiku-4-5-20251001": {
+      "context_length": 200000,
+      "input_price_per_million": 1,
+      "model_id": "claude-haiku-4-5-20251001",
+      "name": "Claude Haiku 4.5",
+      "output_price_per_million": 5,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-haiku-5-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.1,
+      "model_id": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5",
+      "output_price_per_million": 0.5,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-opus-4-5": {
+      "context_length": 200000,
+      "input_price_per_million": 5,
+      "model_id": "claude-opus-4-5",
+      "name": "Claude Opus 4.5 (latest)",
+      "output_price_per_million": 25,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "deprecated"
+    },
+    "anthropic/claude-opus-4-5-20251101": {
+      "context_length": 200000,
+      "input_price_per_million": 5,
+      "model_id": "claude-opus-4-5-20251101",
+      "name": "Claude Opus 4.5",
+      "output_price_per_million": 25,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "deprecated"
+    },
+    "anthropic/claude-opus-4-6": {
+      "context_length": 1000000,
+      "input_price_per_million": 5,
+      "model_id": "claude-opus-4-6",
+      "name": "Claude Opus 4.6",
+      "output_price_per_million": 25,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-opus-4-7": {
+      "context_length": 1000000,
+      "input_price_per_million": 5,
+      "model_id": "claude-opus-4-7",
+      "name": "Claude Opus 4.7",
+      "output_price_per_million": 25,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-opus-4-8": {
+      "context_length": 1000000,
+      "input_price_per_million": 5,
+      "model_id": "claude-opus-4-8",
+      "name": "Claude Opus 4.8",
+      "output_price_per_million": 25,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-opus-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 5,
+      "model_id": "claude-opus-5",
+      "name": "Claude Opus 5",
+      "output_price_per_million": 25,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-opus-5-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 4,
+      "model_id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "output_price_per_million": 20,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-opus-5-6": {
+      "context_length": 1000000,
+      "input_price_per_million": 4,
+      "model_id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "output_price_per_million": 20,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-sonnet-4-6": {
+      "context_length": 1000000,
+      "input_price_per_million": 3,
+      "model_id": "claude-sonnet-4-6",
+      "name": "Claude Sonnet 4.6",
+      "output_price_per_million": 15,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-sonnet-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 2,
+      "model_id": "claude-sonnet-5",
+      "name": "Claude Sonnet 5",
+      "output_price_per_million": 10,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-sonnet-5-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 2,
+      "model_id": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "output_price_per_million": 10,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "anthropic/claude-sonnet-5-6": {
+      "context_length": 1000000,
+      "input_price_per_million": 2,
+      "model_id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "output_price_per_million": 10,
+      "provider": "anthropic",
+      "source_url": "https://models.dev/#anthropic",
+      "status": "active"
+    },
+    "deepseek/deepseek-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.15,
+      "model_id": "deepseek-flash",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "output_price_per_million": 0.6,
+      "provider": "deepseek",
+      "source_url": "https://models.dev/#deepseek",
+      "status": "active"
+    },
+    "deepseek/deepseek-v4-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.15,
+      "model_id": "deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash",
+      "output_price_per_million": 0.6,
+      "provider": "deepseek",
+      "source_url": "https://models.dev/#deepseek",
+      "status": "deprecated"
+    },
+    "deepseek/deepseek-v4-flash-vision-exp": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.15,
+      "model_id": "deepseek-v4-flash-vision-exp",
+      "name": "DeepSeek V4 Flash Vision Exp",
+      "output_price_per_million": 0.6,
+      "provider": "deepseek",
+      "source_url": "https://models.dev/#deepseek",
+      "status": "deprecated"
+    },
+    "deepseek/deepseek-v4-pro": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.66,
+      "model_id": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "output_price_per_million": 1.98,
+      "provider": "deepseek",
+      "source_url": "https://models.dev/#deepseek",
+      "status": "active"
+    },
+    "google/deep-research-max-preview-04-2026": {
+      "context_length": 1048576,
+      "input_price_per_million": 2,
+      "model_id": "deep-research-max-preview-04-2026",
+      "name": "Deep Research Max Preview (Apr-21-2026)",
+      "output_price_per_million": 12,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "google/deep-research-preview-04-2026": {
+      "context_length": 1048576,
+      "input_price_per_million": 2,
+      "model_id": "deep-research-preview-04-2026",
+      "name": "Deep Research Preview (Apr-21-2026)",
+      "output_price_per_million": 12,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "google/gemini-2.5-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.3,
+      "model_id": "gemini-2.5-flash",
+      "name": "Gemini 2.5 Flash",
+      "output_price_per_million": 2.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "deprecated"
+    },
+    "google/gemini-2.5-flash-image": {
+      "context_length": 65536,
+      "input_price_per_million": 0.3,
+      "model_id": "gemini-2.5-flash-image",
+      "name": "Nano Banana",
+      "output_price_per_million": 2.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "deprecated"
+    },
+    "google/gemini-2.5-flash-lite": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.1,
+      "model_id": "gemini-2.5-flash-lite",
+      "name": "Gemini 2.5 Flash-Lite",
+      "output_price_per_million": 0.4,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-2.5-flash-preview-tts": {
+      "context_length": 8192,
+      "input_price_per_million": 0.5,
+      "model_id": "gemini-2.5-flash-preview-tts",
+      "name": "Gemini 2.5 Flash Preview TTS",
+      "output_price_per_million": 10,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "google/gemini-2.5-pro": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "gemini-2.5-pro",
+      "name": "Gemini 2.5 Pro",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "deprecated"
+    },
+    "google/gemini-2.5-pro-preview-tts": {
+      "context_length": 8192,
+      "input_price_per_million": 1,
+      "model_id": "gemini-2.5-pro-preview-tts",
+      "name": "Gemini 2.5 Pro Preview TTS",
+      "output_price_per_million": 20,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "google/gemini-3-flash-preview": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.5,
+      "model_id": "gemini-3-flash-preview",
+      "name": "Gemini 3 Flash Preview",
+      "output_price_per_million": 3,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "google/gemini-3-pro-image": {
+      "context_length": 65536,
+      "input_price_per_million": 2,
+      "model_id": "gemini-3-pro-image",
+      "name": "Nano Banana Pro",
+      "output_price_per_million": 12,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-3.1-flash-image": {
+      "context_length": 131072,
+      "input_price_per_million": 0.5,
+      "model_id": "gemini-3.1-flash-image",
+      "name": "Nano Banana 2",
+      "output_price_per_million": 3,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "deprecated"
+    },
+    "google/gemini-3.1-flash-lite": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.25,
+      "model_id": "gemini-3.1-flash-lite",
+      "name": "Gemini 3.1 Flash Lite",
+      "output_price_per_million": 1.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-3.1-flash-lite-image": {
+      "context_length": 65536,
+      "input_price_per_million": 0.25,
+      "model_id": "gemini-3.1-flash-lite-image",
+      "name": "Nano Banana 2 Lite",
+      "output_price_per_million": 1.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-3.1-flash-live-preview": {
+      "context_length": 131072,
+      "input_price_per_million": 0.75,
+      "model_id": "gemini-3.1-flash-live-preview",
+      "name": "Gemini 3.1 Flash Live Preview",
+      "output_price_per_million": 4.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "google/gemini-3.1-flash-tts-preview": {
+      "context_length": 8192,
+      "input_price_per_million": 1,
+      "model_id": "gemini-3.1-flash-tts-preview",
+      "name": "Gemini 3.1 Flash TTS Preview",
+      "output_price_per_million": 20,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "google/gemini-3.1-pro-preview": {
+      "context_length": 1048576,
+      "input_price_per_million": 2,
+      "model_id": "gemini-3.1-pro-preview",
+      "name": "Gemini 3.1 Pro Preview",
+      "output_price_per_million": 12,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "google/gemini-3.1-pro-preview-customtools": {
+      "context_length": 1048576,
+      "input_price_per_million": 2,
+      "model_id": "gemini-3.1-pro-preview-customtools",
+      "name": "Gemini 3.1 Pro Preview Custom Tools",
+      "output_price_per_million": 12,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "google/gemini-3.5-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "gemini-3.5-flash",
+      "name": "Gemini 3.5 Flash",
+      "output_price_per_million": 9,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "deprecated"
+    },
+    "google/gemini-3.5-flash-lite": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.3,
+      "model_id": "gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash Lite",
+      "output_price_per_million": 2.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-3.5-live-translate-preview": {
+      "context_length": 16384,
+      "input_price_per_million": 3.5,
+      "model_id": "gemini-3.5-live-translate-preview",
+      "name": "Gemini 3.5 Live Translate Preview",
+      "output_price_per_million": 21,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "google/gemini-3.6-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "gemini-3.6-flash",
+      "name": "Gemini 3.6 Flash",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-3.7-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "gemini-3.7-flash",
+      "name": "Gemini 3.7 Flash",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "deprecated"
+    },
+    "google/gemini-3.8-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-4-argon": {
+      "context_length": 1048576,
+      "input_price_per_million": 4,
+      "model_id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "output_price_per_million": 20,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "deprecated"
+    },
+    "google/gemini-4-carbon": {
+      "context_length": 1048576,
+      "input_price_per_million": 4,
+      "model_id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "output_price_per_million": 20,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-4-hydrogen": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-4-neon": {
+      "context_length": 1048576,
+      "input_price_per_million": 3,
+      "model_id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "output_price_per_million": 15,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-embedding-001": {
+      "context_length": 2048,
+      "input_price_per_million": 0.15,
+      "model_id": "gemini-embedding-001",
+      "name": "Gemini Embedding 001",
+      "output_price_per_million": 0,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-embedding-2": {
+      "context_length": 8192,
+      "input_price_per_million": 0.2,
+      "model_id": "gemini-embedding-2",
+      "name": "Gemini Embedding 2",
+      "output_price_per_million": 0,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-flash-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "gemini-flash-latest",
+      "name": "Gemini Flash Latest",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-flash-lite-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.3,
+      "model_id": "gemini-flash-lite-latest",
+      "name": "Gemini Flash-Lite Latest",
+      "output_price_per_million": 2.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-helium": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "gemini-helium",
+      "name": "Gemini Helium",
+      "output_price_per_million": 7.5,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemini-pro-latest": {
+      "context_length": 1048576,
+      "input_price_per_million": 2,
+      "model_id": "gemini-pro-latest",
+      "name": "Gemini Pro Latest",
+      "output_price_per_million": 12,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemma-4-26b-a4b-it": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B IT",
+      "output_price_per_million": 0,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/gemma-4-31b-it": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "gemma-4-31b-it",
+      "name": "Gemma 4 31B IT",
+      "output_price_per_million": 0,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "active"
+    },
+    "google/lyria-3-clip-preview": {
+      "context_length": 131072,
+      "input_price_per_million": null,
+      "model_id": "lyria-3-clip-preview",
+      "name": "Lyria 3 Clip Preview",
+      "output_price_per_million": null,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "google/lyria-3-pro-preview": {
+      "context_length": 131072,
+      "input_price_per_million": null,
+      "model_id": "lyria-3-pro-preview",
+      "name": "Lyria 3 Pro Preview",
+      "output_price_per_million": null,
+      "provider": "google",
+      "source_url": "https://models.dev/#google",
+      "status": "beta"
+    },
+    "openai/gpt-4.1": {
+      "context_length": 1047576,
+      "input_price_per_million": 2,
+      "model_id": "gpt-4.1",
+      "name": "GPT-4.1",
+      "output_price_per_million": 8,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/gpt-4.1-mini": {
+      "context_length": 1047576,
+      "input_price_per_million": 0.4,
+      "model_id": "gpt-4.1-mini",
+      "name": "GPT-4.1 mini",
+      "output_price_per_million": 1.6,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/gpt-4o": {
+      "context_length": 128000,
+      "input_price_per_million": 2.5,
+      "model_id": "gpt-4o",
+      "name": "GPT-4o",
+      "output_price_per_million": 10,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/gpt-4o-2024-08-06": {
+      "context_length": 128000,
+      "input_price_per_million": 2.5,
+      "model_id": "gpt-4o-2024-08-06",
+      "name": "GPT-4o (2024-08-06)",
+      "output_price_per_million": 10,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/gpt-4o-2024-11-20": {
+      "context_length": 128000,
+      "input_price_per_million": 2.5,
+      "model_id": "gpt-4o-2024-11-20",
+      "name": "GPT-4o (2024-11-20)",
+      "output_price_per_million": 10,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/gpt-4o-mini": {
+      "context_length": 128000,
+      "input_price_per_million": 0.15,
+      "model_id": "gpt-4o-mini",
+      "name": "GPT-4o mini",
+      "output_price_per_million": 0.6,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/gpt-5.1": {
+      "context_length": 400000,
+      "input_price_per_million": 1.25,
+      "model_id": "gpt-5.1",
+      "name": "GPT-5.1",
+      "output_price_per_million": 10,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/gpt-5.2": {
+      "context_length": 400000,
+      "input_price_per_million": 1.75,
+      "model_id": "gpt-5.2",
+      "name": "GPT-5.2",
+      "output_price_per_million": 14,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-5.2-pro": {
+      "context_length": 400000,
+      "input_price_per_million": 21,
+      "model_id": "gpt-5.2-pro",
+      "name": "GPT-5.2 Pro",
+      "output_price_per_million": 168,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-5.3-codex": {
+      "context_length": 400000,
+      "input_price_per_million": 1.75,
+      "model_id": "gpt-5.3-codex",
+      "name": "GPT-5.3 Codex",
+      "output_price_per_million": 14,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/gpt-5.4": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.5,
+      "model_id": "gpt-5.4",
+      "name": "GPT-5.4",
+      "output_price_per_million": 15,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-5.4-mini": {
+      "context_length": 400000,
+      "input_price_per_million": 0.75,
+      "model_id": "gpt-5.4-mini",
+      "name": "GPT-5.4 mini",
+      "output_price_per_million": 4.5,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-5.4-nano": {
+      "context_length": 400000,
+      "input_price_per_million": 0.2,
+      "model_id": "gpt-5.4-nano",
+      "name": "GPT-5.4 nano",
+      "output_price_per_million": 1.25,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/gpt-5.4-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 30,
+      "model_id": "gpt-5.4-pro",
+      "name": "GPT-5.4 Pro",
+      "output_price_per_million": 180,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-5.5": {
+      "context_length": 1050000,
+      "input_price_per_million": 5,
+      "model_id": "gpt-5.5",
+      "name": "GPT-5.5",
+      "output_price_per_million": 30,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-5.5-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 30,
+      "model_id": "gpt-5.5-pro",
+      "name": "GPT-5.5 Pro",
+      "output_price_per_million": 180,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-5.6": {
+      "context_length": 1050000,
+      "input_price_per_million": 5,
+      "model_id": "gpt-5.6",
+      "name": "GPT-5.6",
+      "output_price_per_million": 30,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-5.6-luna": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.2,
+      "model_id": "gpt-5.6-luna",
+      "name": "GPT-5.6 Luna",
+      "output_price_per_million": 1.2,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-5.6-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 5,
+      "model_id": "gpt-5.6-sol",
+      "name": "GPT-5.6 Sol",
+      "output_price_per_million": 30,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-5.6-terra": {
+      "context_length": 1050000,
+      "input_price_per_million": 2,
+      "model_id": "gpt-5.6-terra",
+      "name": "GPT-5.6 Terra",
+      "output_price_per_million": 12,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6-astra": {
+      "context_length": 1050000,
+      "input_price_per_million": 10,
+      "model_id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "output_price_per_million": 50,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6-astra-healthcare": {
+      "context_length": 1050000,
+      "input_price_per_million": 10,
+      "model_id": "gpt-6-astra-healthcare",
+      "name": "GPT-6 Astra Healthcare",
+      "output_price_per_million": 50,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6-luna": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.1,
+      "model_id": "gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "output_price_per_million": 0.5,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6-luna-healthcare": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.1,
+      "model_id": "gpt-6-luna-healthcare",
+      "name": "GPT-6 Luna Healthcare",
+      "output_price_per_million": 0.5,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 2,
+      "model_id": "gpt-6-sol",
+      "name": "GPT-6 Sol",
+      "output_price_per_million": 10,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6.1-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 2,
+      "model_id": "gpt-6.1-sol",
+      "name": "GPT-6.1 Sol",
+      "output_price_per_million": 10,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6.1-sol-healthcare": {
+      "context_length": 1050000,
+      "input_price_per_million": 2,
+      "model_id": "gpt-6.1-sol-healthcare",
+      "name": "GPT-6.1 Sol Healthcare",
+      "output_price_per_million": 10,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6.1-terra": {
+      "context_length": 1050000,
+      "input_price_per_million": 1,
+      "model_id": "gpt-6.1-terra",
+      "name": "GPT-6.1 Terra",
+      "output_price_per_million": 5,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6.1-terra-healthcare": {
+      "context_length": 1050000,
+      "input_price_per_million": 1,
+      "model_id": "gpt-6.1-terra-healthcare",
+      "name": "GPT-6.1 Terra Healthcare",
+      "output_price_per_million": 5,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6.2-astra": {
+      "context_length": 1050000,
+      "input_price_per_million": 8,
+      "model_id": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "output_price_per_million": 40,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6.2-astra-healthcare": {
+      "context_length": 1050000,
+      "input_price_per_million": 8,
+      "model_id": "gpt-6.2-astra-healthcare",
+      "name": "GPT-6.2 Astra Healthcare",
+      "output_price_per_million": 40,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6.2-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 2,
+      "model_id": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "output_price_per_million": 10,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6.2-sol-healthcare": {
+      "context_length": 1050000,
+      "input_price_per_million": 2,
+      "model_id": "gpt-6.2-sol-healthcare",
+      "name": "GPT-6.2 Sol Healthcare",
+      "output_price_per_million": 10,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6.3-astra": {
+      "context_length": 1050000,
+      "input_price_per_million": 8,
+      "model_id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "output_price_per_million": 40,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-6.3-astra-healthcare": {
+      "context_length": 1050000,
+      "input_price_per_million": 8,
+      "model_id": "gpt-6.3-astra-healthcare",
+      "name": "GPT-6.3 Astra Healthcare",
+      "output_price_per_million": 40,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/gpt-daybreak-blue-latest": {
+      "context_length": 1050000,
+      "input_price_per_million": 5,
+      "model_id": "gpt-daybreak-blue-latest",
+      "name": "Daybreak Blue",
+      "output_price_per_million": 30,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/gpt-daybreak-red-latest": {
+      "context_length": 400000,
+      "input_price_per_million": 12.5,
+      "model_id": "gpt-daybreak-red-latest",
+      "name": "Daybreak Red",
+      "output_price_per_million": 75,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/gpt-image-2": {
+      "context_length": 0,
+      "input_price_per_million": null,
+      "model_id": "gpt-image-2",
+      "name": "gpt-image-2",
+      "output_price_per_million": null,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "deprecated"
+    },
+    "openai/text-embedding-3-large": {
+      "context_length": 8191,
+      "input_price_per_million": 0.13,
+      "model_id": "text-embedding-3-large",
+      "name": "text-embedding-3-large",
+      "output_price_per_million": 0,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/text-embedding-3-small": {
+      "context_length": 8191,
+      "input_price_per_million": 0.02,
+      "model_id": "text-embedding-3-small",
+      "name": "text-embedding-3-small",
+      "output_price_per_million": 0,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "openai/text-embedding-ada-002": {
+      "context_length": 8192,
+      "input_price_per_million": 0.1,
+      "model_id": "text-embedding-ada-002",
+      "name": "text-embedding-ada-002",
+      "output_price_per_million": 0,
+      "provider": "openai",
+      "source_url": "https://models.dev/#openai",
+      "status": "active"
+    },
+    "opencode/amazon-ergo-1.0": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.1,
+      "model_id": "amazon-ergo-1.0",
+      "name": "Amazon Ergo 1.0",
+      "output_price_per_million": 3.3,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/beam-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "beam-free",
+      "name": "Beam Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/big-pickle": {
+      "context_length": 200000,
+      "input_price_per_million": 0,
+      "model_id": "big-pickle",
+      "name": "Big Pickle",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/cat-jam-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "cat-jam-free",
+      "name": "Cat Jam Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/claude-3-5-haiku": {
+      "context_length": 200000,
+      "input_price_per_million": 0.8,
+      "model_id": "claude-3-5-haiku",
+      "name": "Claude Haiku 3.5",
+      "output_price_per_million": 4,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/claude-fable-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 10,
+      "model_id": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "output_price_per_million": 50,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-fable-5-1": {
+      "context_length": 1000000,
+      "input_price_per_million": 10,
+      "model_id": "claude-fable-5-1",
+      "name": "Claude Fable 5.1",
+      "output_price_per_million": 50,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-fable-5-2": {
+      "context_length": 1000000,
+      "input_price_per_million": 8,
+      "model_id": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "output_price_per_million": 40,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-haiku-4-5": {
+      "context_length": 200000,
+      "input_price_per_million": 1,
+      "model_id": "claude-haiku-4-5",
+      "name": "Claude Haiku 4.5",
+      "output_price_per_million": 5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-haiku-5-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.1,
+      "model_id": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5",
+      "output_price_per_million": 0.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-opus-4-1": {
+      "context_length": 200000,
+      "input_price_per_million": 15,
+      "model_id": "claude-opus-4-1",
+      "name": "Claude Opus 4.1",
+      "output_price_per_million": 75,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/claude-opus-4-5": {
+      "context_length": 200000,
+      "input_price_per_million": 5,
+      "model_id": "claude-opus-4-5",
+      "name": "Claude Opus 4.5",
+      "output_price_per_million": 25,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-opus-4-6": {
+      "context_length": 1000000,
+      "input_price_per_million": 5,
+      "model_id": "claude-opus-4-6",
+      "name": "Claude Opus 4.6",
+      "output_price_per_million": 25,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-opus-4-7": {
+      "context_length": 1000000,
+      "input_price_per_million": 5,
+      "model_id": "claude-opus-4-7",
+      "name": "Claude Opus 4.7",
+      "output_price_per_million": 25,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-opus-4-8": {
+      "context_length": 1000000,
+      "input_price_per_million": 5,
+      "model_id": "claude-opus-4-8",
+      "name": "Claude Opus 4.8",
+      "output_price_per_million": 25,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-opus-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 5,
+      "model_id": "claude-opus-5",
+      "name": "Claude Opus 5",
+      "output_price_per_million": 25,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-opus-5-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 4,
+      "model_id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "output_price_per_million": 20,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-opus-5-6": {
+      "context_length": 1000000,
+      "input_price_per_million": 4,
+      "model_id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "output_price_per_million": 20,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-sonnet-4": {
+      "context_length": 1000000,
+      "input_price_per_million": 3,
+      "model_id": "claude-sonnet-4",
+      "name": "Claude Sonnet 4",
+      "output_price_per_million": 15,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/claude-sonnet-4-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 3,
+      "model_id": "claude-sonnet-4-5",
+      "name": "Claude Sonnet 4.5",
+      "output_price_per_million": 15,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/claude-sonnet-4-6": {
+      "context_length": 1000000,
+      "input_price_per_million": 3,
+      "model_id": "claude-sonnet-4-6",
+      "name": "Claude Sonnet 4.6",
+      "output_price_per_million": 15,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-sonnet-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 2,
+      "model_id": "claude-sonnet-5",
+      "name": "Claude Sonnet 5",
+      "output_price_per_million": 10,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-sonnet-5-5": {
+      "context_length": 1000000,
+      "input_price_per_million": 2,
+      "model_id": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "output_price_per_million": 10,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/claude-sonnet-5-6": {
+      "context_length": 1000000,
+      "input_price_per_million": 2,
+      "model_id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "output_price_per_million": 10,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/crouton-alpha-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "crouton-alpha-free",
+      "name": "Crouton Alpha Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/deepseek-v4-flash": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.14,
+      "model_id": "deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash",
+      "output_price_per_million": 0.28,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/deepseek-v4-flash-free": {
+      "context_length": 200000,
+      "input_price_per_million": 0,
+      "model_id": "deepseek-v4-flash-free",
+      "name": "DeepSeek V4 Flash Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/deepseek-v4-flash-vision-exp": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.14,
+      "model_id": "deepseek-v4-flash-vision-exp",
+      "name": "DeepSeek V4 Flash Vision Exp",
+      "output_price_per_million": 0.28,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/deepseek-v4-pro": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.74,
+      "model_id": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "output_price_per_million": 3.48,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/deepseek-v4.1-flash": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.12,
+      "model_id": "deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "output_price_per_million": 0.48,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/deepseek-v4.1-flash-fast": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.6,
+      "model_id": "deepseek-v4.1-flash-fast",
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "output_price_per_million": 2.4,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/deepseek-v4.1-flash-free": {
+      "context_length": 200000,
+      "input_price_per_million": 0,
+      "model_id": "deepseek-v4.1-flash-free",
+      "name": "DeepSeek V4.1 Flash 1214 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/deepseek-v4.1-flash-ultra-fast": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.2,
+      "model_id": "deepseek-v4.1-flash-ultra-fast",
+      "name": "DeepSeek V4.1 Flash 1214 Ultra Fast",
+      "output_price_per_million": 4.8,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/exo-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "exo-free",
+      "name": "Exo Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/fledge-alpha-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "fledge-alpha-free",
+      "name": "Fledge Alpha Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/flint-40b-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "flint-40b-free",
+      "name": "Flint 40B Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/flint-v1.1-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "flint-v1.1-free",
+      "name": "Flint 1.1 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gemini-3-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.5,
+      "model_id": "gemini-3-flash",
+      "name": "Gemini 3 Flash",
+      "output_price_per_million": 3,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/gemini-3-pro": {
+      "context_length": 1048576,
+      "input_price_per_million": 2,
+      "model_id": "gemini-3-pro",
+      "name": "Gemini 3 Pro",
+      "output_price_per_million": 12,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/gemini-3.1-pro": {
+      "context_length": 1048576,
+      "input_price_per_million": 2,
+      "model_id": "gemini-3.1-pro",
+      "name": "Gemini 3.1 Pro Preview",
+      "output_price_per_million": 12,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/gemini-3.5-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "gemini-3.5-flash",
+      "name": "Gemini 3.5 Flash",
+      "output_price_per_million": 9,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gemini-3.5-flash-lite": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.3,
+      "model_id": "gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash Lite",
+      "output_price_per_million": 2.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gemini-3.6-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.75,
+      "model_id": "gemini-3.6-flash",
+      "name": "Gemini 3.6 Flash",
+      "output_price_per_million": 3.75,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gemini-3.7-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.75,
+      "model_id": "gemini-3.7-flash",
+      "name": "Gemini 3.7 Flash",
+      "output_price_per_million": 3.75,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gemini-3.8-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.75,
+      "model_id": "gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "output_price_per_million": 3.75,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gemini-4-argon": {
+      "context_length": 1048576,
+      "input_price_per_million": 4,
+      "model_id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "output_price_per_million": 20,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gemini-4-carbon": {
+      "context_length": 1048576,
+      "input_price_per_million": 4,
+      "model_id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "output_price_per_million": 20,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gemini-4-hydrogen": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "output_price_per_million": 7.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gemini-4-neon": {
+      "context_length": 1048576,
+      "input_price_per_million": 3,
+      "model_id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "output_price_per_million": 15,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gemini-helium": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.5,
+      "model_id": "gemini-helium",
+      "name": "Gemini Helium",
+      "output_price_per_million": 7.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/glm-4.6": {
+      "context_length": 202752,
+      "input_price_per_million": 0.6,
+      "model_id": "glm-4.6",
+      "name": "GLM-4.6",
+      "output_price_per_million": 2.2,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/glm-4.7": {
+      "context_length": 202752,
+      "input_price_per_million": 0.6,
+      "model_id": "glm-4.7",
+      "name": "GLM-4.7",
+      "output_price_per_million": 2.2,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/glm-4.7-free": {
+      "context_length": 202752,
+      "input_price_per_million": 0,
+      "model_id": "glm-4.7-free",
+      "name": "GLM-4.7 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/glm-5": {
+      "context_length": 202752,
+      "input_price_per_million": 1,
+      "model_id": "glm-5",
+      "name": "GLM-5",
+      "output_price_per_million": 3.2,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/glm-5-free": {
+      "context_length": 202752,
+      "input_price_per_million": 0,
+      "model_id": "glm-5-free",
+      "name": "GLM-5 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/glm-5.1": {
+      "context_length": 204800,
+      "input_price_per_million": 1.4,
+      "model_id": "glm-5.1",
+      "name": "GLM-5.1",
+      "output_price_per_million": 4.4,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/glm-5.2": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.4,
+      "model_id": "glm-5.2",
+      "name": "GLM-5.2",
+      "output_price_per_million": 4.4,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/glm-5.3": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.56,
+      "model_id": "glm-5.3",
+      "name": "GLM-5.3",
+      "output_price_per_million": 1.76,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/glm-5.3-fast": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.8,
+      "model_id": "glm-5.3-fast",
+      "name": "GLM-5.3 Fast",
+      "output_price_per_million": 8.8,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/glm-5.3-flash": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.15,
+      "model_id": "glm-5.3-flash",
+      "name": "GLM-5.3-Flash",
+      "output_price_per_million": 0.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/glm-5.3-flash-free": {
+      "context_length": 200000,
+      "input_price_per_million": 0,
+      "model_id": "glm-5.3-flash-free",
+      "name": "GLM-5.3-Flash Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/gpt-5": {
+      "context_length": 400000,
+      "input_price_per_million": 1.07,
+      "model_id": "gpt-5",
+      "name": "GPT-5",
+      "output_price_per_million": 8.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5-codex": {
+      "context_length": 400000,
+      "input_price_per_million": 1.07,
+      "model_id": "gpt-5-codex",
+      "name": "GPT-5 Codex",
+      "output_price_per_million": 8.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5-nano": {
+      "context_length": 400000,
+      "input_price_per_million": 0.05,
+      "model_id": "gpt-5-nano",
+      "name": "GPT-5 Nano",
+      "output_price_per_million": 0.4,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.1": {
+      "context_length": 400000,
+      "input_price_per_million": 1.07,
+      "model_id": "gpt-5.1",
+      "name": "GPT-5.1",
+      "output_price_per_million": 8.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.1-codex": {
+      "context_length": 400000,
+      "input_price_per_million": 1.07,
+      "model_id": "gpt-5.1-codex",
+      "name": "GPT-5.1 Codex",
+      "output_price_per_million": 8.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.1-codex-max": {
+      "context_length": 400000,
+      "input_price_per_million": 1.25,
+      "model_id": "gpt-5.1-codex-max",
+      "name": "GPT-5.1 Codex Max",
+      "output_price_per_million": 10,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.1-codex-mini": {
+      "context_length": 400000,
+      "input_price_per_million": 0.25,
+      "model_id": "gpt-5.1-codex-mini",
+      "name": "GPT-5.1 Codex Mini",
+      "output_price_per_million": 2,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.2": {
+      "context_length": 400000,
+      "input_price_per_million": 1.75,
+      "model_id": "gpt-5.2",
+      "name": "GPT-5.2",
+      "output_price_per_million": 14,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.2-codex": {
+      "context_length": 400000,
+      "input_price_per_million": 1.75,
+      "model_id": "gpt-5.2-codex",
+      "name": "GPT-5.2 Codex",
+      "output_price_per_million": 14,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.3-codex": {
+      "context_length": 400000,
+      "input_price_per_million": 1.75,
+      "model_id": "gpt-5.3-codex",
+      "name": "GPT-5.3 Codex",
+      "output_price_per_million": 14,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.3-codex-spark": {
+      "context_length": 128000,
+      "input_price_per_million": 1.75,
+      "model_id": "gpt-5.3-codex-spark",
+      "name": "GPT-5.3 Codex Spark",
+      "output_price_per_million": 14,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.4": {
+      "context_length": 1050000,
+      "input_price_per_million": 2.5,
+      "model_id": "gpt-5.4",
+      "name": "GPT-5.4",
+      "output_price_per_million": 15,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.4-mini": {
+      "context_length": 400000,
+      "input_price_per_million": 0.75,
+      "model_id": "gpt-5.4-mini",
+      "name": "GPT-5.4 Mini",
+      "output_price_per_million": 4.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.4-nano": {
+      "context_length": 400000,
+      "input_price_per_million": 0.2,
+      "model_id": "gpt-5.4-nano",
+      "name": "GPT-5.4 Nano",
+      "output_price_per_million": 1.25,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.4-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 30,
+      "model_id": "gpt-5.4-pro",
+      "name": "GPT-5.4 Pro",
+      "output_price_per_million": 180,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.5": {
+      "context_length": 1050000,
+      "input_price_per_million": 5,
+      "model_id": "gpt-5.5",
+      "name": "GPT-5.5",
+      "output_price_per_million": 30,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.5-pro": {
+      "context_length": 1050000,
+      "input_price_per_million": 30,
+      "model_id": "gpt-5.5-pro",
+      "name": "GPT-5.5 Pro",
+      "output_price_per_million": 180,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.6-luna": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.2,
+      "model_id": "gpt-5.6-luna",
+      "name": "GPT-5.6 Luna",
+      "output_price_per_million": 1.2,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.6-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 4,
+      "model_id": "gpt-5.6-sol",
+      "name": "GPT-5.6 Sol",
+      "output_price_per_million": 20,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-5.6-terra": {
+      "context_length": 1050000,
+      "input_price_per_million": 2,
+      "model_id": "gpt-5.6-terra",
+      "name": "GPT-5.6 Terra",
+      "output_price_per_million": 12,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-6-astra": {
+      "context_length": 1050000,
+      "input_price_per_million": 10,
+      "model_id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "output_price_per_million": 50,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-6-luna": {
+      "context_length": 1050000,
+      "input_price_per_million": 0.1,
+      "model_id": "gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "output_price_per_million": 0.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-6-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 2,
+      "model_id": "gpt-6-sol",
+      "name": "GPT-6 Sol",
+      "output_price_per_million": 10,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-6.1-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 2,
+      "model_id": "gpt-6.1-sol",
+      "name": "GPT-6.1 Sol",
+      "output_price_per_million": 10,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-6.2-astra": {
+      "context_length": 1050000,
+      "input_price_per_million": 8,
+      "model_id": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "output_price_per_million": 40,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-6.2-sol": {
+      "context_length": 1050000,
+      "input_price_per_million": 2,
+      "model_id": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "output_price_per_million": 10,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/gpt-6.3-astra": {
+      "context_length": 1050000,
+      "input_price_per_million": 8,
+      "model_id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "output_price_per_million": 40,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/grok-4.5": {
+      "context_length": 500000,
+      "input_price_per_million": 2,
+      "model_id": "grok-4.5",
+      "name": "Grok 4.5",
+      "output_price_per_million": 6,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/grok-4.6": {
+      "context_length": 500000,
+      "input_price_per_million": 2,
+      "model_id": "grok-4.6",
+      "name": "Grok 4.6",
+      "output_price_per_million": 6,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/grok-4.7": {
+      "context_length": 500000,
+      "input_price_per_million": 2,
+      "model_id": "grok-4.7",
+      "name": "Grok 4.7",
+      "output_price_per_million": 6,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/grok-build-0.1": {
+      "context_length": 256000,
+      "input_price_per_million": 1,
+      "model_id": "grok-build-0.1",
+      "name": "Grok Build 0.1",
+      "output_price_per_million": 2,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/grok-code": {
+      "context_length": 256000,
+      "input_price_per_million": 0,
+      "model_id": "grok-code",
+      "name": "Grok Code Fast 1",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/hy3-free": {
+      "context_length": 190000,
+      "input_price_per_million": 0,
+      "model_id": "hy3-free",
+      "name": "Hy3 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/hy3-preview-free": {
+      "context_length": 256000,
+      "input_price_per_million": 0,
+      "model_id": "hy3-preview-free",
+      "name": "Hy3 preview Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/hy4": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.834,
+      "model_id": "hy4",
+      "name": "Hy4",
+      "output_price_per_million": 2.501,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/hy4-flash-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "hy4-flash-free",
+      "name": "Hy4 flash Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/iceman-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "iceman-free",
+      "name": "Iceman Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/inkling-2-small-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "inkling-2-small-free",
+      "name": "Inkling 2 Small Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/kimi-k2": {
+      "context_length": 262144,
+      "input_price_per_million": 0.4,
+      "model_id": "kimi-k2",
+      "name": "Kimi K2",
+      "output_price_per_million": 2.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/kimi-k2-thinking": {
+      "context_length": 262144,
+      "input_price_per_million": 0.4,
+      "model_id": "kimi-k2-thinking",
+      "name": "Kimi K2 Thinking",
+      "output_price_per_million": 2.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/kimi-k2.5": {
+      "context_length": 262144,
+      "input_price_per_million": 0.6,
+      "model_id": "kimi-k2.5",
+      "name": "Kimi K2.5",
+      "output_price_per_million": 3,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/kimi-k2.5-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "kimi-k2.5-free",
+      "name": "Kimi K2.5 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/kimi-k2.6": {
+      "context_length": 262144,
+      "input_price_per_million": 0.95,
+      "model_id": "kimi-k2.6",
+      "name": "Kimi K2.6",
+      "output_price_per_million": 4,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/kimi-k3": {
+      "context_length": 1048576,
+      "input_price_per_million": 3,
+      "model_id": "kimi-k3",
+      "name": "Kimi K3",
+      "output_price_per_million": 15,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/kimi-k3.1-pro": {
+      "context_length": 1048576,
+      "input_price_per_million": 2,
+      "model_id": "kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "output_price_per_million": 10,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/kimi-k3.1-pro-fast": {
+      "context_length": 1048576,
+      "input_price_per_million": 4,
+      "model_id": "kimi-k3.1-pro-fast",
+      "name": "Kimi K3.1 Pro Fast",
+      "output_price_per_million": 20,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/laguna-s-2.1-free": {
+      "context_length": 256000,
+      "input_price_per_million": 0,
+      "model_id": "laguna-s-2.1-free",
+      "name": "Laguna S 2.1 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/ling-2.6-flash-free": {
+      "context_length": 262100,
+      "input_price_per_million": 0,
+      "model_id": "ling-2.6-flash-free",
+      "name": "Ling 2.6 Flash Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/ling-3.0-flash-fin-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "ling-3.0-flash-fin-free",
+      "name": "Ling 3.0 Flash Fin Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/ling-3.0-flash-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "ling-3.0-flash-free",
+      "name": "Ling-3.0-flash Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/ling-3.0-tiny-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "ling-3.0-tiny-free",
+      "name": "Ling-3.0-tiny Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/ling-3.1-flash-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "ling-3.1-flash-free",
+      "name": "Ling 3.1 Flash Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/ll-alpha-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "ll-alpha-free",
+      "name": "LL Alpha Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/longcat-2.0-free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0,
+      "model_id": "longcat-2.0-free",
+      "name": "LongCat-2.0 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/longcat-2.5-free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0,
+      "model_id": "longcat-2.5-free",
+      "name": "LongCat 2.5 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/longcat-2.5-preview-free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0,
+      "model_id": "longcat-2.5-preview-free",
+      "name": "LongCat 2.5 Preview Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/mimo-v2-flash-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "mimo-v2-flash-free",
+      "name": "MiMo V2 Flash Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/mimo-v2-omni-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "mimo-v2-omni-free",
+      "name": "MiMo V2 Omni Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/mimo-v2-pro-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "mimo-v2-pro-free",
+      "name": "MiMo V2 Pro Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/mimo-v2.5-free": {
+      "context_length": 200000,
+      "input_price_per_million": 0,
+      "model_id": "mimo-v2.5-free",
+      "name": "MiMo V2.5 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/mimo-v2.6-flash-free": {
+      "context_length": 200000,
+      "input_price_per_million": 0,
+      "model_id": "mimo-v2.6-flash-free",
+      "name": "MiMo-V2.6-Flash Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/minimax-m2.1": {
+      "context_length": 204800,
+      "input_price_per_million": 0.3,
+      "model_id": "minimax-m2.1",
+      "name": "MiniMax-M2.1",
+      "output_price_per_million": 1.2,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/minimax-m2.1-free": {
+      "context_length": 204800,
+      "input_price_per_million": 0,
+      "model_id": "minimax-m2.1-free",
+      "name": "MiniMax-M2.1 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/minimax-m2.5": {
+      "context_length": 204800,
+      "input_price_per_million": 0.3,
+      "model_id": "minimax-m2.5",
+      "name": "MiniMax-M2.5",
+      "output_price_per_million": 1.2,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/minimax-m2.5-free": {
+      "context_length": 204800,
+      "input_price_per_million": 0,
+      "model_id": "minimax-m2.5-free",
+      "name": "MiniMax-M2.5 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/minimax-m2.7": {
+      "context_length": 204800,
+      "input_price_per_million": 0.3,
+      "model_id": "minimax-m2.7",
+      "name": "MiniMax-M2.7",
+      "output_price_per_million": 1.2,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/minimax-m3": {
+      "context_length": 512000,
+      "input_price_per_million": 0.3,
+      "model_id": "minimax-m3",
+      "name": "MiniMax-M3",
+      "output_price_per_million": 1.2,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/minimax-m3-free": {
+      "context_length": 200000,
+      "input_price_per_million": 0,
+      "model_id": "minimax-m3-free",
+      "name": "MiniMax-M3 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/minimax-m3.1-flash": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.15,
+      "model_id": "minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "output_price_per_million": 0.6,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/minimax-m3.1-flash-free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0,
+      "model_id": "minimax-m3.1-flash-free",
+      "name": "MiniMax M3.1 Flash Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/mistral-large-4": {
+      "context_length": 524288,
+      "input_price_per_million": 0.68,
+      "model_id": "mistral-large-4",
+      "name": "Mistral Large 4",
+      "output_price_per_million": 2.09,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/muse-ember-1.0": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.1,
+      "model_id": "muse-ember-1.0",
+      "name": "Muse Ember 1.0",
+      "output_price_per_million": 0.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/muse-ember-1.1": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.07,
+      "model_id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "output_price_per_million": 0.35,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/muse-ember-1.1-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/muse-spark-1.2": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.25,
+      "model_id": "muse-spark-1.2",
+      "name": "Muse Spark 1.2",
+      "output_price_per_million": 4.25,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/muse-spark-1.2-contributor-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "muse-spark-1.2-contributor-free",
+      "name": "Muse Spark 1.2 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/muse-spark-1.3": {
+      "context_length": 1048576,
+      "input_price_per_million": 1.25,
+      "model_id": "muse-spark-1.3",
+      "name": "Muse Spark 1.3",
+      "output_price_per_million": 4.25,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/muse-spark-1.3-contributor-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "muse-spark-1.3-contributor-free",
+      "name": "Muse Spark 1.3 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/muse-wonder-1.0": {
+      "context_length": 1048576,
+      "input_price_per_million": 4,
+      "model_id": "muse-wonder-1.0",
+      "name": "Muse Wonder",
+      "output_price_per_million": 20,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/nemotron-3-super-free": {
+      "context_length": 204800,
+      "input_price_per_million": 0,
+      "model_id": "nemotron-3-super-free",
+      "name": "Nemotron 3 Super Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/nemotron-3-ultra-free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0,
+      "model_id": "nemotron-3-ultra-free",
+      "name": "Nemotron 3 Ultra Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/nemotron-3.5-lightning-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "nemotron-3.5-lightning-free",
+      "name": "Nemotron 3.5 Lightning Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/nemotron-3.5-super-vl": {
+      "context_length": 262144,
+      "input_price_per_million": 0.15,
+      "model_id": "nemotron-3.5-super-vl",
+      "name": "Nemotron 3.5 Super VL",
+      "output_price_per_million": 0.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/nemotron-3.5-super-vl-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "nemotron-3.5-super-vl-free",
+      "name": "Nemotron 3.5 Super VL Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/north-mini-code-free": {
+      "context_length": 256000,
+      "input_price_per_million": 0,
+      "model_id": "north-mini-code-free",
+      "name": "North Mini Code Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/pulse-alpha-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "pulse-alpha-free",
+      "name": "Pulse Alpha Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/qwen3-coder": {
+      "context_length": 262144,
+      "input_price_per_million": 0.45,
+      "model_id": "qwen3-coder",
+      "name": "Qwen3 Coder",
+      "output_price_per_million": 1.8,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/qwen3.5-plus": {
+      "context_length": 262144,
+      "input_price_per_million": 0.2,
+      "model_id": "qwen3.5-plus",
+      "name": "Qwen3.5 Plus",
+      "output_price_per_million": 1.2,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/qwen3.6-plus": {
+      "context_length": 262144,
+      "input_price_per_million": 0.5,
+      "model_id": "qwen3.6-plus",
+      "name": "Qwen3.6 Plus",
+      "output_price_per_million": 3,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/qwen3.6-plus-free": {
+      "context_length": 262144,
+      "input_price_per_million": 0,
+      "model_id": "qwen3.6-plus-free",
+      "name": "Qwen3.6 Plus Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/qwen3.8-flash": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.15,
+      "model_id": "qwen3.8-flash",
+      "name": "Qwen3.8 Flash",
+      "output_price_per_million": 0.47,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/qwen3.8-max": {
+      "context_length": 262144,
+      "input_price_per_million": 2,
+      "model_id": "qwen3.8-max",
+      "name": "Qwen3.8 Max",
+      "output_price_per_million": 6,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/qwen3.8-omni-flash": {
+      "context_length": 1000000,
+      "input_price_per_million": 0.113,
+      "model_id": "qwen3.8-omni-flash",
+      "name": "Qwen3.8 Omni Flash",
+      "output_price_per_million": 0.382,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
+    "opencode/qwen4-max-free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0,
+      "model_id": "qwen4-max-free",
+      "name": "Qwen4 Max Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/ring-2.6-1t-free": {
+      "context_length": 262000,
+      "input_price_per_million": 0,
+      "model_id": "ring-2.6-1t-free",
+      "name": "Ring 2.6 1T Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/seaglass-alpha-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "seaglass-alpha-free",
+      "name": "Seaglass Alpha Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/space-bunny-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "space-bunny-free",
+      "name": "Space Bunny Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/step-5-preview-free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0,
+      "model_id": "step-5-preview-free",
+      "name": "Step 5 Preview Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/subq-savant-1.4-free": {
+      "context_length": 4194304,
+      "input_price_per_million": 0,
+      "model_id": "subq-savant-1.4-free",
+      "name": "SubQ Savant 1.4 Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "beta"
+    },
+    "opencode/tidepool-alpha-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "tidepool-alpha-free",
+      "name": "Tidepool Alpha Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/tinsel-alpha-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "tinsel-alpha-free",
+      "name": "Tinsel Alpha Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/trinity-large-preview-free": {
+      "context_length": 131072,
+      "input_price_per_million": 0,
+      "model_id": "trinity-large-preview-free",
+      "name": "Trinity Large Preview",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    },
+    "opencode/x-preview-f-free": {
+      "context_length": 1000000,
+      "input_price_per_million": 0,
+      "model_id": "x-preview-f-free",
+      "name": "Ox Alpha Free (Unlimited)",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "deprecated"
+    }
+  }
+}
