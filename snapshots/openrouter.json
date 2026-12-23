@@ -72,10 +72,10 @@
     },
     "amazon/amazon/ergo-1.0:batch": {
       "context_length": 1048576,
-      "input_price_per_million": 0.4,
+      "input_price_per_million": 0.448,
       "model_id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
-      "output_price_per_million": 1.25,
+      "output_price_per_million": 1.357,
       "provider": "amazon",
       "source_url": "https://openrouter.ai/amazon/ergo-1.0:batch",
       "status": "active"
@@ -400,6 +400,16 @@
       "source_url": "https://openrouter.ai/anthropic/claude-opus-5.6",
       "status": "active"
     },
+    "anthropic/anthropic/claude-opus-5.6:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 2.0,
+      "model_id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "output_price_per_million": 10.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-5.6:batch",
+      "status": "active"
+    },
     "anthropic/anthropic/claude-opus-5:batch": {
       "context_length": 1000000,
       "input_price_per_million": 2.5,
@@ -478,6 +488,16 @@
       "output_price_per_million": 10.0,
       "provider": "anthropic",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+      "status": "active"
+    },
+    "anthropic/anthropic/claude-sonnet-5.6:batch": {
+      "context_length": 1000000,
+      "input_price_per_million": 1.0,
+      "model_id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "output_price_per_million": 5.0,
+      "provider": "anthropic",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch",
       "status": "active"
     },
     "anthropic/anthropic/claude-sonnet-5:batch": {
@@ -792,10 +812,10 @@
     },
     "deepseek/deepseek/deepseek-v4.1-flash-1214:batch": {
       "context_length": 1048576,
-      "input_price_per_million": 0.045,
+      "input_price_per_million": 0.039,
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "output_price_per_million": 0.171,
+      "output_price_per_million": 0.149,
       "provider": "deepseek",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
       "status": "active"
@@ -1240,6 +1260,16 @@
       "source_url": "https://openrouter.ai/google/gemini-nano-banana-3",
       "status": "active"
     },
+    "google/google/gemini-nano-banana-3:batch": {
+      "context_length": 131072,
+      "input_price_per_million": 0.75,
+      "model_id": "google/gemini-nano-banana-3:batch",
+      "name": "Google: Nano Banana 3 (batch)",
+      "output_price_per_million": 3.75,
+      "provider": "google",
+      "source_url": "https://openrouter.ai/google/gemini-nano-banana-3:batch",
+      "status": "active"
+    },
     "google/google/gemini-omni-1.1-flash": {
       "context_length": 131072,
       "input_price_per_million": 1.5,
@@ -1302,10 +1332,10 @@
     },
     "google/google/gemma-4-26b-a4b-it": {
       "context_length": 262144,
-      "input_price_per_million": 0.075,
+      "input_price_per_million": 0.06375,
       "model_id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
-      "output_price_per_million": 0.225,
+      "output_price_per_million": 0.19125,
       "provider": "google",
       "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "status": "active"
@@ -1408,16 +1438,6 @@
       "output_price_per_million": 0.15,
       "provider": "ibm-granite",
       "source_url": "https://openrouter.ai/ibm-granite/granite-4.2-8b",
-      "status": "active"
-    },
-    "inclusionai/inclusionai/ling-3.0-flash": {
-      "context_length": 262144,
-      "input_price_per_million": 0.021,
-      "model_id": "inclusionai/ling-3.0-flash",
-      "name": "inclusionAI: Ling 3.0 Flash",
-      "output_price_per_million": 0.063,
-      "provider": "inclusionai",
-      "source_url": "https://openrouter.ai/inclusionai/ling-3.0-flash",
       "status": "active"
     },
     "inclusionai/inclusionai/ling-3.1-flash": {
@@ -2120,26 +2140,6 @@
       "source_url": "https://openrouter.ai/nex-agi/nex-ic",
       "status": "active"
     },
-    "nousresearch/nousresearch/hermes-4-405b": {
-      "context_length": 131072,
-      "input_price_per_million": 1.0,
-      "model_id": "nousresearch/hermes-4-405b",
-      "name": "Nous: Hermes 4 405B",
-      "output_price_per_million": 3.0,
-      "provider": "nousresearch",
-      "source_url": "https://openrouter.ai/nousresearch/hermes-4-405b",
-      "status": "active"
-    },
-    "nvidia/nvidia/nemotron-3-nano-30b-a3b": {
-      "context_length": 262144,
-      "input_price_per_million": 0.06,
-      "model_id": "nvidia/nemotron-3-nano-30b-a3b",
-      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-      "output_price_per_million": 0.24,
-      "provider": "nvidia",
-      "source_url": "https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b",
-      "status": "active"
-    },
     "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
       "context_length": 256000,
       "input_price_per_million": 0.0,
@@ -2692,10 +2692,10 @@
     },
     "openai/openai/gpt-5.6-sol": {
       "context_length": 1050000,
-      "input_price_per_million": 5.0,
+      "input_price_per_million": 5.5,
       "model_id": "openai/gpt-5.6-sol",
       "name": "OpenAI: GPT-5.6 Sol",
-      "output_price_per_million": 30.0,
+      "output_price_per_million": 33.0,
       "provider": "openai",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-sol",
       "status": "active"
@@ -3240,6 +3240,16 @@
       "source_url": "https://openrouter.ai/particle-ai/particle-1",
       "status": "active"
     },
+    "particle-ai/particle-ai/particle-1:free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.0,
+      "model_id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "output_price_per_million": 0.0,
+      "provider": "particle-ai",
+      "source_url": "https://openrouter.ai/particle-ai/particle-1:free",
+      "status": "active"
+    },
     "perceptron/perceptron/perceptron-mk1": {
       "context_length": 32768,
       "input_price_per_million": 0.15,
@@ -3482,7 +3492,7 @@
     },
     "qwen/qwen/qwen3-next-80b-a3b-instruct": {
       "context_length": 262144,
-      "input_price_per_million": 0.1,
+      "input_price_per_million": 0.09,
       "model_id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
       "output_price_per_million": 1.1,
@@ -3552,10 +3562,10 @@
     },
     "qwen/qwen/qwen3.5-35b-a3b": {
       "context_length": 262144,
-      "input_price_per_million": 0.065,
+      "input_price_per_million": 0.15,
       "model_id": "qwen/qwen3.5-35b-a3b",
       "name": "Qwen: Qwen3.5-35B-A3B",
-      "output_price_per_million": 0.75,
+      "output_price_per_million": 1.0,
       "provider": "qwen",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
       "status": "active"
@@ -3978,16 +3988,6 @@
       "output_price_per_million": 0.0,
       "provider": "scaledown",
       "source_url": "https://openrouter.ai/scaledown/summarize",
-      "status": "active"
-    },
-    "scaledown/scaledown/toolcall-fast:free": {
-      "context_length": 100000,
-      "input_price_per_million": 0.0,
-      "model_id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "output_price_per_million": 0.0,
-      "provider": "scaledown",
-      "source_url": "https://openrouter.ai/scaledown/toolcall-fast:free",
       "status": "active"
     },
     "scaledown/scaledown/toolcall:free": {
@@ -4452,10 +4452,10 @@
     },
     "z-ai/z-ai/glm-5.2": {
       "context_length": 1048576,
-      "input_price_per_million": 0.62,
+      "input_price_per_million": 0.61306,
       "model_id": "z-ai/glm-5.2",
       "name": "Z.ai: GLM 5.2",
-      "output_price_per_million": 2.42,
+      "output_price_per_million": 1.92676,
       "provider": "z-ai",
       "source_url": "https://openrouter.ai/z-ai/glm-5.2",
       "status": "active"

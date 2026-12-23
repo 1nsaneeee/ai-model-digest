@@ -395,7 +395,7 @@
       "input_price_per_million": 1.5,
       "model_id": "gemini-3.5-flash",
       "name": "Gemini 3.5 Flash",
-      "output_price_per_million": 9,
+      "output_price_per_million": 7.5,
       "provider": "google",
       "source_url": "https://models.dev/#google",
       "status": "deprecated"
