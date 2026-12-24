@@ -2598,7 +2598,7 @@
       "output_price_per_million": 0,
       "provider": "opencode",
       "source_url": "https://models.dev/#opencode",
-      "status": "beta"
+      "status": "deprecated"
     },
     "opencode/tidepool-alpha-free": {
       "context_length": 1048576,
