@@ -1964,7 +1964,7 @@
       "context_length": 1048576,
       "input_price_per_million": 0,
       "model_id": "hy4-flash-free",
-      "name": "Hy4 flash Free",
+      "name": "Hy4.1 flash Free",
       "output_price_per_million": 0,
       "provider": "opencode",
       "source_url": "https://models.dev/#opencode",

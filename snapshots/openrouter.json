@@ -745,7 +745,7 @@
       "input_price_per_million": 0.89,
       "model_id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "output_price_per_million": 1.5016,
+      "output_price_per_million": 1.5069,
       "provider": "deepseek",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
       "status": "active"
@@ -802,7 +802,7 @@
     },
     "deepseek/deepseek/deepseek-v4.1-flash-1214": {
       "context_length": 1048576,
-      "input_price_per_million": 0.012,
+      "input_price_per_million": 0.01,
       "model_id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "output_price_per_million": 0.12,
@@ -812,10 +812,10 @@
     },
     "deepseek/deepseek/deepseek-v4.1-flash-1214:batch": {
       "context_length": 1048576,
-      "input_price_per_million": 0.035,
+      "input_price_per_million": 0.025,
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "output_price_per_million": 0.133,
+      "output_price_per_million": 0.15,
       "provider": "deepseek",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
       "status": "active"
@@ -1562,10 +1562,10 @@
     },
     "meta-llama/meta-llama/llama-3.1-8b-instruct": {
       "context_length": 131072,
-      "input_price_per_million": 0.05,
+      "input_price_per_million": 0.02,
       "model_id": "meta-llama/llama-3.1-8b-instruct",
       "name": "Meta: Llama 3.1 8B Instruct",
-      "output_price_per_million": 0.08,
+      "output_price_per_million": 0.04,
       "provider": "meta-llama",
       "source_url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
       "status": "active"
@@ -2082,10 +2082,10 @@
     },
     "moonshotai/moonshotai/kimi-k3:tee": {
       "context_length": 1048576,
-      "input_price_per_million": 1.85,
+      "input_price_per_million": 2.3,
       "model_id": "moonshotai/kimi-k3:tee",
       "name": "MoonshotAI: Kimi K3 (TEE)",
-      "output_price_per_million": 9.5,
+      "output_price_per_million": 12.0,
       "provider": "moonshotai",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k3:tee",
       "status": "active"
@@ -2162,10 +2162,10 @@
     },
     "nvidia/nvidia/nemotron-3-ultra-550b-a55b": {
       "context_length": 262144,
-      "input_price_per_million": 0.25,
+      "input_price_per_million": 0.3,
       "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
       "name": "NVIDIA: Nemotron 3 Ultra",
-      "output_price_per_million": 2.0,
+      "output_price_per_million": 1.2,
       "provider": "nvidia",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
       "status": "active"
@@ -4082,12 +4082,22 @@
     },
     "tencent/tencent/hy4-flash": {
       "context_length": 1048576,
-      "input_price_per_million": 0.07,
+      "input_price_per_million": 0.035,
       "model_id": "tencent/hy4-flash",
       "name": "Tencent: Hy4 flash",
-      "output_price_per_million": 0.281,
+      "output_price_per_million": 0.1405,
       "provider": "tencent",
       "source_url": "https://openrouter.ai/tencent/hy4-flash",
+      "status": "active"
+    },
+    "tencent/tencent/hy4.1-flash": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.035,
+      "model_id": "tencent/hy4.1-flash",
+      "name": "Tencent: Hy4.1 flash",
+      "output_price_per_million": 0.1405,
+      "provider": "tencent",
+      "source_url": "https://openrouter.ai/tencent/hy4.1-flash",
       "status": "active"
     },
     "thedrummer/thedrummer/cydonia-24b-v4.1": {
@@ -4168,16 +4178,6 @@
       "output_price_per_million": 1.0,
       "provider": "thinkingmachines",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-small:tee",
-      "status": "active"
-    },
-    "thinkingmachines/thinkingmachines/inkling-small": {
-      "context_length": 524288,
-      "input_price_per_million": 0.45,
-      "model_id": "thinkingmachines/inkling-small",
-      "name": "Thinking Machines: Inkling Small",
-      "output_price_per_million": 1.2,
-      "provider": "thinkingmachines",
-      "source_url": "https://openrouter.ai/thinkingmachines/inkling-small",
       "status": "active"
     },
     "thinkingmachines/thinkingmachines/inkling-small:batch": {
@@ -4472,10 +4472,10 @@
     },
     "z-ai/z-ai/glm-5.3": {
       "context_length": 1048576,
-      "input_price_per_million": 0.0774,
+      "input_price_per_million": 0.45,
       "model_id": "z-ai/glm-5.3",
       "name": "Z.ai: GLM 5.3",
-      "output_price_per_million": 1.554,
+      "output_price_per_million": 2.0,
       "provider": "z-ai",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3",
       "status": "active"
@@ -4632,7 +4632,7 @@
     },
     "~deepseek/~deepseek/deepseek-flash-latest": {
       "context_length": 1048576,
-      "input_price_per_million": 0.012,
+      "input_price_per_million": 0.01,
       "model_id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "output_price_per_million": 0.12,
@@ -4732,10 +4732,10 @@
     },
     "~moonshotai/~moonshotai/kimi-latest:tee": {
       "context_length": 1048576,
-      "input_price_per_million": 1.85,
+      "input_price_per_million": 2.3,
       "model_id": "~moonshotai/kimi-latest:tee",
       "name": "MoonshotAI: Kimi Latest (TEE)",
-      "output_price_per_million": 9.5,
+      "output_price_per_million": 12.0,
       "provider": "~moonshotai",
       "source_url": "https://openrouter.ai/~moonshotai/kimi-latest:tee",
       "status": "active"
