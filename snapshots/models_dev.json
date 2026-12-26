@@ -2590,6 +2590,16 @@
       "source_url": "https://models.dev/#opencode",
       "status": "deprecated"
     },
+    "opencode/subq-savant-1.4": {
+      "context_length": 4194304,
+      "input_price_per_million": 0.1,
+      "model_id": "subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "output_price_per_million": 0.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "beta"
+    },
     "opencode/subq-savant-1.4-free": {
       "context_length": 4194304,
       "input_price_per_million": 0,
@@ -2599,6 +2609,16 @@
       "provider": "opencode",
       "source_url": "https://models.dev/#opencode",
       "status": "deprecated"
+    },
+    "opencode/subq-savant-1.5": {
+      "context_length": 4194304,
+      "input_price_per_million": 0.1,
+      "model_id": "subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "output_price_per_million": 0.5,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "beta"
     },
     "opencode/tidepool-alpha-free": {
       "context_length": 1048576,
