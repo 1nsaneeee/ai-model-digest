@@ -72,20 +72,20 @@
     },
     "amazon/amazon/ergo-1.0:batch": {
       "context_length": 1048576,
-      "input_price_per_million": 0.485,
+      "input_price_per_million": 0.5,
       "model_id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
-      "output_price_per_million": 1.466,
+      "output_price_per_million": 1.337,
       "provider": "amazon",
       "source_url": "https://openrouter.ai/amazon/ergo-1.0:batch",
       "status": "active"
     },
     "amazon/amazon/ergo-1.0:tee": {
       "context_length": 1048576,
-      "input_price_per_million": 0.85,
+      "input_price_per_million": 1.6,
       "model_id": "amazon/ergo-1.0:tee",
       "name": "Amazon Ergo (TEE)",
-      "output_price_per_million": 2.65,
+      "output_price_per_million": 5.05,
       "provider": "amazon",
       "source_url": "https://openrouter.ai/amazon/ergo-1.0:tee",
       "status": "active"
@@ -702,10 +702,10 @@
     },
     "deepseek/deepseek/deepseek-v3.2:tee": {
       "context_length": 163840,
-      "input_price_per_million": 0.26,
+      "input_price_per_million": 1.42,
       "model_id": "deepseek/deepseek-v3.2:tee",
       "name": "DeepSeek: DeepSeek V3.2 (TEE)",
-      "output_price_per_million": 0.42,
+      "output_price_per_million": 4.7,
       "provider": "deepseek",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v3.2:tee",
       "status": "active"
@@ -782,10 +782,10 @@
     },
     "deepseek/deepseek/deepseek-v4.1-flash-1017": {
       "context_length": 1048576,
-      "input_price_per_million": 0.04,
+      "input_price_per_million": 0.098,
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "output_price_per_million": 0.3,
+      "output_price_per_million": 0.294,
       "provider": "deepseek",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "status": "active"
@@ -822,10 +822,10 @@
     },
     "deepseek/deepseek/deepseek-v4.1-flash-1214:batch": {
       "context_length": 1048576,
-      "input_price_per_million": 0.026,
+      "input_price_per_million": 0.023,
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "output_price_per_million": 0.151,
+      "output_price_per_million": 0.135,
       "provider": "deepseek",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
       "status": "active"
@@ -1372,10 +1372,10 @@
     },
     "google/google/gemma-4-31b-it": {
       "context_length": 262144,
-      "input_price_per_million": 0.069,
+      "input_price_per_million": 0.049,
       "model_id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
-      "output_price_per_million": 0.116,
+      "output_price_per_million": 0.082,
       "provider": "google",
       "source_url": "https://openrouter.ai/google/gemma-4-31b-it",
       "status": "active"
@@ -1392,10 +1392,10 @@
     },
     "google/google/gemma-4-31b-it:tee": {
       "context_length": 262144,
-      "input_price_per_million": 0.096,
+      "input_price_per_million": 0.095,
       "model_id": "google/gemma-4-31b-it:tee",
       "name": "Google: Gemma 4 31B (TEE)",
-      "output_price_per_million": 0.296,
+      "output_price_per_million": 0.29,
       "provider": "google",
       "source_url": "https://openrouter.ai/google/gemma-4-31b-it:tee",
       "status": "active"
@@ -1652,12 +1652,22 @@
     },
     "meta/meta/muse-glimmer-1.5": {
       "context_length": 1048576,
-      "input_price_per_million": 0.3,
+      "input_price_per_million": 0.29,
       "model_id": "meta/muse-glimmer-1.5",
       "name": "Meta: Muse Glimmer 1.5",
       "output_price_per_million": 1.2,
       "provider": "meta",
       "source_url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+      "status": "active"
+    },
+    "meta/meta/muse-glimmer-1.5:tee": {
+      "context_length": 1048576,
+      "input_price_per_million": 0.3,
+      "model_id": "meta/muse-glimmer-1.5:tee",
+      "name": "Meta: Muse Glimmer 1.5 (TEE)",
+      "output_price_per_million": 1.2,
+      "provider": "meta",
+      "source_url": "https://openrouter.ai/meta/muse-glimmer-1.5:tee",
       "status": "active"
     },
     "meta/meta/muse-glimmer-30b": {
@@ -2082,10 +2092,10 @@
     },
     "moonshotai/moonshotai/kimi-k3.1-pro:tee": {
       "context_length": 1048576,
-      "input_price_per_million": 2.0,
+      "input_price_per_million": 2.7,
       "model_id": "moonshotai/kimi-k3.1-pro:tee",
       "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
-      "output_price_per_million": 10.0,
+      "output_price_per_million": 13.5,
       "provider": "moonshotai",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee",
       "status": "active"
@@ -2202,10 +2212,10 @@
     },
     "nvidia/nvidia/nemotron-3.5-lightning": {
       "context_length": 262144,
-      "input_price_per_million": 0.025,
+      "input_price_per_million": 0.05,
       "model_id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "output_price_per_million": 0.1,
+      "output_price_per_million": 0.16,
       "provider": "nvidia",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
       "status": "active"
@@ -3152,10 +3162,10 @@
     },
     "openai/openai/gpt-oss-120b:tee": {
       "context_length": 131072,
-      "input_price_per_million": 0.09,
+      "input_price_per_million": 0.12,
       "model_id": "openai/gpt-oss-120b:tee",
       "name": "OpenAI: gpt-oss-120b (TEE)",
-      "output_price_per_million": 0.36,
+      "output_price_per_million": 0.5,
       "provider": "openai",
       "source_url": "https://openrouter.ai/openai/gpt-oss-120b:tee",
       "status": "active"
@@ -3782,10 +3792,10 @@
     },
     "qwen/qwen/qwen3.8-27b": {
       "context_length": 1024000,
-      "input_price_per_million": 0.04,
+      "input_price_per_million": 0.06,
       "model_id": "qwen/qwen3.8-27b",
       "name": "Qwen: Qwen3.8 27B",
-      "output_price_per_million": 2.3,
+      "output_price_per_million": 1.96,
       "provider": "qwen",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-27b",
       "status": "active"
@@ -4162,10 +4172,10 @@
     },
     "tencent/tencent/hy4.1-flash:tee": {
       "context_length": 1048576,
-      "input_price_per_million": 0.15,
+      "input_price_per_million": 0.6,
       "model_id": "tencent/hy4.1-flash:tee",
       "name": "Tencent: Hy4.1 flash (TEE)",
-      "output_price_per_million": 0.6,
+      "output_price_per_million": 2.4,
       "provider": "tencent",
       "source_url": "https://openrouter.ai/tencent/hy4.1-flash:tee",
       "status": "active"
@@ -4512,20 +4522,20 @@
     },
     "z-ai/z-ai/glm-5.1": {
       "context_length": 204800,
-      "input_price_per_million": 0.966,
+      "input_price_per_million": 1.95,
       "model_id": "z-ai/glm-5.1",
       "name": "Z.ai: GLM 5.1",
-      "output_price_per_million": 3.036,
+      "output_price_per_million": 6.2,
       "provider": "z-ai",
       "source_url": "https://openrouter.ai/z-ai/glm-5.1",
       "status": "active"
     },
     "z-ai/z-ai/glm-5.1:tee": {
       "context_length": 202752,
-      "input_price_per_million": 1.25,
+      "input_price_per_million": 1.95,
       "model_id": "z-ai/glm-5.1:tee",
       "name": "Z.ai: GLM 5.1 (TEE)",
-      "output_price_per_million": 4.0,
+      "output_price_per_million": 6.2,
       "provider": "z-ai",
       "source_url": "https://openrouter.ai/z-ai/glm-5.1:tee",
       "status": "active"
@@ -4812,10 +4822,10 @@
     },
     "~moonshotai/~moonshotai/kimi-pro-latest:tee": {
       "context_length": 1048576,
-      "input_price_per_million": 2.0,
+      "input_price_per_million": 2.7,
       "model_id": "~moonshotai/kimi-pro-latest:tee",
       "name": "MoonshotAI: Kimi Pro Latest (TEE)",
-      "output_price_per_million": 10.0,
+      "output_price_per_million": 13.5,
       "provider": "~moonshotai",
       "source_url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee",
       "status": "active"
