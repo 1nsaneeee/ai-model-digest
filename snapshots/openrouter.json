@@ -270,16 +270,6 @@
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.1",
       "status": "active"
     },
-    "anthropic/anthropic/claude-opus-4.1:batch": {
-      "context_length": 200000,
-      "input_price_per_million": 7.5,
-      "model_id": "anthropic/claude-opus-4.1:batch",
-      "name": "Anthropic: Claude Opus 4.1 (batch)",
-      "output_price_per_million": 37.5,
-      "provider": "anthropic",
-      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.1:batch",
-      "status": "active"
-    },
     "anthropic/anthropic/claude-opus-4.5": {
       "context_length": 200000,
       "input_price_per_million": 5.0,
@@ -782,10 +772,10 @@
     },
     "deepseek/deepseek/deepseek-v4.1-flash-1017": {
       "context_length": 1048576,
-      "input_price_per_million": 0.098,
+      "input_price_per_million": 0.04,
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "output_price_per_million": 0.294,
+      "output_price_per_million": 0.3,
       "provider": "deepseek",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "status": "active"
@@ -890,16 +880,6 @@
       "source_url": "https://openrouter.ai/google/gemini-2.5-flash-lite",
       "status": "active"
     },
-    "google/google/gemini-2.5-pro-preview": {
-      "context_length": 1048576,
-      "input_price_per_million": 1.25,
-      "model_id": "google/gemini-2.5-pro-preview",
-      "name": "Google: Gemini 2.5 Pro Preview 06-05",
-      "output_price_per_million": 10.0,
-      "provider": "google",
-      "source_url": "https://openrouter.ai/google/gemini-2.5-pro-preview",
-      "status": "active"
-    },
     "google/google/gemini-3-flash-preview": {
       "context_length": 1048576,
       "input_price_per_million": 0.5,
@@ -930,16 +910,6 @@
       "source_url": "https://openrouter.ai/google/gemini-3-pro-image",
       "status": "active"
     },
-    "google/google/gemini-3-pro-image-preview": {
-      "context_length": 65536,
-      "input_price_per_million": 2.0,
-      "model_id": "google/gemini-3-pro-image-preview",
-      "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "output_price_per_million": 12.0,
-      "provider": "google",
-      "source_url": "https://openrouter.ai/google/gemini-3-pro-image-preview",
-      "status": "active"
-    },
     "google/google/gemini-3.1-flash-image": {
       "context_length": 131072,
       "input_price_per_million": 0.5,
@@ -948,16 +918,6 @@
       "output_price_per_million": 3.0,
       "provider": "google",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-image",
-      "status": "active"
-    },
-    "google/google/gemini-3.1-flash-image-preview": {
-      "context_length": 65536,
-      "input_price_per_million": 0.5,
-      "model_id": "google/gemini-3.1-flash-image-preview",
-      "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "output_price_per_million": 3.0,
-      "provider": "google",
-      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-image-preview",
       "status": "active"
     },
     "google/google/gemini-3.1-flash-lite": {
@@ -988,16 +948,6 @@
       "output_price_per_million": 0.75,
       "provider": "google",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-image:batch",
-      "status": "active"
-    },
-    "google/google/gemini-3.1-flash-lite-preview": {
-      "context_length": 1048576,
-      "input_price_per_million": 0.25,
-      "model_id": "google/gemini-3.1-flash-lite-preview",
-      "name": "Google: Gemini 3.1 Flash Lite Preview",
-      "output_price_per_million": 1.5,
-      "provider": "google",
-      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-preview",
       "status": "active"
     },
     "google/google/gemini-3.1-flash-lite:batch": {
@@ -1342,10 +1292,10 @@
     },
     "google/google/gemma-4-26b-a4b-it": {
       "context_length": 262144,
-      "input_price_per_million": 0.05625,
+      "input_price_per_million": 0.06375,
       "model_id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
-      "output_price_per_million": 0.16875,
+      "output_price_per_million": 0.19125,
       "provider": "google",
       "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "status": "active"
@@ -1372,10 +1322,10 @@
     },
     "google/google/gemma-4-31b-it": {
       "context_length": 262144,
-      "input_price_per_million": 0.049,
+      "input_price_per_million": 0.08,
       "model_id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
-      "output_price_per_million": 0.082,
+      "output_price_per_million": 0.133,
       "provider": "google",
       "source_url": "https://openrouter.ai/google/gemma-4-31b-it",
       "status": "active"
@@ -1452,10 +1402,10 @@
     },
     "inclusionai/inclusionai/ling-3.1-flash": {
       "context_length": 1048576,
-      "input_price_per_million": 0.075,
+      "input_price_per_million": 0.4,
       "model_id": "inclusionai/ling-3.1-flash",
       "name": "inclusionAI: Ling 3.1 Flash",
-      "output_price_per_million": 0.225,
+      "output_price_per_million": 1.2,
       "provider": "inclusionai",
       "source_url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
       "status": "active"
@@ -1652,7 +1602,7 @@
     },
     "meta/meta/muse-glimmer-1.5": {
       "context_length": 1048576,
-      "input_price_per_million": 0.29,
+      "input_price_per_million": 0.3,
       "model_id": "meta/muse-glimmer-1.5",
       "name": "Meta: Muse Glimmer 1.5",
       "output_price_per_million": 1.2,
@@ -3452,10 +3402,10 @@
     },
     "qwen/qwen/qwen3-235b-a22b-2507": {
       "context_length": 262144,
-      "input_price_per_million": 0.14,
+      "input_price_per_million": 0.09,
       "model_id": "qwen/qwen3-235b-a22b-2507",
       "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "output_price_per_million": 0.8,
+      "output_price_per_million": 0.55,
       "provider": "qwen",
       "source_url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
       "status": "active"
@@ -3512,10 +3462,10 @@
     },
     "qwen/qwen/qwen3-coder-30b-a3b-instruct": {
       "context_length": 262144,
-      "input_price_per_million": 0.15,
+      "input_price_per_million": 0.07,
       "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-      "output_price_per_million": 0.6,
+      "output_price_per_million": 0.28,
       "provider": "qwen",
       "source_url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
       "status": "active"
