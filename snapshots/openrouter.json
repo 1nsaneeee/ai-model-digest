@@ -72,10 +72,10 @@
     },
     "amazon/amazon/ergo-1.0:batch": {
       "context_length": 1048576,
-      "input_price_per_million": 0.5,
+      "input_price_per_million": 0.467,
       "model_id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
-      "output_price_per_million": 1.337,
+      "output_price_per_million": 1.366,
       "provider": "amazon",
       "source_url": "https://openrouter.ai/amazon/ergo-1.0:batch",
       "status": "active"
@@ -802,17 +802,17 @@
     },
     "deepseek/deepseek/deepseek-v4.1-flash-1214": {
       "context_length": 1048576,
-      "input_price_per_million": 0.02,
+      "input_price_per_million": 0.3,
       "model_id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "output_price_per_million": 0.1,
+      "output_price_per_million": 1.2,
       "provider": "deepseek",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "status": "active"
     },
     "deepseek/deepseek/deepseek-v4.1-flash-1214:batch": {
       "context_length": 1048576,
-      "input_price_per_million": 0.023,
+      "input_price_per_million": 0.038,
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "output_price_per_million": 0.135,
@@ -1322,10 +1322,10 @@
     },
     "google/google/gemma-4-31b-it": {
       "context_length": 262144,
-      "input_price_per_million": 0.08,
+      "input_price_per_million": 0.059,
       "model_id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
-      "output_price_per_million": 0.133,
+      "output_price_per_million": 0.098,
       "provider": "google",
       "source_url": "https://openrouter.ai/google/gemma-4-31b-it",
       "status": "active"
@@ -3822,10 +3822,10 @@
     },
     "qwen/qwen/qwen4-35b-a3b": {
       "context_length": 1048576,
-      "input_price_per_million": 0.02,
+      "input_price_per_million": 0.06,
       "model_id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
-      "output_price_per_million": 0.15,
+      "output_price_per_million": 0.36,
       "provider": "qwen",
       "source_url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
       "status": "active"
@@ -4102,10 +4102,10 @@
     },
     "tencent/tencent/hy4-flash": {
       "context_length": 1048576,
-      "input_price_per_million": 0.035,
+      "input_price_per_million": 0.05,
       "model_id": "tencent/hy4-flash",
       "name": "Tencent: Hy4 flash",
-      "output_price_per_million": 0.1405,
+      "output_price_per_million": 0.2,
       "provider": "tencent",
       "source_url": "https://openrouter.ai/tencent/hy4-flash",
       "status": "active"
@@ -4192,10 +4192,10 @@
     },
     "thinkingmachines/thinkingmachines/inkling-2-small": {
       "context_length": 1048576,
-      "input_price_per_million": 0.15,
+      "input_price_per_million": 0.19,
       "model_id": "thinkingmachines/inkling-2-small",
       "name": "Thinking Machines: Inkling 2 Small",
-      "output_price_per_million": 0.5,
+      "output_price_per_million": 1.5,
       "provider": "thinkingmachines",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
       "status": "active"
@@ -4492,20 +4492,20 @@
     },
     "z-ai/z-ai/glm-5.2": {
       "context_length": 1048576,
-      "input_price_per_million": 0.62,
+      "input_price_per_million": 0.065,
       "model_id": "z-ai/glm-5.2",
       "name": "Z.ai: GLM 5.2",
-      "output_price_per_million": 2.42,
+      "output_price_per_million": 5.2,
       "provider": "z-ai",
       "source_url": "https://openrouter.ai/z-ai/glm-5.2",
       "status": "active"
     },
     "z-ai/z-ai/glm-5.3": {
       "context_length": 1048576,
-      "input_price_per_million": 0.45,
+      "input_price_per_million": 0.0774,
       "model_id": "z-ai/glm-5.3",
       "name": "Z.ai: GLM 5.3",
-      "output_price_per_million": 2.0,
+      "output_price_per_million": 1.554,
       "provider": "z-ai",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3",
       "status": "active"
@@ -4662,10 +4662,10 @@
     },
     "~deepseek/~deepseek/deepseek-flash-latest": {
       "context_length": 1048576,
-      "input_price_per_million": 0.02,
+      "input_price_per_million": 0.3,
       "model_id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "output_price_per_million": 0.1,
+      "output_price_per_million": 1.2,
       "provider": "~deepseek",
       "source_url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
       "status": "active"
