@@ -72,10 +72,10 @@
     },
     "amazon/amazon/ergo-1.0:batch": {
       "context_length": 1048576,
-      "input_price_per_million": 0.467,
+      "input_price_per_million": 0.458,
       "model_id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
-      "output_price_per_million": 1.366,
+      "output_price_per_million": 1.338,
       "provider": "amazon",
       "source_url": "https://openrouter.ai/amazon/ergo-1.0:batch",
       "status": "active"
@@ -742,10 +742,10 @@
     },
     "deepseek/deepseek/deepseek-v4-pro": {
       "context_length": 1048576,
-      "input_price_per_million": 0.89,
+      "input_price_per_million": 1.3,
       "model_id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "output_price_per_million": 1.5069,
+      "output_price_per_million": 2.6,
       "provider": "deepseek",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
       "status": "active"
@@ -812,10 +812,10 @@
     },
     "deepseek/deepseek/deepseek-v4.1-flash-1214:batch": {
       "context_length": 1048576,
-      "input_price_per_million": 0.038,
+      "input_price_per_million": 0.05,
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "output_price_per_million": 0.135,
+      "output_price_per_million": 0.15,
       "provider": "deepseek",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
       "status": "active"
@@ -1282,20 +1282,20 @@
     },
     "google/google/gemma-3-4b-it": {
       "context_length": 131072,
-      "input_price_per_million": 0.05,
+      "input_price_per_million": 0.04,
       "model_id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
-      "output_price_per_million": 0.1,
+      "output_price_per_million": 0.05,
       "provider": "google",
       "source_url": "https://openrouter.ai/google/gemma-3-4b-it",
       "status": "active"
     },
     "google/google/gemma-4-26b-a4b-it": {
       "context_length": 262144,
-      "input_price_per_million": 0.06375,
+      "input_price_per_million": 0.0455,
       "model_id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
-      "output_price_per_million": 0.19125,
+      "output_price_per_million": 0.221,
       "provider": "google",
       "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "status": "active"
@@ -1322,10 +1322,10 @@
     },
     "google/google/gemma-4-31b-it": {
       "context_length": 262144,
-      "input_price_per_million": 0.059,
+      "input_price_per_million": 0.087,
       "model_id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
-      "output_price_per_million": 0.098,
+      "output_price_per_million": 0.146,
       "provider": "google",
       "source_url": "https://openrouter.ai/google/gemma-4-31b-it",
       "status": "active"
@@ -3422,10 +3422,10 @@
     },
     "qwen/qwen/qwen3-30b-a3b-instruct-2507": {
       "context_length": 262144,
-      "input_price_per_million": 0.09,
+      "input_price_per_million": 0.1,
       "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
       "name": "Qwen: Qwen3 30B A3B Instruct 2507",
-      "output_price_per_million": 0.3,
+      "output_price_per_million": 0.32,
       "provider": "qwen",
       "source_url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507",
       "status": "active"
@@ -3752,10 +3752,10 @@
     },
     "qwen/qwen/qwen3.8-27b:batch": {
       "context_length": 262144,
-      "input_price_per_million": 0.16,
+      "input_price_per_million": 0.12,
       "model_id": "qwen/qwen3.8-27b:batch",
       "name": "Qwen: Qwen3.8 27B (batch)",
-      "output_price_per_million": 2.0,
+      "output_price_per_million": 1.5,
       "provider": "qwen",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-27b:batch",
       "status": "active"

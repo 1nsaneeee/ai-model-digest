@@ -1250,6 +1250,16 @@
       "source_url": "https://models.dev/#opencode",
       "status": "deprecated"
     },
+    "opencode/crux-alpha-free": {
+      "context_length": 1048576,
+      "input_price_per_million": 0,
+      "model_id": "crux-alpha-free",
+      "name": "Crux-Alpha Free",
+      "output_price_per_million": 0,
+      "provider": "opencode",
+      "source_url": "https://models.dev/#opencode",
+      "status": "active"
+    },
     "opencode/deepseek-v4-flash": {
       "context_length": 1000000,
       "input_price_per_million": 0.14,
@@ -1588,7 +1598,7 @@
       "output_price_per_million": 8.8,
       "provider": "opencode",
       "source_url": "https://models.dev/#opencode",
-      "status": "active"
+      "status": "deprecated"
     },
     "opencode/glm-5.3-flash": {
       "context_length": 1000000,
@@ -2068,7 +2078,7 @@
       "output_price_per_million": 20,
       "provider": "opencode",
       "source_url": "https://models.dev/#opencode",
-      "status": "active"
+      "status": "deprecated"
     },
     "opencode/laguna-s-2.1-free": {
       "context_length": 256000,
